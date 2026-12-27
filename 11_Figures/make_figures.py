@@ -18,7 +18,7 @@ def verdict_map():
     panels = [("(a) better static, no fallback", lambda k: (float(h3[k]["d_without"]), h3[k]["without"])), ("(b) better static, equal fallback", lambda k: (float(h3[k]["d_with"]), h3[k]["with_"])),
               ("(c) local only (B1)", lambda k: (float(by[(*k, "B1")]["estimate"]), by[(*k, "B1")]["label"])), ("(d) B5b, equal fallback", lambda k: (float(by[(*k, "B5b")]["estimate"]), by[(*k, "B5b")]["label"]))]
     seen = set()
-    fig, ax = plt.subplots(2, 4, figsize=(7.16, 1.75), gridspec_kw=dict(wspace=.05, hspace=.12, left=.075, right=.998, top=.9, bottom=.17))
+    fig, ax = plt.subplots(2, 4, figsize=(7.16, 1.87), gridspec_kw=dict(wspace=.05, hspace=.12, left=.075, right=.998, top=.84, bottom=.16))
     for i, ds in enumerate(("wisdm", "speech")):
         for j, (title, f) in enumerate(panels):
             a = ax[i, j]
@@ -27,7 +27,9 @@ def verdict_map():
                     v, l = f((ds, c, d)); seen.add(l); a.add_patch(Rectangle((x, y), 1, 1, fc=FILL[l], ec="#8c8c8c", lw=.4)); a.text(x + .5, y + .53, num(v), ha="center", va="center", fontsize=5.8, color=INK)
             a.set(xlim=(0, 8), ylim=(3, 0)); a.tick_params(length=0, pad=1.5)
             a.set_xticks([x + .5 for x in range(8)], C8 if i else [""] * 8); a.set_yticks([.5, 1.5, 2.5], [f"{int(d):,}" for d in DL] if j == 0 else [""] * 3)
-            if i == 0: a.set_title(title, fontsize=7.2, pad=3)
+            if i == 0:
+                n = [sum(f((q, c, d))[1] == l for q in ("wisdm", "speech") for c in C8 for d in DL) for l in ("win", "tie", "unresolved")]; assert sum(n) == 48
+                a.set_title(title, fontsize=7.2, pad=10); a.text(.5, 1.035, "win {} \u00b7 tie {} \u00b7 unresolved {}".format(*n), transform=a.transAxes, ha="center", va="bottom", fontsize=6.3, color=INK)
         ax[i, 0].set_ylabel(NAME[ds].split()[0] + "\ndeadline (ms)", fontsize=6.5, labelpad=2)
     fig.legend(handles=[Patch(fc=FILL[k], ec="#8c8c8c", lw=.4, label=k) for k in ("win", "tie", "unresolved", "loss") if k in seen], loc="lower center", ncol=4, frameon=False, fontsize=7, handlelength=1.4, handleheight=.9, bbox_to_anchor=(.53, -.035))
     fig.savefig(OUT / "fig2_verdict_map.pdf"); plt.close(fig)
