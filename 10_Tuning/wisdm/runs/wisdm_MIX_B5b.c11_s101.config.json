@@ -1,0 +1,58 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.05,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "wisdm",
+ "condition": "MIX",
+ "policy": "B5b",
+ "params": {
+  "capacity": 1,
+  "margin": 0.025
+ },
+ "seed": 101,
+ "model_seed": 1,
+ "split": "dev",
+ "out": "../tune/wisdm/wisdm_MIX_B5b.c11_s101",
+ "t0": 12083.579638085,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 12093.579638085,
+ "t_stop": 12213.579638085,
+ "t_end": 12219.579638085,
+ "workload": "../tune/wisdm/wisdm_MIX_B5b.c11_s101.workload.npz",
+ "data": "../fdata/wisdm_dev_X.npy",
+ "models": [
+  "../final/wisdm/seed1/local.onnx",
+  "../final/wisdm/seed1/edge.onnx",
+  "../final/wisdm/seed1/cloud.onnx"
+ ],
+ "oof_local": "../fdata/wisdm_oof_local_seed1.npy",
+ "calibration": "../fdata/wisdm_cal_seed1.json"
+}

@@ -1,0 +1,1 @@
+{"sent": 27500, "read_by_emulator": 27500, "received": 17662, "queue_drops": 9838, "kernel_dropped": {"emu_dev": 0, "emu_edge": 0, "emu_cloud": 0}, "write_fail": 0}

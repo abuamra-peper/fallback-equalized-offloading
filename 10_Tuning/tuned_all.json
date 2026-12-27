@@ -1,0 +1,5492 @@
+[
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 1
+  },
+  "ota": 0.9375973744615438,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 2
+  },
+  "ota": 0.9383509354914039,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 1
+  },
+  "ota": 0.9417336485792579,
+  "sent": 0.04614300810144417
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 2
+  },
+  "ota": 0.941455983927161,
+  "sent": 0.04614300810144417
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 1
+  },
+  "ota": 0.9447110348625787,
+  "sent": 0.07256076083127862
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 2
+  },
+  "ota": 0.943389559250905,
+  "sent": 0.07256076083127862
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 1
+  },
+  "ota": 0.9493847479810225,
+  "sent": 0.10707995773159563
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 2
+  },
+  "ota": 0.9475184959508196,
+  "sent": 0.10707995773159563
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 1
+  },
+  "ota": 0.9510516163286676,
+  "sent": 0.12257837266643185
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 2
+  },
+  "ota": 0.9488280933609855,
+  "sent": 0.12257837266643185
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 1
+  },
+  "ota": 0.950052311808764,
+  "sent": 0.1366678407890102
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 2
+  },
+  "ota": 0.9481517475514628,
+  "sent": 0.1366678407890102
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 1
+  },
+  "ota": 0.9510443892241348,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 2
+  },
+  "ota": 0.947818852820189,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 1
+  },
+  "ota": 0.9507402272074711,
+  "sent": 0.19337794998238816
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 2
+  },
+  "ota": 0.9484982393519157,
+  "sent": 0.19337794998238816
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 1
+  },
+  "ota": 0.9507779613918079,
+  "sent": 0.23952095808383234
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 2
+  },
+  "ota": 0.9479261374261062,
+  "sent": 0.23952095808383234
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 1
+  },
+  "ota": 0.9520993428022226,
+  "sent": 0.2997534343078549
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 2
+  },
+  "ota": 0.9472964098739642,
+  "sent": 0.2997534343078549
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 1
+  },
+  "ota": 0.9527616049141634,
+  "sent": 0.35470235998591054
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 2
+  },
+  "ota": 0.9476425204412859,
+  "sent": 0.35470235998591054
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 1
+  },
+  "ota": 0.9504654569371394,
+  "sent": 0.4399436421275097
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 2
+  },
+  "ota": 0.9435499774595243,
+  "sent": 0.4399436421275097
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 1
+  },
+  "ota": 0.9497825463569114,
+  "sent": 0.5642831983092639
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 2
+  },
+  "ota": 0.9440230091525084,
+  "sent": 0.5642831983092639
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 1
+  },
+  "ota": 0.9500815627600969,
+  "sent": 0.7477985206058472
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 2
+  },
+  "ota": 0.9453506128042335,
+  "sent": 0.7477985206058472
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 1
+  },
+  "ota": 0.9497928775711746,
+  "sent": 0.9302571327932371
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 2
+  },
+  "ota": 0.9446304459756056,
+  "sent": 0.9302571327932371
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.6
+  },
+  "ota": 0.9482743626446823,
+  "sent": 0.7122226135963368
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.75
+  },
+  "ota": 0.9486135252493397,
+  "sent": 0.6791123635082775
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.9
+  },
+  "ota": 0.9499240044812789,
+  "sent": 0.6773511799929552
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1
+  },
+  "ota": 0.948920318771084,
+  "sent": 0.6822824938358577
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.1
+  },
+  "ota": 0.9485936849867604,
+  "sent": 0.6572736879182811
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.25
+  },
+  "ota": 0.9485905421732936,
+  "sent": 0.6470588235294118
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.5
+  },
+  "ota": 0.9489919946691321,
+  "sent": 0.644945403311025
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.75
+  },
+  "ota": 0.9475150450498251,
+  "sent": 0.6312081718915111
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 2
+  },
+  "ota": 0.9475271259473956,
+  "sent": 0.6259246213455442
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 3
+  },
+  "ota": 0.9473084498244642,
+  "sent": 0.5882352941176471
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.6
+  },
+  "ota": 0.9492491292112918,
+  "sent": 0.7034166960197252
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.75
+  },
+  "ota": 0.9489518694197502,
+  "sent": 0.6667840789010215
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.9
+  },
+  "ota": 0.9492694807822571,
+  "sent": 0.6787601268052131
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1
+  },
+  "ota": 0.9499060896074316,
+  "sent": 0.6724198661500528
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.1
+  },
+  "ota": 0.9482725495738488,
+  "sent": 0.6727721028531173
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.25
+  },
+  "ota": 0.9486140365577258,
+  "sent": 0.6618527650581191
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.5
+  },
+  "ota": 0.9486625885828255,
+  "sent": 0.6326171187037689
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.75
+  },
+  "ota": 0.9472023154605411,
+  "sent": 0.6083127861923212
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 2
+  },
+  "ota": 0.9471909019736795,
+  "sent": 0.6245156745332864
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 3
+  },
+  "ota": 0.947130184969606,
+  "sent": 0.5921098978513561
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.6
+  },
+  "ota": 0.9489522189791441,
+  "sent": 0.6622050017611835
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.75
+  },
+  "ota": 0.9502632691771989,
+  "sent": 0.6826347305389222
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.9
+  },
+  "ota": 0.9479456239690845,
+  "sent": 0.584360690383938
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1
+  },
+  "ota": 0.9492464977062112,
+  "sent": 0.6290947516731243
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.1
+  },
+  "ota": 0.949618862281376,
+  "sent": 0.636491722437478
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.25
+  },
+  "ota": 0.9506018995213803,
+  "sent": 0.6615005283550546
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.5
+  },
+  "ota": 0.9492745362562736,
+  "sent": 0.6541035575907009
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.75
+  },
+  "ota": 0.9465446489480528,
+  "sent": 0.5815427967594223
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 2
+  },
+  "ota": 0.9475271259473956,
+  "sent": 0.6216977809087707
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 3
+  },
+  "ota": 0.9483396298724446,
+  "sent": 0.5177879535047551
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0
+  },
+  "ota": 0.9512999885474687,
+  "sent": 0.13455442057062345
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.025
+  },
+  "ota": 0.9489720190000106,
+  "sent": 0.11060232476224023
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.05
+  },
+  "ota": 0.9473014755784227,
+  "sent": 0.09792180345191968
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.1
+  },
+  "ota": 0.9488721303310348,
+  "sent": 0.08312786192321239
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.2
+  },
+  "ota": 0.9453213687812372,
+  "sent": 0.06199365973934484
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0
+  },
+  "ota": 0.9493196108819324,
+  "sent": 0.1401902078196548
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.025
+  },
+  "ota": 0.9491900842248401,
+  "sent": 0.11553363860514265
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.05
+  },
+  "ota": 0.9478183764241318,
+  "sent": 0.10355759070095104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.1
+  },
+  "ota": 0.9489777933185579,
+  "sent": 0.08876364917224375
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.2
+  },
+  "ota": 0.9441297157088935,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0
+  },
+  "ota": 0.9479814121775925,
+  "sent": 0.13244100035223672
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.025
+  },
+  "ota": 0.9478613736186299,
+  "sent": 0.11271574498062698
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.05
+  },
+  "ota": 0.9472839172596266,
+  "sent": 0.10496653751320888
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.1
+  },
+  "ota": 0.9485245562560801,
+  "sent": 0.08841141246917929
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.2
+  },
+  "ota": 0.9446758218719591,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0
+  },
+  "ota": 0.9507887986346838,
+  "sent": 0.14406481155336387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.025
+  },
+  "ota": 0.9469990245413299,
+  "sent": 0.11060232476224023
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.05
+  },
+  "ota": 0.9468383799063315,
+  "sent": 0.10355759070095104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.1
+  },
+  "ota": 0.9481842149323277,
+  "sent": 0.09017259598450159
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.2
+  },
+  "ota": 0.9454500535504461,
+  "sent": 0.06481155336386052
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0
+  },
+  "ota": 0.9487868519734475,
+  "sent": 0.13983797111659035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.025
+  },
+  "ota": 0.9479900583878386,
+  "sent": 0.11694258541740049
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.05
+  },
+  "ota": 0.9474938241308628,
+  "sent": 0.10250088059175766
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.1
+  },
+  "ota": 0.9469883754776551,
+  "sent": 0.08559351884466361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.2
+  },
+  "ota": 0.9443099446581233,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0
+  },
+  "ota": 0.948650901394066,
+  "sent": 0.1377245508982036
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.025
+  },
+  "ota": 0.9478519242261398,
+  "sent": 0.11659034871433603
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.05
+  },
+  "ota": 0.9476189955732178,
+  "sent": 0.1056710109193378
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.1
+  },
+  "ota": 0.9475209092515249,
+  "sent": 0.08735470235998591
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.2
+  },
+  "ota": 0.945673162297491,
+  "sent": 0.06516379006692498
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0
+  },
+  "ota": 0.9482465033370463,
+  "sent": 0.302923564635435
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.25
+  },
+  "ota": 0.9480747398691738,
+  "sent": 0.19373018668545264
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.5
+  },
+  "ota": 0.9485075479494066,
+  "sent": 0.17013032758013386
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 1
+  },
+  "ota": 0.9488373632528366,
+  "sent": 0.14406481155336387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 2
+  },
+  "ota": 0.9482280539612922,
+  "sent": 0.10884114124691793
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0
+  },
+  "ota": 0.9491881366519617,
+  "sent": 0.21415991546319127
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.25
+  },
+  "ota": 0.9485128109595677,
+  "sent": 0.1497005988023952
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.5
+  },
+  "ota": 0.9476299155052432,
+  "sent": 0.13878126100739696
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 1
+  },
+  "ota": 0.9467576691126903,
+  "sent": 0.11764705882352941
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 2
+  },
+  "ota": 0.9463516283037081,
+  "sent": 0.09334272631208172
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0
+  },
+  "ota": 0.9481684627541254,
+  "sent": 0.1497005988023952
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.25
+  },
+  "ota": 0.9465882811996471,
+  "sent": 0.11377245508982035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.5
+  },
+  "ota": 0.945831646545596,
+  "sent": 0.10531877421627334
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 1
+  },
+  "ota": 0.9458358329279248,
+  "sent": 0.08700246565692145
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 2
+  },
+  "ota": 0.9487135395648774,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0
+  },
+  "ota": 0.9478338957489203,
+  "sent": 0.09299048960901726
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.25
+  },
+  "ota": 0.945841607246472,
+  "sent": 0.07044734061289186
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.5
+  },
+  "ota": 0.9457647403591821,
+  "sent": 0.0641070799577316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 1
+  },
+  "ota": 0.9431357129028872,
+  "sent": 0.05318774216273336
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 2
+  },
+  "ota": 0.9416004982839484,
+  "sent": 0.040859457555477284
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0
+  },
+  "ota": 0.9411217874353431,
+  "sent": 0.054596688974991196
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.25
+  },
+  "ota": 0.9403334720592742,
+  "sent": 0.042620641070799575
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.5
+  },
+  "ota": 0.9394522875826175,
+  "sent": 0.03804156393096161
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 1
+  },
+  "ota": 0.9391656838847497,
+  "sent": 0.0320535399788658
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 2
+  },
+  "ota": 0.9380599201215125,
+  "sent": 0.023599859105318775
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0
+  },
+  "ota": 0.9372398243802927,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.25
+  },
+  "ota": 0.9369302763101154,
+  "sent": 0.019725255371609723
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.5
+  },
+  "ota": 0.9369374647109119,
+  "sent": 0.017259598450158505
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 1
+  },
+  "ota": 0.9376239095700833,
+  "sent": 0.014793941528707291
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 2
+  },
+  "ota": 0.9381690565019997,
+  "sent": 0.013384994716449454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9480254528875354,
+  "sent": 0.11588587530820711
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9452244903527329,
+  "sent": 0.09721733004579076
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9462673420811605,
+  "sent": 0.08770693906305037
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9461345096333593,
+  "sent": 0.07713983797111659
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9441056713104353,
+  "sent": 0.06903839380063402
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9501431343287228,
+  "sent": 0.1021486438886932
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9480787413089897,
+  "sent": 0.09052483268756605
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9490708187243606,
+  "sent": 0.08383233532934131
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9470552996739283,
+  "sent": 0.07326523423740754
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9448144882941338,
+  "sent": 0.06762944698837618
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9480245710657622,
+  "sent": 0.11482916519901373
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9458867524646737,
+  "sent": 0.09756956674885522
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9469201548006113,
+  "sent": 0.0891158858753082
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9464685113191182,
+  "sent": 0.07819654808030997
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9434606357095433,
+  "sent": 0.05389221556886228
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9490630803114415,
+  "sent": 0.10109193377949982
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9482631953461882,
+  "sent": 0.09017259598450159
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9484059251073393,
+  "sent": 0.08348009862627685
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9463809566644171,
+  "sent": 0.07150405072208524
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.94259787741512,
+  "sent": 0.054948925678055656
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9478023441404906,
+  "sent": 0.11799929552659387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9464590232228919,
+  "sent": 0.09792180345191968
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9490233433270933,
+  "sent": 0.09228601620288834
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9446046988195805,
+  "sent": 0.07784431137724551
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9431281889010327,
+  "sent": 0.05635787249031349
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9487306335029309,
+  "sent": 0.10426206410707996
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9492532312559079,
+  "sent": 0.09404719971821064
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.948731144811317,
+  "sent": 0.08559351884466361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9467228528654177,
+  "sent": 0.07326523423740754
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9425952459100395,
+  "sent": 0.055301162381120116
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0
+  },
+  "ota": 0.949055860133342,
+  "sent": 0.7143360338147235
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.0025
+  },
+  "ota": 0.9486956938524305,
+  "sent": 0.2053539978865798
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.005
+  },
+  "ota": 0.9513524173255861,
+  "sent": 0.19302571327932372
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.01
+  },
+  "ota": 0.951105203296007,
+  "sent": 0.17330045790771398
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.02
+  },
+  "ota": 0.9496939935091119,
+  "sent": 0.13948573441352588
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.03
+  },
+  "ota": 0.9486470574896182,
+  "sent": 0.12962310672772104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.05
+  },
+  "ota": 0.9485340443542098,
+  "sent": 0.10919337794998239
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.075
+  },
+  "ota": 0.9491945954865796,
+  "sent": 0.09299048960901726
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.1
+  },
+  "ota": 0.9461198606163311,
+  "sent": 0.07608312786192321
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.15
+  },
+  "ota": 0.9421185600952026,
+  "sent": 0.042620641070799575
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0
+  },
+  "ota": 0.949418657919334,
+  "sent": 0.7590700951039099
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.0025
+  },
+  "ota": 0.9513567985158774,
+  "sent": 0.20641070799577316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.005
+  },
+  "ota": 0.9522134753658926,
+  "sent": 0.1923212398731948
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.01
+  },
+  "ota": 0.9520878313188877,
+  "sent": 0.1704825642831983
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.02
+  },
+  "ota": 0.9490040422514232,
+  "sent": 0.13983797111659035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.03
+  },
+  "ota": 0.9488629004264906,
+  "sent": 0.12680521310320536
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.05
+  },
+  "ota": 0.949271585417222,
+  "sent": 0.11165903487143361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.075
+  },
+  "ota": 0.9475412995281302,
+  "sent": 0.08700246565692145
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.1
+  },
+  "ota": 0.9454549669993099,
+  "sent": 0.07115181401902078
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.15
+  },
+  "ota": 0.942139656486253,
+  "sent": 0.038393800634026067
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0
+  },
+  "ota": 0.9485097539702764,
+  "sent": 0.7474462839027827
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.0025
+  },
+  "ota": 0.9501287130216443,
+  "sent": 0.21169425854174004
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.005
+  },
+  "ota": 0.9512033422816755,
+  "sent": 0.19549137020077492
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.01
+  },
+  "ota": 0.9500064261991705,
+  "sent": 0.16731243395561818
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.02
+  },
+  "ota": 0.9518693181712952,
+  "sent": 0.1412469179288482
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.03
+  },
+  "ota": 0.9499427856132665,
+  "sent": 0.12962310672772104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.05
+  },
+  "ota": 0.949271585417222,
+  "sent": 0.10778443113772455
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.075
+  },
+  "ota": 0.9466689687978644,
+  "sent": 0.07960549489256781
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.1
+  },
+  "ota": 0.944452992268686,
+  "sent": 0.06727721028531172
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.15
+  },
+  "ota": 0.93912304452697,
+  "sent": 0.03240577668193026
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0003522367030644593
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 2
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0003522367030644593
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 1
+  },
+  "ota": 0.9405079748769938,
+  "sent": 0.003522367030644593
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 2
+  },
+  "ota": 0.939162354262062,
+  "sent": 0.003522367030644593
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 1
+  },
+  "ota": 0.9405080135826336,
+  "sent": 0.008453680873547023
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 2
+  },
+  "ota": 0.9381640089733077,
+  "sent": 0.008453680873547023
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 1
+  },
+  "ota": 0.9419521684401182,
+  "sent": 0.029587883057414582
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 2
+  },
+  "ota": 0.9372357056525314,
+  "sent": 0.029587883057414582
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 1
+  },
+  "ota": 0.9426138805399364,
+  "sent": 0.041916167664670656
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 2
+  },
+  "ota": 0.9376982126068604,
+  "sent": 0.041916167664670656
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 1
+  },
+  "ota": 0.9424251227237261,
+  "sent": 0.05213103205353998
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 2
+  },
+  "ota": 0.9378472876526744,
+  "sent": 0.05213103205353998
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 1
+  },
+  "ota": 0.9420750788907797,
+  "sent": 0.06657273687918282
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 2
+  },
+  "ota": 0.9391834588751163,
+  "sent": 0.06657273687918282
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 1
+  },
+  "ota": 0.9405094923422697,
+  "sent": 0.08805917576611483
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 2
+  },
+  "ota": 0.9389401215985551,
+  "sent": 0.08805917576611483
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 1
+  },
+  "ota": 0.9375458910077537,
+  "sent": 0.11870376893272279
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 2
+  },
+  "ota": 0.9385337363051568,
+  "sent": 0.11870376893272279
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 1
+  },
+  "ota": 0.9358637779969814,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 2
+  },
+  "ota": 0.9385242482070271,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 1
+  },
+  "ota": 0.9355250246094475,
+  "sent": 0.19866150052835505
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 2
+  },
+  "ota": 0.9379811827661655,
+  "sent": 0.19866150052835505
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 1
+  },
+  "ota": 0.9361890364046956,
+  "sent": 0.27509686509334275
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 2
+  },
+  "ota": 0.9373257385416343,
+  "sent": 0.27509686509334275
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 1
+  },
+  "ota": 0.9368495875370653,
+  "sent": 0.8249383585769637
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 2
+  },
+  "ota": 0.9366348211263629,
+  "sent": 0.8249383585769637
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 1
+  },
+  "ota": 0.9368522190421459,
+  "sent": 0.9940119760479041
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 2
+  },
+  "ota": 0.936625883042259,
+  "sent": 0.9940119760479041
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 1
+  },
+  "ota": 0.9365197722336353,
+  "sent": 1.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 2
+  },
+  "ota": 0.9382980987377783,
+  "sent": 1.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.6
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.9
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.25
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.5
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 2
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 3
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.6
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.9
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.25
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.5
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 2
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 3
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.6
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.9
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.25
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.5
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.75
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 2
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 3
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0
+  },
+  "ota": 0.9372057691719471,
+  "sent": 0.13702007749207468
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.025
+  },
+  "ota": 0.9358548328828785,
+  "sent": 0.11976047904191617
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.05
+  },
+  "ota": 0.936845355421001,
+  "sent": 0.09897851356111306
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.2
+  },
+  "ota": 0.9378347975379805,
+  "sent": 0.04579077139837971
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0
+  },
+  "ota": 0.9371989512845376,
+  "sent": 0.1412469179288482
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.025
+  },
+  "ota": 0.936845355421001,
+  "sent": 0.12046495244804509
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.05
+  },
+  "ota": 0.9375102490380223,
+  "sent": 0.09827404015498414
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.2
+  },
+  "ota": 0.9381672443464911,
+  "sent": 0.04579077139837971
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0
+  },
+  "ota": 0.9375313980930482,
+  "sent": 0.14159915463191264
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.025
+  },
+  "ota": 0.937184620116921,
+  "sent": 0.12046495244804509
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.05
+  },
+  "ota": 0.9375102490380223,
+  "sent": 0.09897851356111306
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.2
+  },
+  "ota": 0.9378347975379805,
+  "sent": 0.04579077139837971
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0
+  },
+  "ota": 0.9375408474855382,
+  "sent": 0.1419513913349771
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.025
+  },
+  "ota": 0.9365129086124904,
+  "sent": 0.12046495244804509
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.05
+  },
+  "ota": 0.9371778022295116,
+  "sent": 0.09897851356111306
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.2
+  },
+  "ota": 0.9378347975379805,
+  "sent": 0.04543853469531525
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0
+  },
+  "ota": 0.9368733223634365,
+  "sent": 0.14089468122578372
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.025
+  },
+  "ota": 0.936845355421001,
+  "sent": 0.11905600563578725
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.05
+  },
+  "ota": 0.9371778022295116,
+  "sent": 0.09897851356111306
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.2
+  },
+  "ota": 0.9378347975379805,
+  "sent": 0.04543853469531525
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0
+  },
+  "ota": 0.9372057691719471,
+  "sent": 0.14159915463191264
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.025
+  },
+  "ota": 0.937184620116921,
+  "sent": 0.11870376893272279
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.05
+  },
+  "ota": 0.9375102490380223,
+  "sent": 0.09897851356111306
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.1
+  },
+  "ota": 0.9375887444186258,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.2
+  },
+  "ota": 0.9378347975379805,
+  "sent": 0.04579077139837971
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0
+  },
+  "ota": 0.937294451733223,
+  "sent": 0.9985910531877422
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.25
+  },
+  "ota": 0.9378786625921092,
+  "sent": 0.7985206058471293
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.5
+  },
+  "ota": 0.9352892144716701,
+  "sent": 0.7206762944698838
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 1
+  },
+  "ota": 0.933643572588427,
+  "sent": 0.6703064459316661
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 2
+  },
+  "ota": 0.9339314850787412,
+  "sent": 0.5537160972173301
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0
+  },
+  "ota": 0.9372935312077135,
+  "sent": 0.883409651285664
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.25
+  },
+  "ota": 0.9376466157609604,
+  "sent": 0.6262768580486087
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.5
+  },
+  "ota": 0.9366545523058287,
+  "sent": 0.5350475519549137
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 1
+  },
+  "ota": 0.9356189841411238,
+  "sent": 0.43853469531525185
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 2
+  },
+  "ota": 0.9328237630228815,
+  "sent": 0.2511447692849595
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0
+  },
+  "ota": 0.936990660228043,
+  "sent": 0.24304332511447693
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.25
+  },
+  "ota": 0.9383109980695956,
+  "sent": 0.20817189151109547
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.5
+  },
+  "ota": 0.9366379145125423,
+  "sent": 0.1983092638252906
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 1
+  },
+  "ota": 0.9355033007968985,
+  "sent": 0.17647058823529413
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 2
+  },
+  "ota": 0.9345132052294494,
+  "sent": 0.14829165199013739
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0
+  },
+  "ota": 0.9385405541925662,
+  "sent": 0.14054244452271927
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.25
+  },
+  "ota": 0.9368605753387276,
+  "sent": 0.12539626629094752
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.5
+  },
+  "ota": 0.9348587200471064,
+  "sent": 0.11694258541740049
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 1
+  },
+  "ota": 0.934869167374482,
+  "sent": 0.10778443113772455
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 2
+  },
+  "ota": 0.936184027794809,
+  "sent": 0.08946812257837267
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0
+  },
+  "ota": 0.9411737445775532,
+  "sent": 0.08242338851708347
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.25
+  },
+  "ota": 0.9386180973739229,
+  "sent": 0.0718562874251497
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.5
+  },
+  "ota": 0.9372748151600606,
+  "sent": 0.06727721028531172
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 1
+  },
+  "ota": 0.936819419197152,
+  "sent": 0.060232476224022544
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 2
+  },
+  "ota": 0.9380551130309526,
+  "sent": 0.05353997886579782
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0
+  },
+  "ota": 0.9378499496413908,
+  "sent": 0.01585065163790067
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.25
+  },
+  "ota": 0.9385000921501212,
+  "sent": 0.011623811201127158
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.5
+  },
+  "ota": 0.9388397660631647,
+  "sent": 0.011271574498062698
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 1
+  },
+  "ota": 0.9388397660631647,
+  "sent": 0.011271574498062698
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 2
+  },
+  "ota": 0.9388299074535513,
+  "sent": 0.010214864388869321
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9361654962846244,
+  "sent": 0.12222613596336739
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9375093672162491,
+  "sent": 0.10109193377949982
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9374928664246509,
+  "sent": 0.08418457203240577
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9398206037540775,
+  "sent": 0.06551602676998944
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9395025337471598,
+  "sent": 0.060232476224022544
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9385324770416598,
+  "sent": 0.10602324762240226
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9388631741668632,
+  "sent": 0.0891158858753082
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9395051690455511,
+  "sent": 0.07995773159563227
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9414047078525329,
+  "sent": 0.06164142303628038
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9410722610440223,
+  "sent": 0.059175766114829165
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9371628367101564,
+  "sent": 0.12152166255723847
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9378418140247597,
+  "sent": 0.1021486438886932
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9381577600416722,
+  "sent": 0.08453680873547023
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9398206037540775,
+  "sent": 0.06551602676998944
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9378108939345214,
+  "sent": 0.040154984149348365
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9385324770416598,
+  "sent": 0.10602324762240226
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9382009120549224,
+  "sent": 0.09122930609369496
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9388475025330627,
+  "sent": 0.08030996829869673
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9407406960572848,
+  "sent": 0.059175766114829165
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9414154482839195,
+  "sent": 0.03768932722789715
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9374926520135864,
+  "sent": 0.12152166255723847
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9375165943207819,
+  "sent": 0.1021486438886932
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9381577600416722,
+  "sent": 0.08453680873547023
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9398206037540775,
+  "sent": 0.06551602676998944
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9378172005135447,
+  "sent": 0.039802747446283905
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.939197370658681,
+  "sent": 0.10672772102853118
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.938533358863433,
+  "sent": 0.09193377949982388
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9388402754285299,
+  "sent": 0.08030996829869673
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9410803699703283,
+  "sent": 0.059528002817893624
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9424046797831453,
+  "sent": 0.03663261711870377
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0
+  },
+  "ota": 0.9411869521915971,
+  "sent": 0.004931313842902431
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.0025
+  },
+  "ota": 0.9398272478790832,
+  "sent": 0.0017611835153222965
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.005
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.01
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.02
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.03
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.05
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.075
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.15
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0
+  },
+  "ota": 0.9411869521915971,
+  "sent": 0.0052835505459668895
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.0025
+  },
+  "ota": 0.9398272478790832,
+  "sent": 0.0017611835153222965
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.005
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.01
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.02
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.03
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.05
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.075
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.15
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0
+  },
+  "ota": 0.9411869521915971,
+  "sent": 0.0052835505459668895
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.0025
+  },
+  "ota": 0.9398272478790832,
+  "sent": 0.0017611835153222965
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.005
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.01
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.02
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.03
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.05
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.075
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.1
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "ucihar",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.15
+  },
+  "ota": 0.9401660012666171,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 1
+  },
+  "ota": 0.7106454512621933,
+  "sent": 0.10989785135611131
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 2
+  },
+  "ota": 0.7132093127816911,
+  "sent": 0.10989785135611131
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 1
+  },
+  "ota": 0.7209719633015005,
+  "sent": 0.2268404367735118
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 2
+  },
+  "ota": 0.7248249022906932,
+  "sent": 0.2268404367735118
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 1
+  },
+  "ota": 0.7254191400308427,
+  "sent": 0.35787249031349067
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 2
+  },
+  "ota": 0.731301532695726,
+  "sent": 0.35787249031349067
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 1
+  },
+  "ota": 0.7268242836768467,
+  "sent": 0.4663613948573441
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 2
+  },
+  "ota": 0.7347521051805184,
+  "sent": 0.4663613948573441
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 1
+  },
+  "ota": 0.7278765847977642,
+  "sent": 0.5206058471292708
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 2
+  },
+  "ota": 0.7294543881748461,
+  "sent": 0.5206058471292708
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 1
+  },
+  "ota": 0.7286783622497623,
+  "sent": 0.5773159563226489
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 2
+  },
+  "ota": 0.7321191362384982,
+  "sent": 0.5773159563226489
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 1
+  },
+  "ota": 0.7266952122822432,
+  "sent": 0.6354350123282846
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 2
+  },
+  "ota": 0.7305599298850768,
+  "sent": 0.6354350123282846
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 1
+  },
+  "ota": 0.7258977690947961,
+  "sent": 0.6914406481155336
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 2
+  },
+  "ota": 0.7324425498018825,
+  "sent": 0.6914406481155336
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 1
+  },
+  "ota": 0.7234210283290856,
+  "sent": 0.7485029940119761
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 2
+  },
+  "ota": 0.7285271107113372,
+  "sent": 0.7485029940119761
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 1
+  },
+  "ota": 0.7214302807436466,
+  "sent": 0.8319830926382529
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 2
+  },
+  "ota": 0.7257560196763503,
+  "sent": 0.8319830926382529
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 1
+  },
+  "ota": 0.7198661856867619,
+  "sent": 0.878830574145826
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 2
+  },
+  "ota": 0.7283074753591599,
+  "sent": 0.878830574145826
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 1
+  },
+  "ota": 0.7219785139764227,
+  "sent": 0.9284959492779148
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 2
+  },
+  "ota": 0.7249683526141625,
+  "sent": 0.9284959492779148
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 1
+  },
+  "ota": 0.7177587720723113,
+  "sent": 0.9640718562874252
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 2
+  },
+  "ota": 0.7189628305218201,
+  "sent": 0.9640718562874252
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 1
+  },
+  "ota": 0.7151122237110964,
+  "sent": 0.9862627685804861
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 2
+  },
+  "ota": 0.7206254845050475,
+  "sent": 0.9862627685804861
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 1
+  },
+  "ota": 0.7151135641772802,
+  "sent": 0.9982388164846777
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 2
+  },
+  "ota": 0.7186550497868376,
+  "sent": 0.9982388164846777
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.6
+  },
+  "ota": 0.7296402150865271,
+  "sent": 0.8693201831630856
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.75
+  },
+  "ota": 0.7307757508656572,
+  "sent": 0.8502994011976048
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.9
+  },
+  "ota": 0.7347192270236086,
+  "sent": 0.8259950686861571
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1
+  },
+  "ota": 0.733043215064153,
+  "sent": 0.8337442761535752
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.1
+  },
+  "ota": 0.734048026827564,
+  "sent": 0.8281084889045438
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.25
+  },
+  "ota": 0.7290342256571518,
+  "sent": 0.8126100739697076
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.5
+  },
+  "ota": 0.7273427266433192,
+  "sent": 0.8122578372666431
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.75
+  },
+  "ota": 0.7300082371770404,
+  "sent": 0.783726664318422
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 2
+  },
+  "ota": 0.7270137792014233,
+  "sent": 0.7640014089468122
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 3
+  },
+  "ota": 0.723018305249525,
+  "sent": 0.7065868263473054
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.6
+  },
+  "ota": 0.7290839200421739,
+  "sent": 0.8668545262416344
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.75
+  },
+  "ota": 0.7320246519694333,
+  "sent": 0.8569918985558295
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.9
+  },
+  "ota": 0.7297082647412454,
+  "sent": 0.8309263825290595
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1
+  },
+  "ota": 0.7327347212844852,
+  "sent": 0.8214159915463192
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.1
+  },
+  "ota": 0.7303592541613235,
+  "sent": 0.8196548080309969
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.25
+  },
+  "ota": 0.7293428322516331,
+  "sent": 0.8108488904543854
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.5
+  },
+  "ota": 0.7313438970891928,
+  "sent": 0.7773864036632617
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.75
+  },
+  "ota": 0.7290246779050993,
+  "sent": 0.7833744276153575
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 2
+  },
+  "ota": 0.7306704359014549,
+  "sent": 0.7650581190560056
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 3
+  },
+  "ota": 0.7250797415159673,
+  "sent": 0.6784078901021486
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.6
+  },
+  "ota": 0.728317927110842,
+  "sent": 0.8760126805213103
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.75
+  },
+  "ota": 0.7290648906907338,
+  "sent": 0.8576963719619585
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.9
+  },
+  "ota": 0.7307455122098807,
+  "sent": 0.8235294117647058
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1
+  },
+  "ota": 0.7310159614445659,
+  "sent": 0.8274040154984149
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.1
+  },
+  "ota": 0.7300369381162508,
+  "sent": 0.8298696724198662
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.25
+  },
+  "ota": 0.732341808478937,
+  "sent": 0.7840789010214865
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.5
+  },
+  "ota": 0.7316673671098632,
+  "sent": 0.7647058823529411
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.75
+  },
+  "ota": 0.7320333179359576,
+  "sent": 0.7523775977456851
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 2
+  },
+  "ota": 0.7326453855730528,
+  "sent": 0.7470940471997182
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 3
+  },
+  "ota": 0.723047175458932,
+  "sent": 0.6759422331806975
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0
+  },
+  "ota": 0.7358406539882422,
+  "sent": 0.3705530116238112
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.025
+  },
+  "ota": 0.7339136875312036,
+  "sent": 0.3599859105318774
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.05
+  },
+  "ota": 0.7347653409491851,
+  "sent": 0.34871433603381474
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.1
+  },
+  "ota": 0.7376478153980168,
+  "sent": 0.3198309263825291
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.2
+  },
+  "ota": 0.7306124994576133,
+  "sent": 0.23529411764705882
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0
+  },
+  "ota": 0.739195307568234,
+  "sent": 0.40401549841493484
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.025
+  },
+  "ota": 0.7374055567539195,
+  "sent": 0.38922155688622756
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.05
+  },
+  "ota": 0.7400993836998079,
+  "sent": 0.36069038393800634
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.1
+  },
+  "ota": 0.7366775810414301,
+  "sent": 0.3367382881296231
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.2
+  },
+  "ota": 0.7319203966117593,
+  "sent": 0.2504402958788306
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0
+  },
+  "ota": 0.7392143434184162,
+  "sent": 0.40718562874251496
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.025
+  },
+  "ota": 0.7385074169168309,
+  "sent": 0.3902782669954209
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.05
+  },
+  "ota": 0.7377762280114979,
+  "sent": 0.3723141951391335
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.1
+  },
+  "ota": 0.7406619766307185,
+  "sent": 0.3321592109897851
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.2
+  },
+  "ota": 0.7338803700423544,
+  "sent": 0.2529059528002818
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0
+  },
+  "ota": 0.7398805775016214,
+  "sent": 0.41317365269461076
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.025
+  },
+  "ota": 0.7392790170902374,
+  "sent": 0.3864036632617119
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.05
+  },
+  "ota": 0.7374032011025053,
+  "sent": 0.3723141951391335
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.1
+  },
+  "ota": 0.7410120661592519,
+  "sent": 0.3349771046143008
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.2
+  },
+  "ota": 0.7335564908045605,
+  "sent": 0.2504402958788306
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0
+  },
+  "ota": 0.7422112571936894,
+  "sent": 0.4096512856639662
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.025
+  },
+  "ota": 0.7378313629277488,
+  "sent": 0.3878126100739697
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.05
+  },
+  "ota": 0.7387550895927242,
+  "sent": 0.36879182810848893
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.1
+  },
+  "ota": 0.7406801306591274,
+  "sent": 0.33462486791123636
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.2
+  },
+  "ota": 0.7338768567155007,
+  "sent": 0.24797463895737937
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0
+  },
+  "ota": 0.7408702321782098,
+  "sent": 0.4103557590700951
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.025
+  },
+  "ota": 0.7402835846203022,
+  "sent": 0.38922155688622756
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.05
+  },
+  "ota": 0.7394307623448684,
+  "sent": 0.3691440648115534
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.1
+  },
+  "ota": 0.7381257712558021,
+  "sent": 0.3349771046143008
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.2
+  },
+  "ota": 0.7328988242920721,
+  "sent": 0.2536104262064107
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0
+  },
+  "ota": 0.7229762823179928,
+  "sent": 0.9728777738640366
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.25
+  },
+  "ota": 0.7236946521287217,
+  "sent": 0.8608665022895385
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.5
+  },
+  "ota": 0.7283156863748252,
+  "sent": 0.8157802042972878
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 1
+  },
+  "ota": 0.7290446557685245,
+  "sent": 0.7569566748855231
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 2
+  },
+  "ota": 0.7306236255451142,
+  "sent": 0.6706586826347305
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0
+  },
+  "ota": 0.7246614500074016,
+  "sent": 0.9105318774216273
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.25
+  },
+  "ota": 0.7265517378642802,
+  "sent": 0.8143712574850299
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.5
+  },
+  "ota": 0.7271776062580679,
+  "sent": 0.7840789010214865
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 1
+  },
+  "ota": 0.730403532206811,
+  "sent": 0.7122226135963368
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 2
+  },
+  "ota": 0.7302298753254226,
+  "sent": 0.6607960549489257
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0
+  },
+  "ota": 0.7275196972651276,
+  "sent": 0.8112011271574499
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.25
+  },
+  "ota": 0.727218405844592,
+  "sent": 0.7368791828108489
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.5
+  },
+  "ota": 0.7313723156885749,
+  "sent": 0.7058823529411765
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 1
+  },
+  "ota": 0.731919558071785,
+  "sent": 0.6248679112363509
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 2
+  },
+  "ota": 0.7295136919267515,
+  "sent": 0.5998591053187742
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0
+  },
+  "ota": 0.7312035901093593,
+  "sent": 0.6703064459316661
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.25
+  },
+  "ota": 0.7338935365051122,
+  "sent": 0.6100739697076435
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.5
+  },
+  "ota": 0.7328758058048784,
+  "sent": 0.5907009510390983
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 1
+  },
+  "ota": 0.732992729065808,
+  "sent": 0.5491370200774921
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 2
+  },
+  "ota": 0.7320294658114093,
+  "sent": 0.4906657273687918
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0
+  },
+  "ota": 0.729996685341986,
+  "sent": 0.5519549137020078
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.25
+  },
+  "ota": 0.7305476360610011,
+  "sent": 0.49559704121169423
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.5
+  },
+  "ota": 0.7283516698588672,
+  "sent": 0.4744628390278267
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 1
+  },
+  "ota": 0.73212017729762,
+  "sent": 0.424092990489609
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 2
+  },
+  "ota": 0.7288784487201097,
+  "sent": 0.3874603733709053
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0
+  },
+  "ota": 0.7289555870304694,
+  "sent": 0.36139485734413523
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.25
+  },
+  "ota": 0.7287558705784973,
+  "sent": 0.31912645297640013
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.5
+  },
+  "ota": 0.7281806962586499,
+  "sent": 0.30433251144769286
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 1
+  },
+  "ota": 0.7268305643838819,
+  "sent": 0.26805213103205355
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 2
+  },
+  "ota": 0.7251772876654452,
+  "sent": 0.23141951391334978
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.7326957842939377,
+  "sent": 0.3663261711870377
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.7351706852349753,
+  "sent": 0.34765762592462135
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7340078846184885,
+  "sent": 0.32264882000704476
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7363067554702084,
+  "sent": 0.31525184924269106
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7359766680129538,
+  "sent": 0.31912645297640013
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.7258315173464959,
+  "sent": 0.33990841845720327
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.7282496976841084,
+  "sent": 0.3166607960549489
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7262476736770098,
+  "sent": 0.30715040507220853
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7288432034937251,
+  "sent": 0.3036280380415639
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7278241817545947,
+  "sent": 0.30503698485382175
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.7343744366399283,
+  "sent": 0.37477985206058473
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.73484418845234,
+  "sent": 0.3448397323001057
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7358131774656171,
+  "sent": 0.32546671363156043
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7359221240616061,
+  "sent": 0.3127861923212399
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7315838535069645,
+  "sent": 0.2268404367735118
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.7284687570505128,
+  "sent": 0.33145473758365623
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.7311794874417787,
+  "sent": 0.3321592109897851
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.7321592308447782,
+  "sent": 0.31454737583656217
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.7268026338383348,
+  "sent": 0.28178936245156744
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.7287859740281404,
+  "sent": 0.21063754843254667
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0
+  },
+  "ota": 0.7388147604526012,
+  "sent": 0.42233180697428674
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.0025
+  },
+  "ota": 0.7397897521538257,
+  "sent": 0.4043677351179993
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.005
+  },
+  "ota": 0.739900444703325,
+  "sent": 0.3966185276505812
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.01
+  },
+  "ota": 0.7380740694908026,
+  "sent": 0.37971116590348714
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.02
+  },
+  "ota": 0.7373194566719798,
+  "sent": 0.3564635435012328
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.03
+  },
+  "ota": 0.7396223698724378,
+  "sent": 0.33532934131736525
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.05
+  },
+  "ota": 0.7349181484878953,
+  "sent": 0.2807326523423741
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.075
+  },
+  "ota": 0.7264254667719541,
+  "sent": 0.17435716801690737
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.1
+  },
+  "ota": 0.7186604213441784,
+  "sent": 0.11447692849594927
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0
+  },
+  "ota": 0.7377038637525544,
+  "sent": 0.42197957027122224
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.0025
+  },
+  "ota": 0.7401258633127281,
+  "sent": 0.40471997182106373
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.005
+  },
+  "ota": 0.7421380885242522,
+  "sent": 0.39415287072912997
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.01
+  },
+  "ota": 0.7392577766121791,
+  "sent": 0.3818245861218739
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.02
+  },
+  "ota": 0.7381944118220065,
+  "sent": 0.355054596688975
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.03
+  },
+  "ota": 0.7372993055518395,
+  "sent": 0.33462486791123636
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.05
+  },
+  "ota": 0.7352483203444733,
+  "sent": 0.27685804860866503
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.075
+  },
+  "ota": 0.7254340129847712,
+  "sent": 0.16872138076787602
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.1
+  },
+  "ota": 0.7183117706432948,
+  "sent": 0.1074321944346601
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0
+  },
+  "ota": 0.7395698458760737,
+  "sent": 0.4269108841141247
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.0025
+  },
+  "ota": 0.738652335652563,
+  "sent": 0.40049313138429027
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.005
+  },
+  "ota": 0.7377019206102724,
+  "sent": 0.39168721380767874
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.01
+  },
+  "ota": 0.7384739687064421,
+  "sent": 0.3740753786544558
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.02
+  },
+  "ota": 0.7378585830435641,
+  "sent": 0.35188446636139487
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.03
+  },
+  "ota": 0.7389413744543062,
+  "sent": 0.33462486791123636
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.05
+  },
+  "ota": 0.7343170676711083,
+  "sent": 0.2634730538922156
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.075
+  },
+  "ota": 0.7235261070598014,
+  "sent": 0.16872138076787602
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.1
+  },
+  "ota": 0.719647903160097,
+  "sent": 0.10602324762240226
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ }
+]

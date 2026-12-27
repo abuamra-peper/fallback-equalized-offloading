@@ -1,0 +1,9 @@
+{
+ "rate_rps": 25, "deadlines_s": [0.15, 0.25, 1.0], "devices": 25,
+ "warmup_s": 10, "prime_s": 4, "measure_s": 120, "drain_s": 5,
+ "burst": {"factor": 5, "on_s": 1.0, "off_s": 9.0},
+ "device_time_s": {"wisdm": 0.05, "speech": 0.04, "ucihar": 0.04},
+ "timeout_s": 5.0, "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5, "nominal_rate_bps": 20e6, "nominal_rtt_s": {"1": 0.0105, "2": 0.0505}, "nominal_service_s": 0.002,
+ "notsent_lowat": 16384
+}

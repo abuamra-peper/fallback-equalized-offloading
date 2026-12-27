@@ -1,0 +1,7 @@
+{"protocol": "frozen_protocol/04_Research_Protocol_v1.0_approved.md",
+ "seeds": [1, 2, 3, 4, 5], "epochs": {"wisdm": 50, "speech": 30, "ucihar": 25}, "batch_size": 64,
+ "optimizer": "AdamW, weight decay 0.01", "schedule": "OneCycleLR per step, peak 4e-3 for local models, 2e-3 for edge and cloud", "label_smoothing": 0.05,
+ "augmentation": "scale N(1,0.1) per channel, noise 0.05, circular shift (any; at most 10 frames for speech)", "selection": "none; last-epoch weights",
+ "folds": "5, by person, numpy default_rng(7) permutation of development people", "torch_seed": "1000*seed+fold, fold 5 = final model; speech: seed",
+ "tiers": {"wisdm": {"local": 7042, "local-small": 2594, "local-large": "edge", "edge": 77554, "cloud": 706194}, "speech": {"local": 9867, "local-small": 3803, "local-large": "edge", "local-BC": 9991, "edge": 87363, "cloud": 721715}, "ucihar": {"local": 9550, "edge": 77542, "cloud": 705606}},
+ "speech_split": "official: trained on 2,112 train speakers, held-out logits on 256 validation speakers"}

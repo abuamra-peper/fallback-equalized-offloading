@@ -1,0 +1,1832 @@
+[
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 1
+  },
+  "ota": 0.9375973744615438,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.3,
+   "tier": 2
+  },
+  "ota": 0.9383509354914039,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 1
+  },
+  "ota": 0.9417336485792579,
+  "sent": 0.04614300810144417
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.4,
+   "tier": 2
+  },
+  "ota": 0.941455983927161,
+  "sent": 0.04614300810144417
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 1
+  },
+  "ota": 0.9447110348625787,
+  "sent": 0.07256076083127862
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.5,
+   "tier": 2
+  },
+  "ota": 0.943389559250905,
+  "sent": 0.07256076083127862
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 1
+  },
+  "ota": 0.9493847479810225,
+  "sent": 0.10707995773159563
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.6,
+   "tier": 2
+  },
+  "ota": 0.9475184959508196,
+  "sent": 0.10707995773159563
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 1
+  },
+  "ota": 0.9510516163286676,
+  "sent": 0.12257837266643185
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.65,
+   "tier": 2
+  },
+  "ota": 0.9488280933609855,
+  "sent": 0.12257837266643185
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 1
+  },
+  "ota": 0.950052311808764,
+  "sent": 0.1366678407890102
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.7,
+   "tier": 2
+  },
+  "ota": 0.9481517475514628,
+  "sent": 0.1366678407890102
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 1
+  },
+  "ota": 0.9510443892241348,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.75,
+   "tier": 2
+  },
+  "ota": 0.947818852820189,
+  "sent": 0.15991546319126454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 1
+  },
+  "ota": 0.9507402272074711,
+  "sent": 0.19337794998238816
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.8,
+   "tier": 2
+  },
+  "ota": 0.9484982393519157,
+  "sent": 0.19337794998238816
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 1
+  },
+  "ota": 0.9507779613918079,
+  "sent": 0.23952095808383234
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.85,
+   "tier": 2
+  },
+  "ota": 0.9479261374261062,
+  "sent": 0.23952095808383234
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 1
+  },
+  "ota": 0.9520993428022226,
+  "sent": 0.2997534343078549
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.9,
+   "tier": 2
+  },
+  "ota": 0.9472964098739642,
+  "sent": 0.2997534343078549
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 1
+  },
+  "ota": 0.9527616049141634,
+  "sent": 0.35470235998591054
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.925,
+   "tier": 2
+  },
+  "ota": 0.9476425204412859,
+  "sent": 0.35470235998591054
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 1
+  },
+  "ota": 0.9504654569371394,
+  "sent": 0.4399436421275097
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.95,
+   "tier": 2
+  },
+  "ota": 0.9435499774595243,
+  "sent": 0.4399436421275097
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 1
+  },
+  "ota": 0.9497825463569114,
+  "sent": 0.5642831983092639
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.97,
+   "tier": 2
+  },
+  "ota": 0.9440230091525084,
+  "sent": 0.5642831983092639
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 1
+  },
+  "ota": 0.9500815627600969,
+  "sent": 0.7477985206058472
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.985,
+   "tier": 2
+  },
+  "ota": 0.9453506128042335,
+  "sent": 0.7477985206058472
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 1
+  },
+  "ota": 0.9497928775711746,
+  "sent": 0.9302571327932371
+ },
+ {
+  "dataset": "speech",
+  "policy": "B4",
+  "params": {
+   "theta": 0.995,
+   "tier": 2
+  },
+  "ota": 0.9446304459756056,
+  "sent": 0.9302571327932371
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.6
+  },
+  "ota": 0.9482743626446823,
+  "sent": 0.7122226135963368
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.75
+  },
+  "ota": 0.9486135252493397,
+  "sent": 0.6791123635082775
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 0.9
+  },
+  "ota": 0.9499240044812789,
+  "sent": 0.6773511799929552
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1
+  },
+  "ota": 0.948920318771084,
+  "sent": 0.6822824938358577
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.1
+  },
+  "ota": 0.9485936849867604,
+  "sent": 0.6572736879182811
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.25
+  },
+  "ota": 0.9485905421732936,
+  "sent": 0.6470588235294118
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.5
+  },
+  "ota": 0.9489919946691321,
+  "sent": 0.644945403311025
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 1.75
+  },
+  "ota": 0.9475150450498251,
+  "sent": 0.6312081718915111
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 2
+  },
+  "ota": 0.9475271259473956,
+  "sent": 0.6259246213455442
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 1,
+   "safety": 3
+  },
+  "ota": 0.9473084498244642,
+  "sent": 0.5882352941176471
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.6
+  },
+  "ota": 0.9492491292112918,
+  "sent": 0.7034166960197252
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.75
+  },
+  "ota": 0.9489518694197502,
+  "sent": 0.6667840789010215
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 0.9
+  },
+  "ota": 0.9492694807822571,
+  "sent": 0.6787601268052131
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1
+  },
+  "ota": 0.9499060896074316,
+  "sent": 0.6724198661500528
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.1
+  },
+  "ota": 0.9482725495738488,
+  "sent": 0.6727721028531173
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.25
+  },
+  "ota": 0.9486140365577258,
+  "sent": 0.6618527650581191
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.5
+  },
+  "ota": 0.9486625885828255,
+  "sent": 0.6326171187037689
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 1.75
+  },
+  "ota": 0.9472023154605411,
+  "sent": 0.6083127861923212
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 2
+  },
+  "ota": 0.9471909019736795,
+  "sent": 0.6245156745332864
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 2,
+   "safety": 3
+  },
+  "ota": 0.947130184969606,
+  "sent": 0.5921098978513561
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.6
+  },
+  "ota": 0.9489522189791441,
+  "sent": 0.6622050017611835
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.75
+  },
+  "ota": 0.9502632691771989,
+  "sent": 0.6826347305389222
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 0.9
+  },
+  "ota": 0.9479456239690845,
+  "sent": 0.584360690383938
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1
+  },
+  "ota": 0.9492464977062112,
+  "sent": 0.6290947516731243
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.1
+  },
+  "ota": 0.949618862281376,
+  "sent": 0.636491722437478
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.25
+  },
+  "ota": 0.9506018995213803,
+  "sent": 0.6615005283550546
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.5
+  },
+  "ota": 0.9492745362562736,
+  "sent": 0.6541035575907009
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 1.75
+  },
+  "ota": 0.9465446489480528,
+  "sent": 0.5815427967594223
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 2
+  },
+  "ota": 0.9475271259473956,
+  "sent": 0.6216977809087707
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5a",
+  "params": {
+   "window": 5,
+   "safety": 3
+  },
+  "ota": 0.9483396298724446,
+  "sent": 0.5177879535047551
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0
+  },
+  "ota": 0.9512999885474687,
+  "sent": 0.13455442057062345
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.025
+  },
+  "ota": 0.9489720190000106,
+  "sent": 0.11060232476224023
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.05
+  },
+  "ota": 0.9473014755784227,
+  "sent": 0.09792180345191968
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.1
+  },
+  "ota": 0.9488721303310348,
+  "sent": 0.08312786192321239
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.25,
+   "margin": 0.2
+  },
+  "ota": 0.9453213687812372,
+  "sent": 0.06199365973934484
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0
+  },
+  "ota": 0.9493196108819324,
+  "sent": 0.1401902078196548
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.025
+  },
+  "ota": 0.9491900842248401,
+  "sent": 0.11553363860514265
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.05
+  },
+  "ota": 0.9478183764241318,
+  "sent": 0.10355759070095104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.1
+  },
+  "ota": 0.9489777933185579,
+  "sent": 0.08876364917224375
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 0.5,
+   "margin": 0.2
+  },
+  "ota": 0.9441297157088935,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0
+  },
+  "ota": 0.9479814121775925,
+  "sent": 0.13244100035223672
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.025
+  },
+  "ota": 0.9478613736186299,
+  "sent": 0.11271574498062698
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.05
+  },
+  "ota": 0.9472839172596266,
+  "sent": 0.10496653751320888
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.1
+  },
+  "ota": 0.9485245562560801,
+  "sent": 0.08841141246917929
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1,
+   "margin": 0.2
+  },
+  "ota": 0.9446758218719591,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0
+  },
+  "ota": 0.9507887986346838,
+  "sent": 0.14406481155336387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.025
+  },
+  "ota": 0.9469990245413299,
+  "sent": 0.11060232476224023
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.05
+  },
+  "ota": 0.9468383799063315,
+  "sent": 0.10355759070095104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.1
+  },
+  "ota": 0.9481842149323277,
+  "sent": 0.09017259598450159
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 2,
+   "margin": 0.2
+  },
+  "ota": 0.9454500535504461,
+  "sent": 0.06481155336386052
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0
+  },
+  "ota": 0.9487868519734475,
+  "sent": 0.13983797111659035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.025
+  },
+  "ota": 0.9479900583878386,
+  "sent": 0.11694258541740049
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.05
+  },
+  "ota": 0.9474938241308628,
+  "sent": 0.10250088059175766
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.1
+  },
+  "ota": 0.9469883754776551,
+  "sent": 0.08559351884466361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 4,
+   "margin": 0.2
+  },
+  "ota": 0.9443099446581233,
+  "sent": 0.0623458964424093
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0
+  },
+  "ota": 0.948650901394066,
+  "sent": 0.1377245508982036
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.025
+  },
+  "ota": 0.9478519242261398,
+  "sent": 0.11659034871433603
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.05
+  },
+  "ota": 0.9476189955732178,
+  "sent": 0.1056710109193378
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.1
+  },
+  "ota": 0.9475209092515249,
+  "sent": 0.08735470235998591
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5b",
+  "params": {
+   "capacity": 1000000000.0,
+   "margin": 0.2
+  },
+  "ota": 0.945673162297491,
+  "sent": 0.06516379006692498
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0
+  },
+  "ota": 0.9482465033370463,
+  "sent": 0.302923564635435
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.25
+  },
+  "ota": 0.9480747398691738,
+  "sent": 0.19373018668545264
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 0.5
+  },
+  "ota": 0.9485075479494066,
+  "sent": 0.17013032758013386
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 1
+  },
+  "ota": 0.9488373632528366,
+  "sent": 0.14406481155336387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.02,
+   "slope": 2
+  },
+  "ota": 0.9482280539612922,
+  "sent": 0.10884114124691793
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0
+  },
+  "ota": 0.9491881366519617,
+  "sent": 0.21415991546319127
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.25
+  },
+  "ota": 0.9485128109595677,
+  "sent": 0.1497005988023952
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 0.5
+  },
+  "ota": 0.9476299155052432,
+  "sent": 0.13878126100739696
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 1
+  },
+  "ota": 0.9467576691126903,
+  "sent": 0.11764705882352941
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.05,
+   "slope": 2
+  },
+  "ota": 0.9463516283037081,
+  "sent": 0.09334272631208172
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0
+  },
+  "ota": 0.9481684627541254,
+  "sent": 0.1497005988023952
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.25
+  },
+  "ota": 0.9465882811996471,
+  "sent": 0.11377245508982035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 0.5
+  },
+  "ota": 0.945831646545596,
+  "sent": 0.10531877421627334
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 1
+  },
+  "ota": 0.9458358329279248,
+  "sent": 0.08700246565692145
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.1,
+   "slope": 2
+  },
+  "ota": 0.9487135395648774,
+  "sent": 0.07432194434660092
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0
+  },
+  "ota": 0.9478338957489203,
+  "sent": 0.09299048960901726
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.25
+  },
+  "ota": 0.945841607246472,
+  "sent": 0.07044734061289186
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 0.5
+  },
+  "ota": 0.9457647403591821,
+  "sent": 0.0641070799577316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 1
+  },
+  "ota": 0.9431357129028872,
+  "sent": 0.05318774216273336
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.2,
+   "slope": 2
+  },
+  "ota": 0.9416004982839484,
+  "sent": 0.040859457555477284
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0
+  },
+  "ota": 0.9411217874353431,
+  "sent": 0.054596688974991196
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.25
+  },
+  "ota": 0.9403334720592742,
+  "sent": 0.042620641070799575
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 0.5
+  },
+  "ota": 0.9394522875826175,
+  "sent": 0.03804156393096161
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 1
+  },
+  "ota": 0.9391656838847497,
+  "sent": 0.0320535399788658
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.3,
+   "slope": 2
+  },
+  "ota": 0.9380599201215125,
+  "sent": 0.023599859105318775
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0
+  },
+  "ota": 0.9372398243802927,
+  "sent": 0.023247622402254316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.25
+  },
+  "ota": 0.9369302763101154,
+  "sent": 0.019725255371609723
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 0.5
+  },
+  "ota": 0.9369374647109119,
+  "sent": 0.017259598450158505
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 1
+  },
+  "ota": 0.9376239095700833,
+  "sent": 0.014793941528707291
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5c",
+  "params": {
+   "theta": 0.45,
+   "slope": 2
+  },
+  "ota": 0.9381690565019997,
+  "sent": 0.013384994716449454
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9480254528875354,
+  "sent": 0.11588587530820711
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9452244903527329,
+  "sent": 0.09721733004579076
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9462673420811605,
+  "sent": 0.08770693906305037
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9461345096333593,
+  "sent": 0.07713983797111659
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9441056713104353,
+  "sent": 0.06903839380063402
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9501431343287228,
+  "sent": 0.1021486438886932
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9480787413089897,
+  "sent": 0.09052483268756605
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9490708187243606,
+  "sent": 0.08383233532934131
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9470552996739283,
+  "sent": 0.07326523423740754
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.2,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9448144882941338,
+  "sent": 0.06762944698837618
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9480245710657622,
+  "sent": 0.11482916519901373
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9458867524646737,
+  "sent": 0.09756956674885522
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9469201548006113,
+  "sent": 0.0891158858753082
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9464685113191182,
+  "sent": 0.07819654808030997
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9434606357095433,
+  "sent": 0.05389221556886228
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9490630803114415,
+  "sent": 0.10109193377949982
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9482631953461882,
+  "sent": 0.09017259598450159
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9484059251073393,
+  "sent": 0.08348009862627685
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9463809566644171,
+  "sent": 0.07150405072208524
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 0.35,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.94259787741512,
+  "sent": 0.054948925678055656
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0
+  },
+  "ota": 0.9478023441404906,
+  "sent": 0.11799929552659387
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9464590232228919,
+  "sent": 0.09792180345191968
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.05
+  },
+  "ota": 0.9490233433270933,
+  "sent": 0.09228601620288834
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9446046988195805,
+  "sent": 0.07784431137724551
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9431281889010327,
+  "sent": 0.05635787249031349
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0
+  },
+  "ota": 0.9487306335029309,
+  "sent": 0.10426206410707996
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.025
+  },
+  "ota": 0.9492532312559079,
+  "sent": 0.09404719971821064
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.05
+  },
+  "ota": 0.948731144811317,
+  "sent": 0.08559351884466361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.1
+  },
+  "ota": 0.9467228528654177,
+  "sent": 0.07326523423740754
+ },
+ {
+  "dataset": "speech",
+  "policy": "B5d",
+  "params": {
+   "rho": 1,
+   "w_time": 0.1,
+   "w_bytes": 0.2
+  },
+  "ota": 0.9425952459100395,
+  "sent": 0.055301162381120116
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0
+  },
+  "ota": 0.949055860133342,
+  "sent": 0.7143360338147235
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.0025
+  },
+  "ota": 0.9486956938524305,
+  "sent": 0.2053539978865798
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.005
+  },
+  "ota": 0.9513524173255861,
+  "sent": 0.19302571327932372
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.01
+  },
+  "ota": 0.951105203296007,
+  "sent": 0.17330045790771398
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.02
+  },
+  "ota": 0.9496939935091119,
+  "sent": 0.13948573441352588
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.03
+  },
+  "ota": 0.9486470574896182,
+  "sent": 0.12962310672772104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.05
+  },
+  "ota": 0.9485340443542098,
+  "sent": 0.10919337794998239
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.075
+  },
+  "ota": 0.9491945954865796,
+  "sent": 0.09299048960901726
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.1
+  },
+  "ota": 0.9461198606163311,
+  "sent": 0.07608312786192321
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 1,
+   "cost": 0.15
+  },
+  "ota": 0.9421185600952026,
+  "sent": 0.042620641070799575
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0
+  },
+  "ota": 0.949418657919334,
+  "sent": 0.7590700951039099
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.0025
+  },
+  "ota": 0.9513567985158774,
+  "sent": 0.20641070799577316
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.005
+  },
+  "ota": 0.9522134753658926,
+  "sent": 0.1923212398731948
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.01
+  },
+  "ota": 0.9520878313188877,
+  "sent": 0.1704825642831983
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.02
+  },
+  "ota": 0.9490040422514232,
+  "sent": 0.13983797111659035
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.03
+  },
+  "ota": 0.9488629004264906,
+  "sent": 0.12680521310320536
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.05
+  },
+  "ota": 0.949271585417222,
+  "sent": 0.11165903487143361
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.075
+  },
+  "ota": 0.9475412995281302,
+  "sent": 0.08700246565692145
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.1
+  },
+  "ota": 0.9454549669993099,
+  "sent": 0.07115181401902078
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 3,
+   "cost": 0.15
+  },
+  "ota": 0.942139656486253,
+  "sent": 0.038393800634026067
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0
+  },
+  "ota": 0.9485097539702764,
+  "sent": 0.7474462839027827
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.0025
+  },
+  "ota": 0.9501287130216443,
+  "sent": 0.21169425854174004
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.005
+  },
+  "ota": 0.9512033422816755,
+  "sent": 0.19549137020077492
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.01
+  },
+  "ota": 0.9500064261991705,
+  "sent": 0.16731243395561818
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.02
+  },
+  "ota": 0.9518693181712952,
+  "sent": 0.1412469179288482
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.03
+  },
+  "ota": 0.9499427856132665,
+  "sent": 0.12962310672772104
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.05
+  },
+  "ota": 0.949271585417222,
+  "sent": 0.10778443113772455
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.075
+  },
+  "ota": 0.9466689687978644,
+  "sent": 0.07960549489256781
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.1
+  },
+  "ota": 0.944452992268686,
+  "sent": 0.06727721028531172
+ },
+ {
+  "dataset": "speech",
+  "policy": "B6",
+  "params": {
+   "tau": 10,
+   "cost": 0.15
+  },
+  "ota": 0.93912304452697,
+  "sent": 0.03240577668193026
+ }
+]

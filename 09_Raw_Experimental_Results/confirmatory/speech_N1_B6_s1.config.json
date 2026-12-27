@@ -1,0 +1,58 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.04,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "speech",
+ "condition": "N1",
+ "policy": "B6",
+ "params": {
+  "tau": 3,
+  "cost": 0.005
+ },
+ "seed": 1,
+ "model_seed": 1,
+ "split": "test",
+ "out": "../final_runs/confirmatory/speech_N1_B6_s1",
+ "t0": 45477.723109773,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 45487.723109773,
+ "t_stop": 45607.723109773,
+ "t_end": 45613.723109773,
+ "workload": "../final_runs/confirmatory/speech_N1_B6_s1.workload.npz",
+ "data": "../tdata/speech_test_X.npy",
+ "models": [
+  "../final/speech/seed1/local.onnx",
+  "../final/speech/seed1/edge.onnx",
+  "../final/speech/seed1/cloud.onnx"
+ ],
+ "oof_local": null,
+ "calibration": "../tdata/speech_cal_seed1.json"
+}

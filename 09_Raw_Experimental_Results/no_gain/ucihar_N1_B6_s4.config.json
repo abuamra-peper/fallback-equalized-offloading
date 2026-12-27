@@ -1,0 +1,58 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.04,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "ucihar",
+ "condition": "N1",
+ "policy": "B6",
+ "params": {
+  "tau": 1,
+  "cost": 0
+ },
+ "seed": 4,
+ "model_seed": 4,
+ "split": "test",
+ "out": "../final_runs/no_gain/ucihar_N1_B6_s4",
+ "t0": 99144.676906786,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 99154.676906786,
+ "t_stop": 99274.676906786,
+ "t_end": 99280.676906786,
+ "workload": "../final_runs/no_gain/ucihar_N1_B6_s4.workload.npz",
+ "data": "../tdata/ucihar_test_X.npy",
+ "models": [
+  "../final/ucihar/seed4/local.onnx",
+  "../final/ucihar/seed4/edge.onnx",
+  "../final/ucihar/seed4/cloud.onnx"
+ ],
+ "oof_local": null,
+ "calibration": "../tdata/ucihar_cal_seed4.json"
+}

@@ -1,0 +1,1 @@
+draws 100000000 lost 0.050028 (sd 0.000022) variance ratio across streams 1.0032 (sd 0.0224)

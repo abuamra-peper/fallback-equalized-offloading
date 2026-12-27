@@ -1,0 +1,277 @@
+> **Redacted copy for publication.** This is the protocol as frozen on December 22, 2026, before the test data were used. Its status lines read "not frozen" and "pending" because approval was given to exactly this text. The approval and all later changes are recorded in `04_Research_Protocol.md`, Section 14.
+>
+> **What was changed:** personal names were replaced by roles (the lead author, co-author A, co-author B), and the note on where the approval was given was removed. Approval dates and times, who decided what by role, and all scientific content are unchanged. This notice was added.
+>
+> **The SHA-256 of this copy therefore differs from that of the frozen original,** which is `0826f607d3ad1fd84b1aee13ec01fb90d7a0852e1c32b2fdd5e20c2afb4a1685`. The authors keep the original. The protocol was not registered publicly, so readers cannot verify its date independently.
+
+# 04 Research Protocol
+
+**Version:** 1.0 release candidate, December 22, 2026. **Status: NOT FROZEN.** It becomes frozen only when the lead author approves it. No confirmatory run may start before that.
+
+**Reviewers:** the lead author (questions, thresholds, approval), co-author A (datasets, algorithm fairness), co-author B (network conditions, workloads, deadlines).
+**Basis:** the project charter and `phase1_literature/03_Novelty_Assessment.md`. The lead author chose the evaluation-led framing on December 22, 2026.
+
+Values marked **[P]** are choices made for this study, not published standards. They become fixed when the lead author approves the protocol.
+
+## 1. Purpose and claims
+
+The study asks **when offloading inference is worthwhile and when it is unnecessary**, once every method has the same local fallback, and whether adaptive placement then earns its complexity. A tie or a loss for adaptive placement is a valid result and will be reported.
+
+The lead author chose this framing on December 22, 2026, after the pilot gate was missed (Section 2). It keeps the evaluation-led contribution and adds one axis: how much accuracy the cloud can add.
+
+- **Lead (C2, tested by H3):** comparison with an equal local fallback for every method, reported with and without it.
+- **Second (C3, partly distinct):** a map of conditions where offloading and adaptive placement help, tie or lose, by cloud accuracy gain, bandwidth, delay, loss, load and deadline.
+- **Supporting (C1, not novel):** the decision rule in Section 6, described as an implementation of known ideas.
+
+**What counts as a finding.** With a fallback, if late replies are independent of the input, the gain from always sending is simply the accuracy gap times the share of replies on time. That is arithmetic, not a result. Every static policy's OTA is therefore shown next to this prediction, computed from each tier's test accuracy gap and its measured on-time share. The findings are the departures from it, the effect of congestion that a policy causes itself, the value of choosing which inputs to send, bytes saved at equal accuracy, and verdicts that change with the fallback.
+
+## 2. Pilot result and what it changed
+
+The pilot (`pilot_accuracy_gap/`) compared tiers on people not used for training. Test people were not touched. Gaps are cloud minus local in macro-F1 points, with 95% intervals that resample people.
+
+| Dataset | Local | Edge | Cloud | Cloud minus local | At least 2 points? |
+|---|---|---|---|---|---|
+| UCI-HAR (21 people) | 94.5 | 93.6 | 93.5 | -1.0 [-1.9, -0.2] | No |
+| PAMAP2 (6 people) | 69.3 | 65.3 | 69.6 | +0.2 [-1.7, 2.7] | No |
+| WISDM watch (36 people), stronger local model | 71.0 | 73.2 | 73.9 | +3.0 [1.3, 4.5] | **Yes** |
+| WISDM watch, our own local model | 70.2 | 73.2 | 73.9 | +3.7 [2.5, 5.1] | Not used for the gate |
+| Speech Commands (256 speakers), stronger local model | 94.3 | 95.8 | 96.2 | +1.9 [1.3, 2.7] | **No, just under** |
+| Speech Commands, our own local model | 93.8 | 95.8 | 96.2 | +2.4 [1.7, 3.1] | Not used for the gate |
+
+Seeds and epochs: WISDM one seed, 50 epochs; Speech Commands one seed, 30 epochs; UCI-HAR and PAMAP2 25 epochs, two seeds for local and cloud and one for edge.
+
+**Result. The gate is not met.** It needs two datasets and only WISDM passes. At 15 epochs Speech Commands showed +2.5 against the stronger local model. Under a rule written beforehand, longer training replaced that result and the gap fell to +1.9. It is a real gap, but below the threshold, and the threshold is not changed after the fact. WISDM had the same check: its gap moved from +4.5 to +3.7. Against a stronger local model, a widened version of the published MicroHAR, it is +3.0 and still passes, although the interval now reaches below 2.
+
+**Response, chosen by the lead author on December 22, 2026.** Following the charter's fallback, the paper is framed as a study of when offloading is worthwhile and when it is unnecessary. The three datasets are three levels of what the cloud can add: nothing (UCI-HAR), a little (Speech Commands) and more (WISDM). The size of the gap becomes one axis of the operating-region map. The experiments stay the same.
+
+**What it changed**
+
+1. Speech Commands was added after UCI-HAR and PAMAP2 showed no gap.
+2. UCI-HAR stays as the case where offloading cannot help. The local model is already as good, so a sound policy should stay local.
+3. Offloading only the least confident inputs keeps most of the gain: 20% of Speech Commands clips give 96.4% accuracy against 96.5% for sending all (with our local model), and 50% of WISDM windows match or slightly beat sending all (74.0% against 73.2%, with the stronger local model). The main benefit to test is therefore fewer bytes at equal accuracy (Section 3).
+
+## 3. Research questions and hypotheses
+
+On-time accuracy (OTA) is the share of all requests answered correctly by their deadline. "Points" are percentage points of OTA.
+
+| RQ | Hypothesis | Rejected if |
+|---|---|---|
+| RQ1. When does adaptive placement beat static placement? | **H1. Capacity-limited conditions** (N2, N4, N8). With equal fallback, B6 beats each of B1, B2 and B3 by at least 1 point, because always sending overloads the link. | Against any of the three, the estimate is under 1 point or the interval includes 0. Judged per dataset and condition. |
+| | **H2. Conditions with spare capacity** (N1, N3, N5). B6 is not worse than any of B1, B2 and B3 by more than 1 point, while sending at least 30% fewer bytes than whichever of B2 and B3 has the higher OTA. | Any lower bound is below -1 point, or the lower bound of the byte saving is under 30%. |
+| RQ1, method | **H3.** Giving static baselines the same fallback changes the verdict (win, tie, loss) in at least one quarter of dataset-condition-deadline cells. | It changes fewer. |
+| RQ2. Fewer late results without losing accuracy? | **H4.** B6 is not worse than local-only (B1) by more than 1 point in any condition. | The lower bound is below -1 in any condition. |
+| | **H5.** Among requests sent out, B6 has a lower late-reply share than cloud-only (B3) under N2 to N6 and N8. | The interval includes 0 or favours B3. |
+| RQ3. Effect of bandwidth change, congestion and outages? | **H6.** B6 and the strongest literature baseline (B5b) differ in OTA under N2, N4 and N6. Two-sided test. | The interval includes 0. The sign shows which is better. |
+| RQ4. Trade-offs among accuracy, tail latency, bytes and overhead? | **H7.** The 99th percentile of B6 decision time is below 1 ms. | It is 1 ms or more. |
+
+For H1 and H2, outages (N6) and bursty requests (N7) are exploratory, because it is not clear in advance which group they belong to.
+
+**Why H1 and H2 are split.** With a fallback, sending everything costs bytes but almost no accuracy: a late reply simply returns the local answer. A check on pilot answers with assumed lateness put adaptive placement only 0.0 to 0.1 points above the best static policy on Speech Commands and 0.4 to 1.1 on WISDM when lateness does not depend on load. The benefit should therefore appear as fewer bytes, or as accuracy only where always sending causes the congestion itself. A single claim that adaptive placement is more accurate everywhere would very likely fail.
+
+**Prediction for the no-gain dataset (descriptive).** On UCI-HAR, B6 should send fewer than 10% of requests **[P]** and stay within 1 point of local-only, while B2 and B3 should gain nothing for the bytes they send. If B6 sends more, its gain estimate is wrong, and that is reported.
+
+**Can H1 be resolved?** OTA depends on the accuracy gap, which on WISDM is 2.5 points (3.3 with the best selective sending), not on the 3.0-point macro-F1 gap. Resampling 15 people from the pilot, the comparison with local-only passes in about 85% of draws when 60% or more of replies are on time, and 77% when 40% are. This is before Holm correction, treats lateness as independent of the input, and covers only one of H1's three comparisons, so H1 as a whole is less likely to pass. A failed H1 may mean too little precision, not absence of an effect, and will be reported with its interval.
+
+**How H3 is counted.** A cell is one main dataset, one condition and one deadline, so there are 48. In each, B6 with its fallback is compared with the better of B2 and B3, first without and then with the fallback for that static policy, and labelled win, tie, loss or unresolved by the rule in Section 4. A cell counts if the label differs. Moves into or out of "unresolved" are counted separately and do not count towards the quarter.
+
+H3 needs care. A fallback can only raise a static baseline's OTA, so the direction is fixed by construction. The hypothesis is therefore about whether the size is enough to change conclusions.
+
+## 4. Outcomes and thresholds
+
+| Type | Measure |
+|---|---|
+| **Primary** | On-time accuracy with equal fallback |
+| Secondary | On-time accuracy without fallback; accuracy and macro-F1 of delivered answers; deadline miss ratio; late-reply share; P50, P95 and P99 end-to-end latency; P50, P95 and P99 uncapped remote latency; bytes per request (co-primary for H2); throughput; decision time; CPU and memory use |
+
+With a fallback, miss ratio and P99 are capped by design. They are never presented alone as evidence for a method, and uncapped remote latency is always shown beside them.
+
+| Threshold | Value | Reason |
+|---|---|---|
+| Smallest meaningful OTA difference | 1 point **[P]** | The whole cloud-minus-local gap is only about 2 to 3 points, so a 2-point threshold would rule out almost any win. From pilot answers with the current local models, 15 WISDM test people give interval half-widths of about 0.5 to 1.0 points against the best static policy and 1.0 to 2.2 against local-only. |
+| Smallest meaningful byte saving | 30% **[P]** | Judgment |
+| Allowed accuracy loss against local-only | 1 point **[P]** | Same scale |
+| Win / tie / loss | Win: estimate at least +1 and 95% interval above 0. Loss: the mirror image. Tie: 90% interval inside -1 to +1. Otherwise **unresolved**. | Unresolved cells are shown as such, never as ties. |
+
+Bytes are measured volume. No monetary cost is reported.
+
+## 5. Datasets and models
+
+Details, licences, splits and checks are in `05_Dataset_Manifest.md`.
+
+| Role | Dataset | Reason |
+|---|---|---|
+| Main | WISDM 2019, watch | Largest gap, 18 classes, 51 people |
+| Main | Speech Commands v2 | Small gap (gate not passed), 2,618 speakers, and a payload about 7 times larger, so bandwidth matters |
+| Boundary case | UCI-HAR | No gap, so offloading should not help |
+| Not used | PAMAP2 | No clear gap and too few people; its pilot result is still reported |
+
+- Splits are by person. Test subjects are used only in the final runs.
+- Models: local (at most 10,000 parameters), edge (about 80,000), cloud (about 700,000). All are trained on development subjects with one shared recipe and fixed epochs (WISDM 50, Speech Commands 30, UCI-HAR 25), then exported to ONNX Runtime.
+- **Gap varied inside each dataset.** Three datasets also differ in sensor, classes and payload, so they cannot isolate the effect of the accuracy gap. Each main dataset therefore gets three local model sizes with the same data and payload: small, main and larger. On WISDM these are MicroHAR (2,594 parameters, gap +6.7 points), widened MicroHAR (7,042, +3.0) and the edge-size model (77,554, +0.7). On Speech Commands they are our small model (3,803), our main model (9,867) and the edge-size model (87,363). Only the main size is emulated. The other two enter the simulated map, with their own device times.
+- Five training seeds. Run *k* uses the models from seed *k*, so model variation is part of the interval.
+- Calibration (temperature scaling) and gain curves are fitted on out-of-fold development predictions.
+
+## 6. Policies
+
+Each request is first answered by the local model. A policy then decides whether to send the input to the edge or cloud.
+
+| ID | Policy | Uses |
+|---|---|---|
+| B1 | Local only | nothing |
+| B2 | Edge only | nothing |
+| B3 | Cloud only | nothing |
+| B4 | Confidence threshold, hierarchical inference [alatat2023] | confidence |
+| B5a | Deadline and bandwidth, no confidence, in the style of [nigade2024] | network, deadline |
+| **B5b** | Calibrated confidence, bandwidth and deadline, in the style of [tan2022]. Strong literature baseline. | confidence, network, deadline |
+| B5c | Entropy with bandwidth and round-trip time, in the style of [asghari2026] | confidence, network |
+| B5d | Risk, forecast finish and bytes, adapted from [wolk2026] | confidence, network, deadline |
+| B6 | Rule below | confidence, latency distribution, deadline, bytes |
+| Oracle | Knows each tier's answer and arrival time. Computed afterwards from separate probe runs as an approximate upper bound. | everything |
+
+**B6.** With calibrated local confidence *c*, choose the tier *j* that maximises
+
+    P(T_j <= D - t_elapsed | recent observations) * gain_j(c) - lambda * bytes_j
+
+and keep the local answer if no tier has a positive value. If the reply is late or lost, the local answer is delivered at the deadline.
+
+**Rules for fairness**
+
+1. Every policy has the same models, inputs, serialisation, transport, timeouts and network estimator inputs.
+2. Every policy has the same fallback. Results without fallback come from the same logs, by counting a late or lost reply as a miss. This is exact because the fallback does not change what is sent.
+3. Every tunable policy gets 30 configurations **[P]** on development subjects, with separate network seeds. The best mean OTA wins. Test data never tunes anything.
+4. Adapted baselines are labelled "adapted", with every change listed. B5c is built from the abstract of [asghari2026] only. It is called "inspired by", never a reproduction, and no claim is made about that paper's own performance.
+5. B2 and B3 skip waiting for the local answer before sending, so they are not slowed by a step they do not need.
+
+## 7. Testbed
+
+One machine with 4 CPU cores. **All results are emulated and must be labelled so.** Model execution, packets, queues and decisions are real; the network and the device speed are not.
+
+- **Topology:** device, access link, edge, wide-area link, cloud. Cloud traffic crosses both links.
+- **Network:** a userspace packet emulator between network namespaces (`emulator_validation/code/netemu.c`), because `tc netem` is unavailable here. It passes real packets and emulates rate, queue, delay, loss, background traffic and outages on both links.
+- **Transport:** TCP on connections that stay open during a run and are opened during warm-up **[P]**.
+- **Cores:** load generator and policy, emulator, edge server, cloud server, one core each. Edge and cloud cores are the same speed, so the cloud tier represents a larger model farther away, not faster hardware.
+- **Device time:** the local model runs for real, but its completion time is set by a device profile of 40 ms **[P]**, with 20 and 130 ms as sensitivity values. Basis: Burzer et al., "MicroHAR", arXiv 2612.11125, measured full int8 deployments on an nRF5340 (Cortex-M33, 128 MHz). Its two smallest neural models take 42.3 and 131 ms per UCI-HAR window, and 7.0 and 23.5 ms on a smaller WISDM input (Table 13). For operation counts like ours, its running example gives 16.3 ms for 0.207M and 33.0 ms for 0.196M (Table 2, estimated by its cost model). Scaling these to our 0.21M to 0.29M-operation models gives about 17 to 49 ms. Our own models have not been timed on a microcontroller.
+- **Local model for WISDM:** the widened MicroHAR (0.63M operations), because it is the strongest one under 10,000 parameters. At the paper's rate for MicroHAR it would need about 50 ms, so WISDM uses 50 ms instead of 40 **[P]**.
+- **Which local model for speech:** the stronger one (BC-ResNet-1, 2.4M operations) would need roughly 190 to 400 ms by the same scaling, so it would miss the 150 ms deadline and probably the 250 ms one. Proposed: use our 0.28M-operation model in the main runs and the stronger one, with its own device time, as a sensitivity check **[P]**.
+
+**Emulator acceptance (measured December 22, `emulator_validation/`).** Limits: median added delay within 2 ms, P99 within 5 ms, throughput within 5%, and loss consistent with the configured value in an exact binomial test at 5%, Holm-corrected across all lossy cells. In cells with loss, throughput is compared with rate x (1 - configured loss), because loss is applied after the link. If acceptance fails, no confirmatory run starts.
+
+- Delay, throughput and highest-load limits are met in every cell (worst P99 error 0.32 ms).
+- Loss passes in all 18 lossy cells (smallest p = 0.0056, limit 0.0028). **The emulator is accepted.**
+- **The loss rule was changed after the result was seen.** The original rule, loss inside a separate 95% interval in every cell, was missed in 1 of 18 cells. A perfect emulator would miss at least one with probability 60%, and the validation plan had set out both this problem and the Holm correction before measuring. The lead author chose the corrected rule on December 22, 2026 at 20:01 Saudi time. That approval covers this rule only.
+
+## 8. Conditions, workload and deadlines
+
+Base values: access link 20 Mbit/s and 5 ms one way; wide-area link 100 Mbit/s and 20 ms one way; no loss. All values are **[P]**.
+
+| ID | Condition | Change from base |
+|---|---|---|
+| N1 | Stable | none |
+| N2 | Variable bandwidth | Access link moves among 0.5, 2 and 20 Mbit/s, mean stay 5 s |
+| N3 | Added delay | Wide-area link 100 ms one way, with 20 ms jitter |
+| N4 | Congestion | Access link 8 Mbit/s with bursty background traffic averaging 80% of capacity |
+| N5 | Packet loss | Bursty loss averaging 5% on the access link |
+| N6 | Intermittent | Access link down for 2 s on average, every 15 s on average |
+| N7 | Bursty requests | Same mean load, with bursts at 5 times the mean rate |
+| N8 | Slow link | Access link 1 Mbit/s |
+
+**Details the conditions need** (assumptions used in the emulator check, all **[P]**):
+
+| Item | Value | Why it matters |
+|---|---|---|
+| Queue | 256,000 bytes per direction | Sets delay under overload: up to 4.1 s at 0.5 Mbit/s |
+| N2 | Both directions change together | |
+| N3 jitter | Normal, standard deviation 20 ms, redrawn every 200 ms, drawn independently for each direction, packet order kept | Redrawing for every packet while keeping order raised the average delay from 100 to 116 ms. The 200 ms version was measured at a mean of 100.4 ms and a standard deviation of 19.3 ms, with no loss or reordering (`emulator_validation/`). |
+| N4 | Background sends 16 Mbit/s for 0.2 s, then nothing for 0.3 s, on average; 80% is offered load | Part of it is dropped when the queue is full |
+| N5 | Loss bursts of 3 packets on average | |
+| N6 | Up 13 s and down 2 s on average; packets sent in an outage are lost | |
+
+Random conditions vary a lot between 120 s runs: time in outage ranges from about 5% to 23%. Policies share the same schedule, so comparisons are fair, but absolute values from five runs are uncertain.
+
+- **Workload:** many devices send independently, at 25 requests per second in total, Poisson except in N7. Arrivals do not wait for earlier replies, and latency counts from the intended send time, so queueing is not hidden.
+- **Deadlines:** 150, 250 and 1,000 ms after the window is complete. Each request draws one at random with equal probability, so a run covers a mixed workload.
+- **Why 150 ms and not 100.** On N1 the median transfer to the cloud and back is 53 ms for WISDM and 74 ms for speech, before any model time. After 50 or 40 ms of device time, the cloud could never meet 100 ms for a policy that waits for the local answer. At 150 ms about 47 ms remain for WISDM and 36 ms for speech.
+
+Raw transmission time shows why payload matters, excluding protocol overhead:
+
+| Payload | 0.5 Mbit/s | 1 Mbit/s | 8 Mbit/s | 20 Mbit/s |
+|---|---|---|---|---|
+| WISDM window, 4,800 bytes | 77 ms | 38 ms | 4.8 ms | 1.9 ms |
+| Speech clip, 32,000 bytes (16-bit audio) | 512 ms | 256 ms | 32 ms | 12.8 ms |
+
+At 25 requests per second, sending every speech clip needs 6.4 Mbit/s. That overloads N8, exceeds the slower states of N2, and exceeds what is left in N4. This is intended, since it is where placement should matter.
+
+## 9. Runs
+
+| Block | Cells | Time at 130 s per run |
+|---|---|---|
+| Confirmatory: 2 main datasets x 8 conditions x 8 networked policies x 5 runs | 640 runs | 23.1 h |
+| No-gain dataset (UCI-HAR): N1, N3, N8 x 8 policies x 5 runs | 120 runs | 4.3 h |
+| Ablation: 2 datasets x N2, N6 x 5 variants x 5 runs | 100 runs | 3.6 h |
+| **Total** | **860 runs** | **31.1 h** |
+
+- Each run has 10 s of warm-up, discarded, then 120 s measured: about 3,000 requests, or 15,000 per cell and 5,000 per cell and deadline. That leaves about 50 requests beyond P99 per deadline.
+- Sensitivity to device time (20 and 130 ms) and to the stronger speech model uses the simulator, not extra emulated runs, and is subject to the simulator check below.
+- B1 sends nothing, so it is computed from the logged local answers.
+- Policies in one run share the same requests, arrival times, deadlines and network seed. Policy order is random within each block.
+- The total fits December 26 to midday December 27 only with almost no failures. If December 24 timing shows otherwise, cut sensitivity points, then exploratory conditions (N6 and N7 are exploratory for H1 and H2, but N6 is needed for H5 and H6, so N7 goes first), then the ablation block. Never cut baselines, repetitions or the UCI-HAR block, which is the only level where the cloud adds nothing.
+- UCI-HAR runs under one capacity-limited condition, N8, because always sending its 4,608-byte windows needs about 0.92 Mbit/s of a 1 Mbit/s link before protocol overhead. N8 replaces the N5 cell of earlier drafts, so the run time is unchanged. Packet loss on UCI-HAR is therefore not tested.
+
+**Ablations of B6:** mean instead of latency distribution; uncalibrated confidence; no byte penalty; two tiers instead of three; no deadline term.
+
+**Operating-region map.** A full grid over bandwidth, delay, loss, load and deadline is too large to emulate. A trace-driven simulator will fill it, using the measured service times and the real model outputs. It must first reproduce the emulated OTA differences between B6 and the baselines within 1 point in at least 90% of confirmatory cells **[P]**. If it does not, the map shows emulated cells only. Simulated cells are always marked as simulated.
+
+## 10. Analysis
+
+- **Intervals:** paired bootstrap with 10,000 resamples, resampling people and runs together, because windows from one person are not independent.
+- **Confirmatory tests:** H1, H2, H4, H5 and H6 on the two main datasets, pooled over the three deadlines, with Holm correction across the family at 5%. H1 needs all three comparisons to pass and H2 needs both parts, so neither needs further correction inside a cell. H3 and H7 are descriptive criteria without a significance test.
+- **Exploratory:** each deadline separately, the boundary dataset, ablations, sensitivity and the map. Reported with intervals and without claims of significance.
+- **Edge and cloud reported separately.** In the pilot the edge model alone gave 2.3 of the 3.0 points on WISDM and 1.5 of the 1.9 on Speech Commands. Each table therefore shows gain, on-time share and bytes for each tier, and the two-tier ablation tests whether the cloud adds anything beyond the edge.
+- **Effect sizes:** difference in points for OTA, ratio for latency quantiles and bytes.
+- **Tail latency:** P99 with a run-level bootstrap interval. P99.9 is not reported.
+- **Failure cases:** conditions where B6 loses, requests where offloading replaced a right answer with a wrong one, and behaviour just after the network changes.
+
+## 11. Exclusions, failures and stopping
+
+- A run is repeated only if a process crashes, the generator falls behind by more than 5 ms at P99, or the emulator reports dropped work. The rule never looks at OTA. Every failed run is logged and kept.
+- More than 10% failed runs in a cell pauses the experiment for diagnosis.
+- There is no early stopping for good or bad results, and no runs are added after looking at outcomes.
+- If B6 does not beat B5b, that is reported and the map becomes the main result.
+
+## 12. Threats to validity
+
+- One machine, emulated network and assigned device speed: no claim about field deployment or energy.
+- Fifteen test people on WISDM: small differences may stay unresolved.
+- Speech Commands was added after two datasets failed the pilot, partly because a gap was expected. It then fell just short of the threshold itself. The paper must say so and must report the datasets with no gap.
+- Local models have few parameters by choice. Larger local models shrink the benefit, so results are tied to this limit.
+- Speech Commands recordings are short clips of single words, not continuous audio.
+- The closest IoT-J paper [asghari2026] is known only from its abstract. If the full text turns out to handle deadlines or equalise fallback, the contribution statement must be revised, even after the experiments.
+
+## 13. Review status
+
+| # | Item | Status |
+|---|---|---|
+| 1 | Final approval of the whole protocol, including the 1-point and 30% thresholds | The lead author: **pending** |
+| 2 | Dataset roles, and dropping two recordings of WISDM subject 1649 | Co-author A agreed, as reported by the lead author on December 22 (20:12) |
+| 3 | The eight network conditions in Section 8, and 150 ms instead of 100 | Co-author B agreed, as reported by the lead author on December 22 (20:12) |
+| 4 | Device times: 40 ms speech, 50 ms WISDM | Co-author A agreed, as reported by the lead author on December 22 (20:12) |
+| 4b | Not asked separately, so covered by item 1: the choice of speech local model, the UCI-HAR licence wording (research use only) and the lists of test people | The lead author: **pending** |
+| 5 | Response to the missed gate: done, chosen by the lead author on December 22 | Closed |
+| 5b | Loss rule for the emulator: corrected, chosen by the lead author on December 22 (Section 7) | Closed |
+| 5c | 10.1109/tcc.2026.3745559: only the abstract is available, so it is cited as related work and not used as a baseline. To be read in full before submission. | Closed for the freeze; open for submission |
+| 6 | [asghari2026]: The lead author decided on December 22 (20:12 Saudi time) to continue from the abstract, because the full text is not accessible. It must be read in full before submission. | Closed for the freeze; open for submission |
+| 7 | The map is simulated, with emulated anchor points | The lead author: **pending**, with item 1 |
+
+## 14. Freeze record
+
+**Framing chosen, not frozen.** On December 22, 2026 at 17:59 Saudi time, the lead author chose the "when offloading helps and when it does not" framing.
+
+**Direction approved, not frozen.** On December 22, 2026 at 12:54 Saudi time, the lead author approved the proposed datasets and hypotheses. This covers the direction only. The final version still needs the lead author's approval of the whole document.
+
+| Field | Value |
+|---|---|
+| Approved by | *pending* |
+| Date and time | *pending* |
+| SHA-256 of the approved file | *pending* |
+
+After the freeze, any change is logged below with its date, reason and whether results had been seen.

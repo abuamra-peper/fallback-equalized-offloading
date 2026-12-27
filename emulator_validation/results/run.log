@@ -1,0 +1,127 @@
+A_s1_d0_0_access up med=0.070 p99=0.270 max=2.65 loss=0.0000 udp=1.000 tcp=1.026643557030273
+A_s1_d0_0_access down med=0.055 p99=0.273 max=3.04 loss=0.0000 udp=1.000 tcp=None
+A_s1_d0_0_wan up med=0.068 p99=0.200 max=2.23 loss=0.0503 udp=3.795 tcp=None
+A_s1_d0_0_wan down med=0.058 p99=0.201 max=1.70 loss=0.0520 udp=3.780 tcp=None
+A_s1_d0_1_access up med=0.049 p99=0.169 max=1.41 loss=0.0000 udp=4.000 tcp=3.9064623142810797
+A_s1_d0_1_access down med=0.050 p99=0.180 max=1.52 loss=0.0000 udp=4.000 tcp=None
+A_s1_d0_1_wan up med=0.049 p99=0.161 max=1.19 loss=0.0500 udp=18.930 tcp=None
+A_s1_d0_1_wan down med=0.056 p99=0.148 max=1.51 loss=0.0492 udp=18.991 tcp=None
+A_s1_d0_2_access up med=0.066 p99=0.162 max=3.38 loss=0.0000 udp=20.000 tcp=19.367310008750838
+A_s1_d0_2_access down med=0.048 p99=0.151 max=2.56 loss=0.0000 udp=20.000 tcp=None
+A_s1_d0_2_wan up med=0.056 p99=0.181 max=2.66 loss=0.0470 udp=0.945 tcp=None
+A_s1_d0_2_wan down med=0.049 p99=0.155 max=2.59 loss=0.0503 udp=0.952 tcp=None
+A_s1_d20_0_access up med=0.061 p99=0.295 max=3.77 loss=0.0000 udp=1.000 tcp=1.028534995610529
+A_s1_d20_0_access down med=0.049 p99=0.302 max=3.70 loss=0.0000 udp=1.000 tcp=None
+A_s1_d20_0_wan up med=0.051 p99=0.285 max=2.50 loss=0.0522 udp=3.804 tcp=None
+A_s1_d20_0_wan down med=0.067 p99=0.255 max=3.13 loss=0.0523 udp=3.804 tcp=None
+A_s1_d20_1_access up med=0.050 p99=0.158 max=1.88 loss=0.0000 udp=4.000 tcp=3.8735083056134774
+A_s1_d20_1_access down med=0.066 p99=0.160 max=2.24 loss=0.0000 udp=4.000 tcp=None
+A_s1_d20_1_wan up med=0.049 p99=0.173 max=1.71 loss=0.0467 udp=19.028 tcp=None
+A_s1_d20_1_wan down med=0.040 p99=0.185 max=1.63 loss=0.0528 udp=19.038 tcp=None
+A_s1_d20_2_access up med=0.061 p99=0.212 max=2.03 loss=0.0000 udp=20.000 tcp=19.454302308150144
+A_s1_d20_2_access down med=0.053 p99=0.222 max=2.36 loss=0.0000 udp=20.000 tcp=None
+A_s1_d20_2_wan up med=0.069 p99=0.231 max=2.08 loss=0.0492 udp=0.945 tcp=None
+A_s1_d20_2_wan down med=0.068 p99=0.226 max=2.07 loss=0.0510 udp=0.961 tcp=None
+A_s1_d100_0_access up med=0.054 p99=0.155 max=2.08 loss=0.0000 udp=1.000 tcp=0.9935593876384493
+A_s1_d100_0_access down med=0.056 p99=0.192 max=2.80 loss=0.0000 udp=1.000 tcp=None
+A_s1_d100_0_wan up med=0.058 p99=0.186 max=1.98 loss=0.0462 udp=3.775 tcp=None
+A_s1_d100_0_wan down med=0.052 p99=0.125 max=1.71 loss=0.0475 udp=3.780 tcp=None
+A_s1_d100_1_access up med=0.063 p99=0.145 max=2.34 loss=0.0000 udp=4.000 tcp=3.730258809377728
+A_s1_d100_1_access down med=0.050 p99=0.113 max=2.12 loss=0.0000 udp=4.000 tcp=None
+A_s1_d100_1_wan up med=0.050 p99=0.128 max=2.50 loss=0.0502 udp=18.981 tcp=None
+A_s1_d100_1_wan down med=0.051 p99=0.123 max=2.24 loss=0.0528 udp=18.894 tcp=None
+A_s1_d100_2_access up med=0.057 p99=0.195 max=2.02 loss=0.0000 udp=20.000 tcp=20.46357903064162
+A_s1_d100_2_access down med=0.040 p99=0.150 max=2.61 loss=0.0000 udp=20.000 tcp=None
+A_s1_d100_2_wan up med=0.064 p99=0.204 max=2.71 loss=0.0527 udp=0.971 tcp=None
+A_s1_d100_2_wan down med=0.053 p99=0.225 max=3.38 loss=0.0488 udp=0.957 tcp=None
+A_s2_d0_0_access up med=0.040 p99=0.162 max=2.01 loss=0.0542 udp=3.782 tcp=None
+A_s2_d0_0_access down med=0.063 p99=0.193 max=2.06 loss=0.0592 udp=3.808 tcp=None
+A_s2_d0_0_wan up med=0.059 p99=0.171 max=2.04 loss=0.0000 udp=1.000 tcp=None
+A_s2_d0_0_wan down med=0.056 p99=0.188 max=2.17 loss=0.0000 udp=1.000 tcp=None
+A_s2_d0_1_access up med=0.053 p99=0.106 max=1.28 loss=0.0463 udp=19.047 tcp=None
+A_s2_d0_1_access down med=0.047 p99=0.151 max=0.97 loss=0.0520 udp=18.948 tcp=None
+A_s2_d0_1_wan up med=0.051 p99=0.199 max=1.41 loss=0.0000 udp=4.000 tcp=None
+A_s2_d0_1_wan down med=0.059 p99=0.174 max=1.90 loss=0.0000 udp=4.000 tcp=None
+A_s2_d0_2_access up med=0.069 p99=0.199 max=1.21 loss=0.0488 udp=0.955 tcp=None
+A_s2_d0_2_access down med=0.048 p99=0.167 max=1.17 loss=0.0492 udp=0.957 tcp=None
+A_s2_d0_2_wan up med=0.068 p99=0.159 max=1.34 loss=0.0000 udp=20.000 tcp=None
+A_s2_d0_2_wan down med=0.057 p99=0.134 max=1.33 loss=0.0000 udp=20.000 tcp=None
+A_s2_d20_0_access up med=0.053 p99=0.436 max=2.94 loss=0.0537 udp=3.730 tcp=None
+A_s2_d20_0_access down med=0.057 p99=0.440 max=3.38 loss=0.0543 udp=3.821 tcp=None
+A_s2_d20_0_wan up med=0.067 p99=0.447 max=2.87 loss=0.0000 udp=1.000 tcp=None
+A_s2_d20_0_wan down med=0.057 p99=0.417 max=2.80 loss=0.0000 udp=1.000 tcp=None
+A_s2_d20_1_access up med=0.045 p99=0.525 max=2.02 loss=0.0505 udp=19.014 tcp=None
+A_s2_d20_1_access down med=0.058 p99=0.410 max=1.98 loss=0.0552 udp=18.991 tcp=None
+A_s2_d20_1_wan up med=0.064 p99=0.524 max=2.39 loss=0.0000 udp=4.000 tcp=None
+A_s2_d20_1_wan down med=0.059 p99=0.553 max=2.24 loss=0.0000 udp=4.000 tcp=None
+A_s2_d20_2_access up med=0.058 p99=0.471 max=2.72 loss=0.0518 udp=0.942 tcp=None
+A_s2_d20_2_access down med=0.082 p99=0.312 max=2.58 loss=0.0473 udp=0.933 tcp=None
+A_s2_d20_2_wan up med=0.048 p99=0.403 max=2.85 loss=0.0000 udp=20.000 tcp=None
+A_s2_d20_2_wan down med=0.065 p99=0.438 max=2.51 loss=0.0000 udp=20.000 tcp=None
+A_s2_d100_0_access up med=0.063 p99=0.361 max=3.45 loss=0.0537 udp=3.791 tcp=None
+A_s2_d100_0_access down med=0.048 p99=0.419 max=3.36 loss=0.0467 udp=3.812 tcp=None
+A_s2_d100_0_wan up med=0.054 p99=0.440 max=3.76 loss=0.0000 udp=1.000 tcp=None
+A_s2_d100_0_wan down med=0.064 p99=0.552 max=2.82 loss=0.0000 udp=1.000 tcp=None
+A_s2_d100_1_access up med=0.058 p99=0.201 max=2.85 loss=0.0512 udp=19.033 tcp=None
+A_s2_d100_1_access down med=0.057 p99=0.178 max=2.35 loss=0.0605 udp=18.955 tcp=None
+A_s2_d100_1_wan up med=0.053 p99=0.178 max=2.72 loss=0.0000 udp=4.000 tcp=None
+A_s2_d100_1_wan down med=0.054 p99=0.215 max=2.69 loss=0.0000 udp=4.000 tcp=None
+A_s2_d100_2_access up med=0.076 p99=0.179 max=2.65 loss=0.0518 udp=0.952 tcp=None
+A_s2_d100_2_access down med=0.054 p99=0.203 max=2.09 loss=0.0505 udp=0.952 tcp=None
+A_s2_d100_2_wan up med=0.056 p99=0.203 max=1.29 loss=0.0000 udp=20.000 tcp=None
+A_s2_d100_2_wan down med=0.061 p99=0.182 max=1.83 loss=0.0000 udp=20.000 tcp=None
+A_s3_d0_0_access up med=0.069 p99=0.191 max=0.77 loss=0.0000 udp=1.000 tcp=None
+A_s3_d0_0_access down med=0.057 p99=0.148 max=0.66 loss=0.0000 udp=1.000 tcp=None
+A_s3_d0_0_wan up med=0.047 p99=0.156 max=0.83 loss=0.0477 udp=3.845 tcp=None
+A_s3_d0_0_wan down med=0.077 p99=0.197 max=0.86 loss=0.0478 udp=3.791 tcp=None
+A_s3_d0_1_access up med=0.059 p99=0.192 max=1.60 loss=0.0000 udp=4.000 tcp=None
+A_s3_d0_1_access down med=0.061 p99=0.186 max=1.38 loss=0.0000 udp=4.000 tcp=None
+A_s3_d0_1_wan up med=0.054 p99=0.203 max=1.21 loss=0.0487 udp=18.937 tcp=None
+A_s3_d0_1_wan down med=0.068 p99=0.234 max=1.19 loss=0.0472 udp=18.948 tcp=None
+A_s3_d0_2_access up med=0.062 p99=0.179 max=1.83 loss=0.0000 udp=20.001 tcp=None
+A_s3_d0_2_access down med=0.052 p99=0.139 max=2.37 loss=0.0000 udp=20.000 tcp=None
+A_s3_d0_2_wan up med=0.068 p99=0.244 max=2.00 loss=0.0495 udp=0.950 tcp=None
+A_s3_d0_2_wan down med=0.057 p99=0.211 max=2.51 loss=0.0512 udp=0.959 tcp=None
+A_s3_d20_0_access up med=0.054 p99=0.159 max=2.21 loss=0.0000 udp=1.000 tcp=None
+A_s3_d20_0_access down med=0.064 p99=0.174 max=2.47 loss=0.0000 udp=1.000 tcp=None
+A_s3_d20_0_wan up med=0.050 p99=0.155 max=1.59 loss=0.0532 udp=3.826 tcp=None
+A_s3_d20_0_wan down med=0.054 p99=0.170 max=2.10 loss=0.0495 udp=3.797 tcp=None
+A_s3_d20_1_access up med=0.051 p99=0.287 max=2.45 loss=0.0000 udp=4.000 tcp=None
+A_s3_d20_1_access down med=0.068 p99=0.210 max=1.70 loss=0.0000 udp=4.000 tcp=None
+A_s3_d20_1_wan up med=0.073 p99=0.321 max=2.69 loss=0.0505 udp=18.967 tcp=None
+A_s3_d20_1_wan down med=0.065 p99=0.301 max=2.67 loss=0.0463 udp=18.988 tcp=None
+A_s3_d20_2_access up med=0.057 p99=0.268 max=2.37 loss=0.0000 udp=20.000 tcp=None
+A_s3_d20_2_access down med=0.058 p99=0.229 max=1.55 loss=0.0000 udp=20.000 tcp=None
+A_s3_d20_2_wan up med=0.063 p99=0.232 max=2.18 loss=0.0495 udp=0.950 tcp=None
+A_s3_d20_2_wan down med=0.047 p99=0.210 max=2.40 loss=0.0482 udp=0.945 tcp=None
+A_s3_d100_0_access up med=0.066 p99=0.173 max=2.08 loss=0.0000 udp=1.000 tcp=None
+A_s3_d100_0_access down med=0.054 p99=0.184 max=2.11 loss=0.0000 udp=1.000 tcp=None
+A_s3_d100_0_wan up med=0.065 p99=0.172 max=2.13 loss=0.0508 udp=3.839 tcp=None
+A_s3_d100_0_wan down med=0.056 p99=0.175 max=2.11 loss=0.0488 udp=3.769 tcp=None
+A_s3_d100_1_access up med=0.069 p99=0.194 max=2.41 loss=0.0000 udp=4.000 tcp=None
+A_s3_d100_1_access down med=0.064 p99=0.188 max=1.94 loss=0.0000 udp=4.000 tcp=None
+A_s3_d100_1_wan up med=0.062 p99=0.215 max=1.71 loss=0.0517 udp=18.979 tcp=None
+A_s3_d100_1_wan down med=0.071 p99=0.201 max=2.06 loss=0.0503 udp=18.988 tcp=None
+A_s3_d100_2_access up med=0.078 p99=0.288 max=2.16 loss=0.0000 udp=20.000 tcp=None
+A_s3_d100_2_access down med=0.071 p99=0.275 max=2.81 loss=0.0000 udp=20.000 tcp=None
+A_s3_d100_2_wan up med=0.063 p99=0.617 max=6.80 loss=0.0465 udp=0.955 tcp=None
+A_s3_d100_2_wan down med=0.065 p99=0.414 max=2.84 loss=0.0510 udp=0.942 tcp=None
+{'seed': 1, 'sent': 82500, 'offered_mbit': 33.0439511238445, 'got': 50069, 'model_got': 50064, 'differ': 1013, 'err_med': 0.011264, 'err_abs_p99': 0.558848, 'err_max': 0.949504, 'mbit': 20.000003177013102, 'reply_lost': 0, 'reply_err_med': 0.0457040000000007, 'reply_err_abs_p99': 0.10716269999999906, 'delay_p50': 119.005817, 'delay_p99': 127.05145624} {'p50': 15, 'p99': 42, 'max': 840, 'over_1ms': 0}
+{'seed': 2, 'sent': 82500, 'offered_mbit': 32.72586759427584, 'got': 50582, 'model_got': 50577, 'differ': 883, 'err_med': 0.012032, 'err_abs_p99': 0.545536, 'err_max': 1.368576, 'mbit': 19.997627788437683, 'reply_lost': 0, 'reply_err_med': 0.044841999999999244, 'reply_err_abs_p99': 0.09516800999999994, 'delay_p50': 118.60953950000001, 'delay_p99': 127.04283274000001} {'p50': 16, 'p99': 40, 'max': 1656, 'over_1ms': 5}
+{'seed': 3, 'sent': 82500, 'offered_mbit': 33.09889613438852, 'got': 50017, 'model_got': 50012, 'differ': 857, 'err_med': 0.004352, 'err_abs_p99': 0.5504, 'err_max': 0.926976, 'mbit': 19.998853701207118, 'reply_lost': 0, 'reply_err_med': 0.04109350000000064, 'reply_err_abs_p99': 0.07931290999999863, 'delay_p50': 119.112837, 'delay_p99': 127.0283254} {'p50': 15, 'p99': 26, 'max': 630, 'over_1ms': 0}
+{"name": "N1", "edge_up": {"delay_ms": [5.101, 5.144, 5.206], "mean": 5.10853389975, "sd": 0.07208897975226658, "loss": 0.0}, "cloud_up": {"delay_ms": [25.09, 25.136, 25.175], "mean": 25.09680551525, "sd": 0.0624838882510305, "loss": 0.0}, "edge_down": {"delay_ms": [5.093, 5.141, 5.193], "mean": 5.098845068249999, "sd": 0.06717184059365644, "loss": 0.0}, "cloud_down": {"delay_ms": [25.124, 25.193, 25.232], "mean": 25.13215363275, "sd": 0.05580918040605304, "loss": 0.0}} {'p50': 18, 'p99': 69, 'max': 2219, 'over_1ms': 8}
+{"name": "N2", "edge_up": {"delay_ms": [5.462, 6.684, 6.731], "mean": 5.833929850416668, "sd": 0.6289324422595937, "loss": 0.0}, "cloud_up": {"delay_ms": [25.463, 27.291, 27.352], "mean": 26.042433258, "sd": 0.9065963151857357, "loss": 0.0}, "edge_down": {"delay_ms": [1025.229, 2238.938, 4098.313], "mean": 959.4387929138603, "sd": 710.6453968729404, "loss": 0.40116666666666667}, "cloud_down": {"delay_ms": [1045.57, 2114.074, 4118.675], "mean": 973.064463786778, "sd": 695.6248527237783, "loss": 0.45166666666666666}, "segments": [[3.3, 20.0, 19.996], [0.93, 2.0, 2.003], [3.01, 0.5, 0.502], [1.11, 20.0, 19.999], [1.35, 2.0, 2.002], [8.29, 0.5, 0.499], [3.09, 20.0, 20.001], [5.41, 0.5, 0.5], [0.52, 20.0, 19.997], [4.27, 0.5, 0.502], [28.72, 2.0, 2.0]]} {'p50': 24, 'p99': 83, 'max': 2532, 'over_1ms': 35}
+{"name": "N3", "edge_up": {"delay_ms": [5.087, 5.144, 5.206], "mean": 5.0936888505, "sd": 0.05554823026491618, "loss": 0.0}, "cloud_up": {"delay_ms": [120.046, 143.037, 154.765], "mean": 120.75903213475, "sd": 12.818003125744228, "loss": 0.0}, "edge_down": {"delay_ms": [5.088, 5.148, 5.225], "mean": 5.09543063325, "sd": 0.03787621296924687, "loss": 0.0}, "cloud_down": {"delay_ms": [120.441, 143.92, 156.218], "mean": 121.259662377, "sd": 13.070459939885263, "loss": 0.0}} {'p50': 25, 'p99': 129, 'max': 1982, 'over_1ms': 1}
+{"name": "N4", "edge_up": {"delay_ms": [80.073, 259.909, 260.622], "mean": 105.05095387659647, "sd": 99.23881219180049, "loss": 0.01475000000000004}, "cloud_up": {"delay_ms": [98.443, 279.784, 280.515], "mean": 124.04095433793103, "sd": 98.76247830421474, "loss": 0.02124999999999999}, "edge_down": {"delay_ms": [94.59, 259.923, 260.569], "mean": 112.6148268730812, "sd": 99.78033248694646, "loss": 0.028249999999999997}, "cloud_down": {"delay_ms": [116.26, 279.908, 280.533], "mean": 133.55328963308617, "sd": 100.14361550400668, "loss": 0.022249999999999992}, "bg_share": [0.61, 0.683]} {'p50': 19, 'p99': 86, 'max': 2583, 'over_1ms': 21}
+{"name": "N5", "edge_up": {"delay_ms": [5.115, 5.174, 5.236], "mean": 5.12200231569247, "sd": 0.06658361975178079, "loss": 0.05049999999999999}, "cloud_up": {"delay_ms": [25.114, 25.202, 25.274], "mean": 25.127804459686963, "sd": 0.05105172038708049, "loss": 0.04962500000000003}, "edge_down": {"delay_ms": [5.091, 5.13, 5.192], "mean": 5.096482714398422, "sd": 0.06930046495098409, "loss": 0.04937499999999995}, "cloud_down": {"delay_ms": [25.11, 25.168, 25.227], "mean": 25.116549484288353, "sd": 0.06590937172864812, "loss": 0.05325000000000002}, "mean_loss_burst": 2.9448529411764706, "loss_up": 0.0500625} {'p50': 18, 'p99': 98, 'max': 2077, 'over_1ms': 23}
+{"name": "N6", "edge_up": {"delay_ms": [5.105, 5.132, 5.174], "mean": 5.108078917027657, "sd": 0.04135315279717728, "loss": 0.16638888888888892}, "cloud_up": {"delay_ms": [25.106, 25.152, 25.213], "mean": 25.113091400639743, "sd": 0.03724801364489692, "loss": 0.16633333333333333}, "edge_down": {"delay_ms": [5.104, 5.142, 5.213], "mean": 5.1092056499833385, "sd": 0.02838514463513609, "loss": 0.16638888888888892}, "cloud_down": {"delay_ms": [25.102, 25.144, 25.173], "mean": 25.105662803532155, "sd": 0.039160555019821935, "loss": 0.16638888888888892}, "outage": {"outages": 5, "share_scheduled": 0.1663888888888889, "delivered_while_down": 0, "lost_while_up": 0}} {'p50': 19, 'p99': 58, 'max': 1611, 'over_1ms': 5}
+{"name": "N8", "edge_up": {"delay_ms": [5.867, 5.933, 5.979], "mean": 5.8778315779999994, "sd": 0.06225651592339082, "loss": 0.0}, "cloud_up": {"delay_ms": [25.868, 25.908, 25.97], "mean": 25.87654655575, "sd": 0.07399993475574078, "loss": 0.0}, "edge_down": {"delay_ms": [5.869, 5.91, 6.047], "mean": 5.8801223945, "sd": 0.0915054675689648, "loss": 0.0}, "cloud_down": {"delay_ms": [26.463, 26.527, 26.593], "mean": 26.463474471500003, "sd": 0.07987166201180612, "loss": 0.0}} {'p50': 24, 'p99': 81, 'max': 2751, 'over_1ms': 7}
+{'slow_start_after_idle': 1, 'dst': 'edge', 'bytes': 4800, 'n': 50, 'first_ms': 12.342676999878677, 'p50': 12.357527999938611, 'p95': 12.546058999942034, 'max': 13.099037999836582}
+{'slow_start_after_idle': 1, 'dst': 'edge', 'bytes': 32000, 'n': 50, 'first_ms': 28.43020999989676, 'p50': 23.72241600005509, 'p95': 23.845019800000955, 'max': 23.900621999928262}
+{'slow_start_after_idle': 1, 'dst': 'cloud', 'bytes': 4800, 'n': 50, 'first_ms': 52.36891200001992, 'p50': 52.98467800002982, 'p95': 53.11560580003061, 'max': 53.47024299999248}
+{'slow_start_after_idle': 1, 'dst': 'cloud', 'bytes': 32000, 'n': 50, 'first_ms': 120.67843399995581, 'p50': 74.18458600000122, 'p95': 75.04892360011581, 'max': 84.95261400003074}
+{'slow_start_after_idle': 0, 'dst': 'edge', 'bytes': 4800, 'n': 50, 'first_ms': 12.438604999942982, 'p50': 12.314208000134386, 'p95': 12.453563800090706, 'max': 12.534080000023096}
+{'slow_start_after_idle': 0, 'dst': 'edge', 'bytes': 32000, 'n': 50, 'first_ms': 28.43619899999794, 'p50': 23.656153000047198, 'p95': 23.852887800012468, 'max': 24.0683510000963}
+{'slow_start_after_idle': 0, 'dst': 'cloud', 'bytes': 4800, 'n': 50, 'first_ms': 52.44194500005506, 'p50': 52.94560099991941, 'p95': 53.13633880000452, 'max': 54.563122999979896}
+{'slow_start_after_idle': 0, 'dst': 'cloud', 'bytes': 32000, 'n': 50, 'first_ms': 120.79962000007072, 'p50': 74.15391599988652, 'p95': 75.0181650000286, 'max': 84.9023930002204}
+ALLDONE

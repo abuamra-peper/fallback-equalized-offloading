@@ -1,0 +1,29 @@
+"""Tables of analysis.py results: report.py RESULTS_JSON OUT_DIR   writes CSV files and tables.md"""
+import csv, json, pathlib, sys
+R = json.load(open(sys.argv[1])); D = pathlib.Path(sys.argv[2]); E = R["exploratory"]; iv = lambda x, d=2: f"{x['estimate']:+.{d}f} [{x['ci95'][0]:.{d}f}, {x['ci95'][1]:.{d}f}]"
+def table(head, rows): return "| " + " | ".join(head) + " |\n" + "|---" * len(head) + "|\n" + "".join("| " + " | ".join(map(str, r)) + " |\n" for r in rows) + "\n"
+def flat(x, p=""):
+    o = {}
+    for k, v in x.items():
+        if isinstance(v, dict): o.update(flat(v, p + k + "_"))
+        elif isinstance(v, list): o.update({f"{p}{k}_{n}": y for n, y in zip(("low", "high") if len(v) == 2 else ("est", "low", "high") if len(v) == 3 else range(len(v)), v)})
+        else: o[p + k] = v
+    return o
+def dump(name, rows):
+    rows = [flat(r) for r in rows]; keys = list(dict.fromkeys(k for r in rows for k in r))
+    with open(D / name, "w", newline="") as f: w = csv.DictWriter(f, keys); w.writeheader(); w.writerows(rows)
+P = lambda p: "<0.001" if p < .001 else f"{p:.3f}"; V = lambda t: "**supported**" if t["supported"] else "not supported"; o = []
+for h, t in (("H1", "B6 minus static, points of on-time accuracy (needs at least +1 against all three)"), ("H2", "B6 minus static (each lower bound above -1) and bytes saved (lower bound at least 30%)"), ("H4", "B6 minus local-only (lower bound above -1 in all conditions)"), ("H5", "Late-reply share of B3 minus that of B6, points"), ("H6", "B6 minus B5b, points, two-sided")):
+    o.append(f"### {h}. {t}\n\n" + table(["Dataset", "Condition", "Estimate [95% interval]", "p", "Holm p", "Verdict"], [[x["dataset"], x["condition"], "; ".join(f"{k}: {iv(v)}" for k, v in x["parts"].items()) + (f" ({list(x['parts'].values())[0]['label']} by the 1-point rule)" if h == "H6" else ""), P(x["p"]), P(x["p_holm"]), V(x)] for x in R["tests"] if x["hypothesis"] == h]))
+open(D / "confirmatory_tables.md", "w").write("".join(o))
+q = [f"### Verdict of B6 against the better static policy, without and with its fallback (H3)\n\n", table(["Dataset", "Condition", "Deadline (ms)", "Static", "Static without fallback", "Static with fallback", "Difference with (points)"], [[x["dataset"], x["condition"], x["deadline_ms"], x["static"], x["without"], x["with_"], f"{x['d_with']:+.2f}"] for x in R["H3"]["cells"]])]
+q += ["### B6 against the other adaptive policies, same fallback (exploratory)\n\n", table(["Dataset", "Condition", "Against", "OTA difference", "Label", "Without fallback on both sides", "Label", "Bytes of B6 (%)"], [[x["dataset"], x["condition"], x["against"], iv(x), x["label"], iv(x["without_fallback_both"]), x["without_fallback_both"]["label"], f"{-x['byte_saving'][0]:+.0f}"] for x in E["B6_vs_each"] if x["against"] in ("B4", "B5a", "B5b", "B5c", "B5d")])]
+q += ["### UCI-HAR against static policies (exploratory)\n\n", table(["Condition", "Against", "OTA difference", "Label"], [[x["condition"], x["against"], iv(x), x["label"]] for x in E["B6_vs_each"] if x["dataset"] == "ucihar" and x["against"] in ("B1", "B2", "B3")])]
+q += ["### Static policies against the arithmetic prediction (exploratory)\n\n", table(["Dataset", "Condition", "Policy", "Measured OTA", "Predicted", "Departure"], [[x["dataset"], x["condition"], x["policy"], f"{x['ota']:.2f}", f"{x['predicted']:.2f}", iv(x)] for x in E["static_vs_arithmetic"]])]
+q += ["### Ablation: variant minus full B6 (exploratory)\n\n", table(["Dataset", "Condition", "Variant", "OTA difference", "Label", "Bytes (%)"], [[x["dataset"], x["condition"], x["variant"], iv(x), x["label"], f"{x['byte_change'][0]:+.0f} [{x['byte_change'][1]:.0f}, {x['byte_change'][2]:.0f}]"] for x in E["ablation"]])]
+ms = lambda v: f"{v:.0f}" if v < 1e9 else "lost"
+q += ["### Tail latency, tiers and answers changed by offloading (descriptive)\n\nEnd-to-end latency is capped at the deadline by the fallback, so it is no evidence for a method by itself. Remote latency is not capped. `lost` means that the quantile falls among replies that never came.\n\n", table(["Dataset", "Condition", "Policy", "Sent (%)", "Late of sent (%)", "End-to-end P50 / P99 (ms)", "Remote P50 / P99 (ms)", "Wrong to right / right to wrong (% of requests)", "Net gain edge / cloud (points)"], [[x["dataset"], x["condition"], x["policy"], f"{x['sent']:.1f}", f"{x['late_of_sent']:.1f}", f"{ms(x['latency_p50_ms'])} / {ms(x['latency_p99_ms'][0])}", f"{ms(x['remote_p50_ms'])} / {ms(x['remote_p99_ms'][0])}", f"{x['helped']:.2f} / {x['harmed']:.2f}", f"{x['by_tier']['edge']['net_gain']:.2f} / {x['by_tier']['cloud']['net_gain']:.2f}"] for x in E["levels"] if x["policy"] != "B1"])]
+q += ["### After a change of the access link (exploratory)\n\nN2: change of rate. N6: link lost or restored. Seconds since the last change: 0-1, 1-2, 2-5, more than 5 (or before the first change).\n\n", table(["Dataset", "Condition", "Policy", "Gain over local (points)", "Late of sent (%)"], [[x["dataset"], x["condition"], x["policy"], " / ".join(f"{v:.1f}" for v in x["gain_over_local"]), " / ".join(f"{v:.0f}" for v in x["late_of_sent"])] for x in sorted(E["after_network_change"], key=lambda x: (x["dataset"], x["condition"], x["policy"]))])]
+open(D / "exploratory_tables.md", "w").write("# Exploratory and descriptive results\n\nNo significance is claimed here, no correction for multiple comparisons is applied, and the labels only describe the interval. Brackets are 95% intervals.\n\n" + "".join(q))
+for n in ("levels", "B6_vs_each", "B6_vs_each_by_deadline", "static_vs_arithmetic", "ablation"): dump(f"exploratory_{n}.csv", E[n])
+dump("confirmatory_tests.csv", [dict(hypothesis=t["hypothesis"], dataset=t["dataset"], condition=t["condition"], part=k, estimate=x["estimate"], low95=x["ci95"][0], high95=x["ci95"][1], p_part=x["p"], p_cell=t["p"], p_holm=t["p_holm"], supported=t["supported"]) for t in R["tests"] for k, x in t["parts"].items()]); dump("H3_cells.csv", R["H3"]["cells"])

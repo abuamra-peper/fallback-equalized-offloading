@@ -1,0 +1,58 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.05,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "wisdm",
+ "condition": "N8",
+ "policy": "B5a",
+ "params": {
+  "window": 1,
+  "safety": 0.9
+ },
+ "seed": 2,
+ "model_seed": 2,
+ "split": "test",
+ "out": "../final_runs/confirmatory/wisdm_N8_B5a_s2",
+ "t0": 43376.83948988,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 43386.83948988,
+ "t_stop": 43506.83948988,
+ "t_end": 43512.83948988,
+ "workload": "../final_runs/confirmatory/wisdm_N8_B5a_s2.workload.npz",
+ "data": "../tdata/wisdm_test_X.npy",
+ "models": [
+  "../final/wisdm/seed2/local.onnx",
+  "../final/wisdm/seed2/edge.onnx",
+  "../final/wisdm/seed2/cloud.onnx"
+ ],
+ "oof_local": null,
+ "calibration": "../tdata/wisdm_cal_seed2.json"
+}

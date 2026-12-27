@@ -1,0 +1,22 @@
+{
+ "planned": 955,
+ "checked": 955,
+ "attempts": 955,
+ "failed_attempts": [],
+ "invalid": [],
+ "wrong_config": [],
+ "cells": 95,
+ "cells_with_different_workload": [],
+ "cells_with_different_network": [],
+ "runs_by_block": {
+  "confirmatory": 640,
+  "no_gain": 120,
+  "oracle_probes": 95,
+  "ablation": 100
+ },
+ "requests": 3007939,
+ "generator_lag_p99_ms_max": 2.699309239978902,
+ "decision_p99_ms_max": 0.5489567971380908,
+ "emulator_egress_p99_us_max": 2669,
+ "emulator_write_failures": 0
+}

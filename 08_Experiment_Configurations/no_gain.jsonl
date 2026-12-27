@@ -1,0 +1,120 @@
+{"dataset": "ucihar", "condition": "N3", "policy": "B3", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B2", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B3", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B2", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B2", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B3", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B2", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B3", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B3", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B2", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B3", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B2", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B3", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B2", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B2", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B3", "params": {}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B3", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B2", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B3", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B2", "params": {}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B2", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B3", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B2", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N8", "policy": "B3", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B2", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B3", "params": {}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N3", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B3", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B2", "params": {}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B6", "params": {"tau": 1, "cost": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5c", "params": {"theta": 0.3, "slope": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5b", "params": {"capacity": 0.5, "margin": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B2", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B4", "params": {"theta": 0.65, "tier": 1}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5a", "params": {"window": 1, "safety": 0.6}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B3", "params": {}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "ucihar", "condition": "N1", "policy": "B5d", "params": {"rho": 1, "w_time": 0.1, "w_bytes": 0.2}, "seed": 2, "model_seed": 2, "tag": ""}

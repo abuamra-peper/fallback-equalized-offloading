@@ -1,0 +1,29 @@
+{
+ "wisdm": {
+  "B4": {
+   "theta": 0.6,
+   "tier": 2
+  },
+  "B5a": {
+   "window": 1,
+   "safety": 0.9
+  },
+  "B5b": {
+   "capacity": 4,
+   "margin": 0
+  },
+  "B5c": {
+   "theta": 0.2,
+   "slope": 0.25
+  },
+  "B5d": {
+   "rho": 0.35,
+   "w_time": 0,
+   "w_bytes": 0.1
+  },
+  "B6": {
+   "tau": 3,
+   "cost": 0.005
+  }
+ }
+}

@@ -1,0 +1,482 @@
+[
+ {
+  "dataset": "wisdm",
+  "condition": "N1",
+  "policy": "B2",
+  "emulated_ms": [
+   13.06,
+   13.63,
+   14.63
+  ],
+  "simulated_ms": [
+   12.77,
+   13.59,
+   14.51
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N1",
+  "policy": "B3",
+  "emulated_ms": [
+   54.38,
+   55.13,
+   56.17
+  ],
+  "simulated_ms": [
+   55.76,
+   56.38,
+   57.54
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N2",
+  "policy": "B2",
+  "emulated_ms": [
+   80.55,
+   10346.35,
+   14643.5
+  ],
+  "simulated_ms": [
+   90.05,
+   11104.36,
+   15535.52
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N2",
+  "policy": "B3",
+  "emulated_ms": [
+   120.26,
+   10248.75,
+   14087.55
+  ],
+  "simulated_ms": [
+   158.66,
+   11170.02,
+   15491.44
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N3",
+  "policy": "B2",
+  "emulated_ms": [
+   13.21,
+   13.94,
+   14.96
+  ],
+  "simulated_ms": [
+   12.77,
+   13.59,
+   14.49
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N3",
+  "policy": "B3",
+  "emulated_ms": [
+   215.91,
+   262.99,
+   281.01
+  ],
+  "simulated_ms": [
+   217.17,
+   264.46,
+   282.21
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N4",
+  "policy": "B2",
+  "emulated_ms": [
+   267.89,
+   1595.71,
+   2995.53
+  ],
+  "simulated_ms": [
+   318.24,
+   1695.96,
+   3305.42
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N4",
+  "policy": "B3",
+  "emulated_ms": [
+   360.21,
+   1805.28,
+   3457.15
+  ],
+  "simulated_ms": [
+   451.56,
+   1904.33,
+   3316.5
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N5",
+  "policy": "B2",
+  "emulated_ms": [
+   15.53,
+   228.29,
+   311.71
+  ],
+  "simulated_ms": [
+   14.35,
+   273.15,
+   439.65
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N5",
+  "policy": "B3",
+  "emulated_ms": [
+   93.84,
+   373.82,
+   567.11
+  ],
+  "simulated_ms": [
+   79.95,
+   429.45,
+   633.38
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N6",
+  "policy": "B2",
+  "emulated_ms": [
+   13.19,
+   3747.78,
+   7816.9
+  ],
+  "simulated_ms": [
+   12.81,
+   3009.16,
+   7449.3
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N6",
+  "policy": "B3",
+  "emulated_ms": [
+   54.59,
+   3659.82,
+   10373.23
+  ],
+  "simulated_ms": [
+   55.77,
+   3016.1,
+   7777.38
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N7",
+  "policy": "B2",
+  "emulated_ms": [
+   13.02,
+   14.3,
+   15.58
+  ],
+  "simulated_ms": [
+   12.79,
+   14.32,
+   15.61
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N7",
+  "policy": "B3",
+  "emulated_ms": [
+   54.39,
+   55.72,
+   57.75
+  ],
+  "simulated_ms": [
+   55.79,
+   57.0,
+   59.4
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N8",
+  "policy": "B2",
+  "emulated_ms": [
+   1654.11,
+   5711.12,
+   8517.61
+  ],
+  "simulated_ms": [
+   2872.48,
+   7980.52,
+   11334.64
+  ]
+ },
+ {
+  "dataset": "wisdm",
+  "condition": "N8",
+  "policy": "B3",
+  "emulated_ms": [
+   1649.96,
+   5498.41,
+   7750.51
+  ],
+  "simulated_ms": [
+   2052.9,
+   6376.73,
+   9004.95
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N1",
+  "policy": "B2",
+  "emulated_ms": [
+   25.62,
+   44.93,
+   57.69
+  ],
+  "simulated_ms": [
+   25.13,
+   44.78,
+   57.8
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N1",
+  "policy": "B3",
+  "emulated_ms": [
+   70.06,
+   89.67,
+   103.14
+  ],
+  "simulated_ms": [
+   70.26,
+   100.86,
+   124.18
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N2",
+  "policy": "B2",
+  "emulated_ms": [
+   1705.73,
+   23327.31,
+   36101.37
+  ],
+  "simulated_ms": [
+   1117.93,
+   16435.76,
+   27017.77
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N2",
+  "policy": "B3",
+  "emulated_ms": [
+   1939.12,
+   26418.06,
+   41569.98
+  ],
+  "simulated_ms": [
+   1392.69,
+   17349.39,
+   27206.68
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N3",
+  "policy": "B2",
+  "emulated_ms": [
+   25.88,
+   43.8,
+   56.22
+  ],
+  "simulated_ms": [
+   25.12,
+   43.22,
+   55.12
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N3",
+  "policy": "B3",
+  "emulated_ms": [
+   260.41,
+   414.19,
+   515.4
+  ],
+  "simulated_ms": [
+   272.1,
+   525.17,
+   718.53
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N4",
+  "policy": "B2",
+  "emulated_ms": [
+   6558.34,
+   13314.5,
+   18215.27
+  ],
+  "simulated_ms": [
+   5689.79,
+   8922.0,
+   11569.94
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N4",
+  "policy": "B3",
+  "emulated_ms": [
+   6739.89,
+   13777.34,
+   19220.55
+  ],
+  "simulated_ms": [
+   5821.68,
+   9132.64,
+   11941.57
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N5",
+  "policy": "B2",
+  "emulated_ms": [
+   36.42,
+   257.96,
+   324.66
+  ],
+  "simulated_ms": [
+   37.04,
+   283.85,
+   408.52
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N5",
+  "policy": "B3",
+  "emulated_ms": [
+   128.05,
+   418.42,
+   571.1
+  ],
+  "simulated_ms": [
+   131.62,
+   446.16,
+   708.46
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N6",
+  "policy": "B2",
+  "emulated_ms": [
+   30.5,
+   3159.55,
+   7919.83
+  ],
+  "simulated_ms": [
+   30.12,
+   2827.97,
+   7370.1
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N6",
+  "policy": "B3",
+  "emulated_ms": [
+   88.09,
+   3190.12,
+   8459.48
+  ],
+  "simulated_ms": [
+   98.07,
+   2409.73,
+   8087.0
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N7",
+  "policy": "B2",
+  "emulated_ms": [
+   267.64,
+   2152.36,
+   3134.34
+  ],
+  "simulated_ms": [
+   246.67,
+   2154.33,
+   3121.93
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N7",
+  "policy": "B3",
+  "emulated_ms": [
+   360.85,
+   2218.27,
+   3701.59
+  ],
+  "simulated_ms": [
+   349.17,
+   2246.07,
+   3274.55
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N8",
+  "policy": "B2",
+  "emulated_ms": [
+   24477.97,
+   37795.64,
+   45899.32
+  ],
+  "simulated_ms": [
+   16067.24,
+   28794.62,
+   42152.48
+  ]
+ },
+ {
+  "dataset": "speech",
+  "condition": "N8",
+  "policy": "B3",
+  "emulated_ms": [
+   24335.3,
+   40641.17,
+   56954.57
+  ],
+  "simulated_ms": [
+   15626.73,
+   28690.39,
+   37191.7
+  ]
+ }
+]
