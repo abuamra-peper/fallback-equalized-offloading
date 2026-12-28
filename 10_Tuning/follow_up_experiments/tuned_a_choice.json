@@ -1,0 +1,26 @@
+{
+ "speech": {
+  "CHEN": {
+   "bins": 10,
+   "window": 100,
+   "n_max": 10
+  },
+  "UGSI": {
+   "tau0": 0.05,
+   "b_min": 1,
+   "tier": 1
+  }
+ },
+ "wisdm": {
+  "CHEN": {
+   "bins": 5,
+   "window": 100,
+   "n_max": 10
+  },
+  "UGSI": {
+   "tau0": 0.05,
+   "b_min": 0.25,
+   "tier": 2
+  }
+ }
+}

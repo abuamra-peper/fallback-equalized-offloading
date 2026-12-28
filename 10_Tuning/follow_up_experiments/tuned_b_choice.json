@@ -1,0 +1,23 @@
+{
+ "speech": {
+  "B5a": {
+   "window": 5,
+   "safety": 1.25
+  },
+  "B5b": {
+   "capacity": 0.25,
+   "margin": 0
+  },
+  "B5d": {
+   "rho": 0.1,
+   "w_time": 0.1,
+   "w_bytes": 0
+  }
+ },
+ "wisdm": {
+  "B5a": {
+   "window": 1,
+   "safety": 0.9
+  }
+ }
+}

@@ -1,0 +1,2 @@
+fresh minus old B6, points: {}
+flag old-run comparisons: False

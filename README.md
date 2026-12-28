@@ -4,7 +4,7 @@ Code, configurations, models, logs and analysis for the manuscript of this title
 
 Repository: https://github.com/abuamra-peper/fallback-equalized-offloading
 
-**The network is emulated and the device speed is assigned. Results in `10_Statistical_Analysis/simulated_map/` are simulated.** Nothing here was measured on a deployed IoT system.
+**The network is emulated and the device speed is assigned. Results in `10_Statistical_Analysis/simulated_map/` are simulated.** Nothing here was measured on a deployed IoT system. The one measurement on a real device is the running time of the local models on a phone (`phone_timing/`).
 
 ## Where to start
 
@@ -15,8 +15,9 @@ Repository: https://github.com/abuamra-peper/fallback-equalized-offloading
 | Check the hypotheses, thresholds and later changes | `04_Research_Protocol.md` (Section 14: dated change log), `frozen_protocol/` |
 | See how each baseline differs from its source | `06_Algorithm_Design.md` |
 | Read the results | `10_Statistical_Analysis/README.md` |
+| Read the follow-up experiments: exploratory, planned after the main results were known | `10_Statistical_Analysis/follow_up_experiments/README.md` |
 
-Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs), `10_Tuning` (540 tuning runs), `11_Figures`, `emulator_validation`, `models`, `reproducibility_audit`.
+Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs, and 547 follow-up test runs in `follow_up_experiments/`), `10_Tuning` (540 tuning runs, and 290 for the follow-up), `11_Figures`, `emulator_validation`, `models`, `phone_timing`, `reproducibility_audit`.
 
 Some documents mention files that are not included, such as the project charter, literature notes, the dataset pilot and `models/training_parts/`.
 
@@ -29,7 +30,8 @@ The datasets are not included. `05_Dataset_Manifest.md` gives the sources and ch
 MIT, see `LICENSE`, with these limits:
 
 - **The licence does not cover the datasets.** Their own terms apply. WISDM and Speech Commands v2 are published under CC BY 4.0.
-- **The UCI-HAR models in `models/ucihar/` are for research use only,** see `models/NOTICE.md`.
+- **The UCI-HAR models in `models/ucihar/` are for research use only,** see `models/NOTICE.md`. The copy of the UCI-HAR local model inside `phone_timing/page/data.json` falls under the same limit.
+- **ONNX Runtime Web** (`phone_timing/page/ort.mjs` and `ort.wasm`) is third-party software by Microsoft under its own MIT licence, copied unchanged.
 
 ## AI assistance
 

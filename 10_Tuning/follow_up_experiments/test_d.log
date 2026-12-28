@@ -1,0 +1,15 @@
+1/15 {"run": "ucihar_N1_B5b_s3", "exit_codes": [0, 0, 0, 0], "wall_s": 131.28, "valid": true, "reasons": []}
+2/15 {"run": "ucihar_N8_B5b_s3", "exit_codes": [0, 0, 0, 0], "wall_s": 130.51, "valid": true, "reasons": []}
+3/15 {"run": "ucihar_N8_B5b_s5", "exit_codes": [0, 0, 0, 0], "wall_s": 130.75, "valid": true, "reasons": []}
+4/15 {"run": "ucihar_N1_B5b_s4", "exit_codes": [0, 0, 0, 0], "wall_s": 130.88, "valid": true, "reasons": []}
+5/15 {"run": "ucihar_N1_B5b_s2", "exit_codes": [0, 0, 0, 0], "wall_s": 130.77, "valid": true, "reasons": []}
+6/15 {"run": "ucihar_N1_B5b_s1", "exit_codes": [0, 0, 0, 0], "wall_s": 130.52, "valid": true, "reasons": []}
+7/15 {"run": "ucihar_N3_B5b_s5", "exit_codes": [0, 0, 0, 0], "wall_s": 130.43, "valid": true, "reasons": []}
+8/15 {"run": "ucihar_N3_B5b_s2", "exit_codes": [0, 0, 0, 0], "wall_s": 130.5, "valid": true, "reasons": []}
+9/15 {"run": "ucihar_N8_B5b_s1", "exit_codes": [0, 0, 0, 0], "wall_s": 130.52, "valid": true, "reasons": []}
+10/15 {"run": "ucihar_N3_B5b_s4", "exit_codes": [0, 0, 0, 0], "wall_s": 130.52, "valid": true, "reasons": []}
+11/15 {"run": "ucihar_N8_B5b_s4", "exit_codes": [0, 0, 0, 0], "wall_s": 130.49, "valid": true, "reasons": []}
+12/15 {"run": "ucihar_N1_B5b_s5", "exit_codes": [0, 0, 0, 0], "wall_s": 130.47, "valid": true, "reasons": []}
+13/15 {"run": "ucihar_N3_B5b_s3", "exit_codes": [0, 0, 0, 0], "wall_s": 130.52, "valid": true, "reasons": []}
+14/15 {"run": "ucihar_N3_B5b_s1", "exit_codes": [0, 0, 0, 0], "wall_s": 130.45, "valid": true, "reasons": []}
+15/15 {"run": "ucihar_N8_B5b_s2", "exit_codes": [0, 0, 0, 0], "wall_s": 130.49, "valid": true, "reasons": []}

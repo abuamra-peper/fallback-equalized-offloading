@@ -75,3 +75,11 @@ Python 3.13. Run every command from this folder. `P=..` is the project folder; `
 ## Development and test data
 
 By default the runs use development people. The models have seen those people, so policies and metrics use the logged **out-of-fold** predictions, while the models still run to take real time. `--test` switches to live answers. For tuned policies it also refuses to start unless `--tuned` names a file with exactly those parameters.
+
+## Known issue
+
+**People in the bootstrap.** `analysis.py` (`cube`) and `simulator/mapruns.py` (`point`) size the person axis by the largest person number, not by the number of people. WISDM therefore has 1,651 slots for 15 people and UCI-HAR 25 for 9, so the number of real people varies between resamples. Speech Commands is not affected. Estimates do not change. Interval limits of the emulated runs move by at most 0.17 points, and no confirmatory verdict or H3 label changes; 6 of 628 exploratory labels do. The frozen files keep the original draws. Later analyses (`review/`, `follow_up_experiments/`) draw the real people. Details: `reproducibility_audit/statistics_check/README.md`.
+
+## Follow-up Experiments (exploratory)
+
+`follow_up_experiments/`: policies adapted from ConfRoute, Chen and UGSI, and the wider tuning ranges, added on December 27, 2026, after the confirmatory results. They are not part of the frozen protocol, and the frozen files are unchanged. `make_source.sh` builds the source folder, `chain.sh` and `run_all_container.sh` run the batches (their paths are those of our container), `follow_analysis.py` computes the results and `follow_report.py` writes the tables. Results and limits: `10_Statistical_Analysis/follow_up_experiments/README.md`.

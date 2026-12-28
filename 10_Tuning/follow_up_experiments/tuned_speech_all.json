@@ -1,0 +1,302 @@
+[
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.03,
+   "eps": 0.01
+  },
+  "ota": 0.9368339009679933,
+  "sent": 0.004226840436773511
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.03,
+   "eps": 0.05
+  },
+  "ota": 0.9368339009679933,
+  "sent": 0.004226840436773511
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.03,
+   "eps": 0.1
+  },
+  "ota": 0.9368339009679933,
+  "sent": 0.004226840436773511
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.03,
+   "eps": 0.2
+  },
+  "ota": 0.9368339009679933,
+  "sent": 0.004226840436773511
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.03,
+   "eps": 0.5
+  },
+  "ota": 0.9362679367887985,
+  "sent": 0.004579077139837971
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.1,
+   "eps": 0.01
+  },
+  "ota": 0.9364999836199472,
+  "sent": 0.010214864388869321
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.1,
+   "eps": 0.05
+  },
+  "ota": 0.9374826116428281,
+  "sent": 0.013032758013384995
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.1,
+   "eps": 0.1
+  },
+  "ota": 0.9378245078438288,
+  "sent": 0.012680521310320535
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.1,
+   "eps": 0.2
+  },
+  "ota": 0.9361769862039266,
+  "sent": 0.011271574498062698
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.1,
+   "eps": 0.5
+  },
+  "ota": 0.9371596142268075,
+  "sent": 0.012680521310320535
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.3,
+   "eps": 0.01
+  },
+  "ota": 0.9406005054546633,
+  "sent": 0.03275801338499472
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.3,
+   "eps": 0.05
+  },
+  "ota": 0.9416919602306237,
+  "sent": 0.03663261711870377
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.3,
+   "eps": 0.1
+  },
+  "ota": 0.9415867242137741,
+  "sent": 0.03416696019725255
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.3,
+   "eps": 0.2
+  },
+  "ota": 0.9416600003648341,
+  "sent": 0.03592814371257485
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 0.3,
+   "eps": 0.5
+  },
+  "ota": 0.9408915430048943,
+  "sent": 0.03064459316660796
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 1,
+   "eps": 0.01
+  },
+  "ota": 0.9483675673463283,
+  "sent": 0.08629799225079253
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 1,
+   "eps": 0.05
+  },
+  "ota": 0.950415900046914,
+  "sent": 0.11095456146530469
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 1,
+   "eps": 0.1
+  },
+  "ota": 0.9523440328598579,
+  "sent": 0.11694258541740049
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 1,
+   "eps": 0.2
+  },
+  "ota": 0.9487352011183909,
+  "sent": 0.10109193377949982
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 1,
+   "eps": 0.5
+  },
+  "ota": 0.950720880499728,
+  "sent": 0.1306798168369144
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 3,
+   "eps": 0.01
+  },
+  "ota": 0.9518705672697672,
+  "sent": 0.11623811201127157
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 3,
+   "eps": 0.05
+  },
+  "ota": 0.9499933124543853,
+  "sent": 0.1532229658330398
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 3,
+   "eps": 0.1
+  },
+  "ota": 0.9499640437514059,
+  "sent": 0.1740049313138429
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 3,
+   "eps": 0.2
+  },
+  "ota": 0.9540292944877494,
+  "sent": 0.19866150052835505
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 3,
+   "eps": 0.5
+  },
+  "ota": 0.951669876382888,
+  "sent": 0.18809439943642128
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 10,
+   "eps": 0.01
+  },
+  "ota": 0.9506853740452221,
+  "sent": 0.14653046847481507
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 10,
+   "eps": 0.05
+  },
+  "ota": 0.9511886793063116,
+  "sent": 0.17964071856287425
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 10,
+   "eps": 0.1
+  },
+  "ota": 0.9504039337143826,
+  "sent": 0.1983092638252906
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 10,
+   "eps": 0.2
+  },
+  "ota": 0.9507252588564721,
+  "sent": 0.22120464952448046
+ },
+ {
+  "dataset": "speech",
+  "policy": "CRA",
+  "params": {
+   "V": 10,
+   "eps": 0.5
+  },
+  "ota": 0.9503865441726747,
+  "sent": 0.24445227192673477
+ }
+]

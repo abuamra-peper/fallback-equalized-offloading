@@ -1,0 +1,182 @@
+{
+ "slots": {
+  "wisdm": 1651,
+  "speech": 250,
+  "ucihar": 25
+ },
+ "people": {
+  "wisdm": 15,
+  "speech": 250,
+  "ucihar": 9
+ },
+ "checked": 628,
+ "other_label": [
+  {
+   "table": "by deadline",
+   "dataset": "wisdm",
+   "condition": "N4",
+   "deadline": 1000,
+   "policy": "B6",
+   "against": "B2",
+   "frozen": "unresolved",
+   "real_people": "win",
+   "estimate": 1.8054162487462388,
+   "frozen_ci": [
+    0.0,
+    3.797950082114763
+   ],
+   "real_ci": [
+    0.019530964065244977,
+    3.7083021079533416
+   ],
+   "frozen_ci90": [
+    0.27838532443929564,
+    3.4432501366369097
+   ],
+   "real_ci90": [
+    0.3310470457704193,
+    3.365291462056198
+   ]
+  },
+  {
+   "table": "by deadline",
+   "dataset": "wisdm",
+   "condition": "N5",
+   "deadline": 1000,
+   "policy": "B6",
+   "against": "B5c",
+   "frozen": "tie",
+   "real_people": "unresolved",
+   "estimate": -0.35835158271949036,
+   "frozen_ci": [
+    -1.13308028048923,
+    0.36883060860756134
+   ],
+   "real_ci": [
+    -1.152623211446741,
+    0.35338123591441495
+   ],
+   "frozen_ci90": [
+    -0.9927813282875035,
+    0.24645262106665738
+   ],
+   "real_ci90": [
+    -1.0034943640647962,
+    0.23361531464765972
+   ]
+  },
+  {
+   "table": "by deadline",
+   "dataset": "wisdm",
+   "condition": "N6",
+   "deadline": 250,
+   "policy": "B6",
+   "against": "B5a",
+   "frozen": "unresolved",
+   "real_people": "win",
+   "estimate": 1.0336441021483584,
+   "frozen_ci": [
+    0.0,
+    2.343067163033809
+   ],
+   "real_ci": [
+    0.0442672344543842,
+    2.261478396863444
+   ],
+   "frozen_ci90": [
+    0.1465266164839132,
+    2.0947775664690305
+   ],
+   "real_ci90": [
+    0.17888022195680406,
+    2.034838473851482
+   ]
+  },
+  {
+   "table": "by deadline",
+   "dataset": "wisdm",
+   "condition": "N8",
+   "deadline": 1000,
+   "policy": "B6",
+   "against": "B5c",
+   "frozen": "unresolved",
+   "real_people": "tie",
+   "estimate": 0.24048096192384769,
+   "frozen_ci": [
+    -0.5248044159538462,
+    1.226104075786653
+   ],
+   "real_ci": [
+    -0.5081559535045449,
+    1.1538156199994818
+   ],
+   "frozen_ci90": [
+    -0.40010045689610757,
+    1.0056561714982728
+   ],
+   "real_ci90": [
+    -0.39280769141585925,
+    0.9757210767256123
+   ]
+  },
+  {
+   "table": "by deadline",
+   "dataset": "ucihar",
+   "condition": "N1",
+   "deadline": 1000,
+   "policy": "B6",
+   "against": "B3",
+   "frozen": "unresolved",
+   "real_people": "win",
+   "estimate": 1.5683938852491561,
+   "frozen_ci": [
+    -0.05488252614220334,
+    3.662941519091121
+   ],
+   "real_ci": [
+    0.03915811541343705,
+    3.7022015776175508
+   ],
+   "frozen_ci90": [
+    0.1447409971131194,
+    3.315962989071491
+   ],
+   "real_ci90": [
+    0.2362952355469162,
+    3.302532779862141
+   ]
+  },
+  {
+   "table": "by deadline",
+   "dataset": "ucihar",
+   "condition": "N3",
+   "deadline": 250,
+   "policy": "B6",
+   "against": "B4",
+   "frozen": "unresolved",
+   "real_people": "tie",
+   "estimate": -0.09926543577526306,
+   "frozen_ci": [
+    -1.2330527880286066,
+    1.0624321451290277
+   ],
+   "real_ci": [
+    -1.1919331263457866,
+    0.9883151293971328
+   ],
+   "frozen_ci90": [
+    -1.021774588422988,
+    0.8283052413630023
+   ],
+   "real_ci90": [
+    -0.9953369800220535,
+    0.7990645098421361
+   ]
+  }
+ ],
+ "largest_change_of_a_limit": {
+  "wisdm": 0.17094416631219245,
+  "speech": 0.0,
+  "ucihar": 0.12239414152069787
+ }
+}

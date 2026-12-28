@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>قياس زمن النموذج على الهاتف</title>
+<meta name="claude:search" content="A phone benchmark page in Arabic. One button runs small sensor and speech recognition models on the phone's own processor, times every run, and saves the times with the phone model and Android version. Also called an on-device inference timing test or latency benchmark.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--pink:#ff2e7e;--soft:light-dark(#bfe0eb,#0d3a4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Alexandria,"Noto Sans Arabic",sans-serif;overflow-x:clip}
+main{max-width:520px;margin:auto;padding:28px 20px 48px}
+h1{font-size:32px;line-height:1.3;margin:0 0 8px;font-weight:600}p{margin:0 0 16px}
+#dial{position:relative;width:min(72vw,280px);aspect-ratio:1;margin:24px auto;border-radius:50%;background:conic-gradient(var(--pink) calc(var(--p,0)*1%),var(--soft) 0);display:grid;place-items:center}
+#dial::before{content:"";position:absolute;inset:16px;border-radius:50%;background:var(--bg)}
+#num{position:relative;font-size:52px;font-weight:600;line-height:1}
+button{width:100%;min-height:56px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);font:600 19px Alexandria,sans-serif}
+button:disabled{opacity:.45}button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+label{display:block;margin:0 0 16px}input{width:100%;min-height:48px;padding:8px 12px;font:16px Alexandria,sans-serif;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink)}
+ul{padding-inline-start:22px;margin:0 0 20px}[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse;margin:0 0 20px}td,th{text-align:start;padding:8px 0;border-bottom:1px solid var(--soft)}
+#state{text-align:center;font-weight:600;min-height:29px}small{font-size:14px}
+</style></head><body><main>
+<h1>قياس زمن النموذج على الهاتف</h1>
+<div id="before"><p>اضغط الزر واترك الهاتف نحو 9 دقائق.</p>
+<ul><li>أوقف وضع توفير الطاقة.</li><li>افصل الشاحن.</li><li>لا تغلق الشاشة ولا تنتقل إلى تطبيق آخر.</li></ul></div>
+<div id="dial" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="التقدم"><span id="num">0%</span></div>
+<p id="state" aria-live="polite">جارٍ التحميل…</p>
+<label id="ask" hidden>اسم الهاتف وإصدار أندرويد (من الإعدادات ← حول الهاتف)<input id="phone" autocomplete="off"></label>
+<button id="go" disabled>ابدأ القياس</button>
+<div id="after" hidden><table><thead><tr><th>النموذج</th><th>الوسيط (مللي ثانية)</th></tr></thead><tbody id="rows"></tbody></table>
+<button id="copy">انسخ النتيجة</button></div>
+<p><small id="dev" dir="auto"></small></p>
+<p><small>تُحفظ في هذه الصفحة أزمنة التشغيل ونوع الهاتف وإصدار أندرويد والمتصفح ومستوى البطارية فقط. البيانات الداخلة إلى النماذج مصطنعة.</small></p>
+</main>
+<script type="module">
+import { prepare, session, PLAN, MAIN } from './bench.js';
+const $ = i => document.getElementById(i), say = t => $('state').textContent = t, sleep = ms => new Promise(r => setTimeout(r, ms));
+const show = f => { const v = Math.round(f * 100); $('num').textContent = v + '%'; $('dial').style.setProperty('--p', v); $('dial').setAttribute('aria-valuenow', v); };
+const NAMES = { 'wisdm/local': 'الحركة (WISDM)', 'speech/local': 'الصوت', 'ucihar/local': 'الحركة (UCI-HAR)' };
+const q = (a, p) => { const s = [...a].sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.ceil(p * s.length) - 1)]; };
+const runs = []; let p, db = null, compact = '';
+const dbReady = (async () => { try { db = await window.claude?.use?.('db') ?? null; } catch { db = null; } })();
+const save = async (path, value) => { if (!db) return false; try { await db.doc(path).set(JSON.parse(JSON.stringify(value))); return true; } catch (e) { console.error(e); return false; } };
+
+try {
+  const total = { data: 2.75e6, runtime: 13.97e6 }, got = { data: 0, runtime: 0 };
+  p = await prepare((k, n) => { got[k] = n; show(Math.min(.99, (got.data + got.runtime) / (total.data + total.runtime))); });
+  const u = p.device.ua, known = u?.model; if (!known) $('ask').hidden = false;
+  $('dev').textContent = [known && `${u.model}, Android ${u.platformVersion}`, p.device.gpu].filter(Boolean).join(' · ');
+  const bad = p.models.filter(m => m.check.same < m.check.of || !(m.check.worst_logit_difference < .01));
+  if (bad.length) throw Error('answers differ from the reference: ' + bad.map(m => m.name).join(', '));
+  show(0); say('جاهز'); $('go').disabled = false;
+} catch (e) { console.error(e); say('تعذّر التحميل. أرسل هذا النص: ' + e.message); }
+
+$('go').addEventListener('click', async () => {
+  if (!$('ask').hidden && !$('phone').value.trim()) { say('اكتب اسم الهاتف وإصدار أندرويد أولًا'); $('phone').focus(); return; }
+  $('go').hidden = $('before').hidden = $('ask').hidden = true;
+  let lock = null; const awake = async () => { try { lock = await navigator.wakeLock.request('screen'); } catch { lock = null; } }; await awake();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) awake(); });
+  const hint = lock ? 'جارٍ القياس. اترك الهاتف كما هو.' : 'جارٍ القياس. المس الشاشة كل حين حتى لا تنطفئ.';
+  const id = 'r' + Date.now(), info = { created: new Date().toISOString(), device: p.device, typed_phone: $('phone').value.trim(), timer_step_ms: p.timer_step_ms, runtime: p.runtime, wake_lock: !!lock, plan: PLAN, models: p.models.map(({ name, sha256, check }) => ({ name, sha256, check })) };
+  try {
+    let saved = true, good = 0; await Promise.race([dbReady, sleep(20000)]); saved = await save('runs/' + id, info);
+    for (let k = 1; good < PLAN.sessions && k <= PLAN.sessions + 3; k++) {      // a session during which the page was hidden is kept, flagged and repeated
+      say(hint); const base = good; const s = await session(p, k, f => show((base + f) / PLAN.sessions)); runs.push(s); if (!s.hidden) good++;
+      saved = await save(`sessions/${id}-${k}`, { run: id, ...s }) && saved;
+      if (good < PLAN.sessions) { say('استراحة نصف دقيقة'); await sleep(PLAN.pauseMs); }
+    }
+    const use = runs.filter(s => !s.hidden), all = (part, m) => use.flatMap(s => s[part][m]);
+    const sum = Object.fromEntries(p.models.map(m => [m.name, Object.fromEntries(['busy', 'paced'].filter(k => use[0]?.[k][m.name]).map(k => [k, [.5, .95, .99, 1].map(v => q(all(k, m.name), v))]))]));
+    compact = JSON.stringify({ ...info, models: undefined, sessions: runs.length, usable: use.length, p50_p95_p99_max_ms: sum });
+    if (use.length) $('rows').replaceChildren(...MAIN.map(n => { const r = document.createElement('tr'); for (const v of [NAMES[n], q(all('paced', n), .5).toFixed(1)]) r.append(Object.assign(document.createElement('td'), { textContent: v })); return r; }));
+    $('after').hidden = false; show(1);
+    say(saved ? 'انتهى القياس وحُفظت النتيجة. لا يلزمك شيء آخر.' : 'انتهى القياس ولم تُحفظ النتيجة. انسخها وألصقها في المحادثة.');
+    if (saved) $('copy').hidden = true;
+  } catch (e) { console.error(e); say('توقف القياس. أرسل هذا النص: ' + e.message); }
+});
+$('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(compact); $('copy').textContent = 'نُسخت'; } catch { const t = document.createElement('textarea'); t.value = compact; t.readOnly = true; t.style.width = '100%'; $('copy').replaceWith(t); t.select(); } });
+</script></body></html>

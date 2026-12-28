@@ -1,0 +1,16 @@
+{
+ "speech": {
+  "UGSIP": {
+   "tau0": 0.2,
+   "b_min": 0.25,
+   "tier": 1
+  }
+ },
+ "wisdm": {
+  "UGSIP": {
+   "tau0": 0.4,
+   "b_min": 0.25,
+   "tier": 2
+  }
+ }
+}

@@ -1,0 +1,17 @@
+speech CHEN configurations 30 best ((0.9500874671519959, -0.11025008805917577), {'bins': 10, 'window': 100, 'n_max': 10})
+speech UGSI configurations 30 best ((0.9514281426061781, -0.14582599506868615), {'tau0': 0.05, 'b_min': 1, 'tier': 1})
+wisdm CHEN configurations 30 best ((0.729059734980585, -0.31560408594575556), {'bins': 5, 'window': 100, 'n_max': 10})
+wisdm UGSI configurations 30 best ((0.7275195163602347, -0.5463191264529764), {'tau0': 0.05, 'b_min': 0.25, 'tier': 2})
+test_a 244
+speech B5a configurations 38 best ((0.9506018995213803, -0.6615005283550546), {'window': 5, 'safety': 1.25})
+speech B5b configurations 38 best ((0.9512999885474687, -0.13455442057062345), {'capacity': 0.25, 'margin': 0})
+speech B5d configurations 42 best ((0.9508008008412112, -0.1021486438886932), {'rho': 0.1, 'w_time': 0.1, 'w_bytes': 0})
+wisdm B5a configurations 38 best ((0.7347192270236086, -0.8259950686861571), {'window': 1, 'safety': 0.9})
+test_b 44
+speech UGSIP configurations 30 best ((0.951776345386202, -0.6016202888340965), {'tau0': 0.2, 'b_min': 0.25, 'tier': 1})
+wisdm UGSIP configurations 30 best ((0.7293314809627762, -0.7580133849947165), {'tau0': 0.4, 'b_min': 0.25, 'tier': 2})
+test_c 84
+ucihar B5b configurations 36 best ((0.939162354262062, -0.0031701303275801338), {'capacity': 0.25, 'margin': 0.5})
+ucihar B5d configurations 34 best ((0.9424046797831453, -0.03663261711870377), {'rho': 1, 'w_time': 0.1, 'w_bytes': 0.2})
+ucihar B6 configurations 34 best ((0.9411869521915971, -0.004931313842902431), {'tau': 1, 'cost': 0})
+test_d 15

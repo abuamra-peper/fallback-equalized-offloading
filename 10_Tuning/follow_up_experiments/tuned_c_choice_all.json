@@ -1,0 +1,662 @@
+[
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.9488205668023179,
+  "sent": 0.6889749911940825
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.943921537622292,
+  "sent": 0.7252553716097218
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.9471772315447445,
+  "sent": 0.5589996477632969
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.9442533557257335,
+  "sent": 0.5977456851003875
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.9488359662206831,
+  "sent": 0.49313138429024306
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.9432341617722728,
+  "sent": 0.40295878830574144
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.9471908673195634,
+  "sent": 0.6569214512152166
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.9439209089172229,
+  "sent": 0.6502289538569919
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.9507842679708312,
+  "sent": 0.6868615709756957
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.9469369112066538,
+  "sent": 0.6016202888340965
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.94749409808907,
+  "sent": 0.4684748150757309
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.9385445819557567,
+  "sent": 0.16942585417400494
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.9471934988246439,
+  "sent": 0.6213455442057062
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.9451538869101335,
+  "sent": 0.6615005283550546
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.9501409046438704,
+  "sent": 0.44945403311025006
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.9462511160046411,
+  "sent": 0.4751673124339556
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.9487986799591094,
+  "sent": 0.12011271574498063
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.9411386447146719,
+  "sent": 0.2148643888693202
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.951776345386202,
+  "sent": 0.6016202888340965
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.9446082393914785,
+  "sent": 0.536808735470236
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.9507260261132062,
+  "sent": 0.11271574498062698
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.9475987061043049,
+  "sent": 0.10285311729482212
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.9477388199240083,
+  "sent": 0.08488904543853469
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.9443317141046488,
+  "sent": 0.06269813314547376
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.9387108074503279,
+  "sent": 0.03170130327580134
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.9391071362464449,
+  "sent": 0.0302923564635435
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.9380553632257965,
+  "sent": 0.02571327932370553
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.9387931295785037,
+  "sent": 0.02536104262064107
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.9377323658097758,
+  "sent": 0.020077492074674182
+ },
+ {
+  "dataset": "speech",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.9381200883295365,
+  "sent": 0.017964071856287425
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.7167930489177569,
+  "sent": 0.8640366326171187
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.724613892684306,
+  "sent": 0.8608665022895385
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.7177833766498204,
+  "sent": 0.6872138076787602
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.724285875871334,
+  "sent": 0.5815427967594223
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.7151574133693662,
+  "sent": 0.5417400493131385
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.02,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.7233204356557656,
+  "sent": 0.4984149348362099
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.7171289950928822,
+  "sent": 0.8598097921803451
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.7227477804893385,
+  "sent": 0.8686157097569567
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.7158209525599646,
+  "sent": 0.5702712222613596
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.721276635115592,
+  "sent": 0.6681930257132793
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.7181375541992168,
+  "sent": 0.5375132088763649
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.05,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.7190182460047916,
+  "sent": 0.5734413525889398
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.7157549634098693,
+  "sent": 0.8009862627685805
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.7229775770485379,
+  "sent": 0.865797816132441
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.7144808480718978,
+  "sent": 0.6033814723494189
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.7232677886795629,
+  "sent": 0.6667840789010215
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.714820112767818,
+  "sent": 0.5484325466713632
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.1,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.7178506884550016,
+  "sent": 0.43747798520605846
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.7184517556732171,
+  "sent": 0.8288129623106728
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.7256048211393498,
+  "sent": 0.8224727016555125
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.7201021232292641,
+  "sent": 0.6417752729834448
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.7269487302180881,
+  "sent": 0.5808383233532934
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.7168297064723581,
+  "sent": 0.4924269108841141
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.2,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.7201859283707519,
+  "sent": 0.4107079957731596
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 0.25,
+   "tier": 1
+  },
+  "ota": 0.7227531161663934,
+  "sent": 0.7175061641423036
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 0.25,
+   "tier": 2
+  },
+  "ota": 0.7293314809627762,
+  "sent": 0.7580133849947165
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 1,
+   "tier": 1
+  },
+  "ota": 0.7188314056616565,
+  "sent": 0.5047551954913702
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 1,
+   "tier": 2
+  },
+  "ota": 0.7262945630722144,
+  "sent": 0.5547728073265235
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 5,
+   "tier": 1
+  },
+  "ota": 0.7202604670422452,
+  "sent": 0.27580133849947164
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "UGSIP",
+  "params": {
+   "tau0": 0.4,
+   "b_min": 5,
+   "tier": 2
+  },
+  "ota": 0.7214774882890105,
+  "sent": 0.3871081366678408
+ }
+]

@@ -1,0 +1,337 @@
+{
+ "simulated": true,
+ "points": 186,
+ "comparisons": 5208,
+ "labels_changed": 43,
+ "max_change_of_a_limit": 0.3810000000000002,
+ "map_by_deadline": {
+  "offload_vs_local": {
+   "frozen": {
+    "tie": 152,
+    "win": 298,
+    "unresolved": 36
+   },
+   "real_people": {
+    "tie": 152,
+    "win": 303,
+    "unresolved": 31
+   }
+  },
+  "B6_vs_local": {
+   "frozen": {
+    "win": 459,
+    "unresolved": 6,
+    "tie": 21
+   },
+   "real_people": {
+    "win": 459,
+    "unresolved": 6,
+    "tie": 21
+   }
+  },
+  "B6_vs_best_static": {
+   "frozen": {
+    "win": 137,
+    "unresolved": 323,
+    "tie": 26
+   },
+   "real_people": {
+    "win": 137,
+    "unresolved": 322,
+    "tie": 27
+   }
+  },
+  "B6_vs_best_offload": {
+   "frozen": {
+    "win": 137,
+    "unresolved": 323,
+    "tie": 26
+   },
+   "real_people": {
+    "win": 137,
+    "unresolved": 322,
+    "tie": 27
+   }
+  },
+  "B5b_vs_best_static": {
+   "frozen": {
+    "unresolved": 326,
+    "win": 120,
+    "tie": 40
+   },
+   "real_people": {
+    "unresolved": 325,
+    "win": 120,
+    "tie": 41
+   }
+  },
+  "B6_vs_B5b": {
+   "frozen": {
+    "unresolved": 87,
+    "tie": 373,
+    "win": 22,
+    "loss": 4
+   },
+   "real_people": {
+    "unresolved": 80,
+    "tie": 378,
+    "win": 24,
+    "loss": 4
+   }
+  },
+  "B6_vs_B5b_nofb": {
+   "frozen": {
+    "loss": 90,
+    "tie": 273,
+    "unresolved": 108,
+    "win": 15
+   },
+   "real_people": {
+    "loss": 90,
+    "tie": 276,
+    "unresolved": 105,
+    "win": 15
+   }
+  }
+ },
+ "sensitivity_labels_changed": [
+  [
+   [
+    "sensitivity",
+    0.02,
+    "N4",
+    "all"
+   ],
+   "offload_vs_local",
+   "unresolved",
+   "win",
+   1.605,
+   [
+    0.006,
+    2.905
+   ],
+   "-0.041"
+  ],
+  [
+   [
+    "sensitivity",
+    0.02,
+    "N5",
+    "250"
+   ],
+   "B6_vs_B5b_nofb",
+   "unresolved",
+   "tie",
+   0.061,
+   [
+    -1.017,
+    1.251
+   ],
+   "-1.068"
+  ],
+  [
+   [
+    "sensitivity",
+    0.05,
+    "N3",
+    "250"
+   ],
+   "B6_vs_B5b",
+   "unresolved",
+   "tie",
+   0.488,
+   [
+    -0.148,
+    1.08
+   ],
+   "-0.177"
+  ],
+  [
+   [
+    "sensitivity",
+    0.05,
+    "N4",
+    "all"
+   ],
+   "offload_vs_local",
+   "unresolved",
+   "win",
+   1.605,
+   [
+    0.006,
+    2.905
+   ],
+   "-0.041"
+  ],
+  [
+   [
+    "sensitivity",
+    0.05,
+    "N5",
+    "150"
+   ],
+   "B6_vs_B5b_nofb",
+   "tie",
+   "unresolved",
+   -0.059,
+   [
+    -1.211,
+    1.06
+   ],
+   "-1.216"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N2",
+    "250"
+   ],
+   "B5b_vs_best_static",
+   "unresolved",
+   "tie",
+   0.162,
+   [
+    -0.766,
+    1.107
+   ],
+   "-0.833"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N5",
+    "all"
+   ],
+   "B6_vs_B5b_nofb",
+   "unresolved",
+   "tie",
+   0.285,
+   [
+    -0.683,
+    1.15
+   ],
+   "-0.686"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N4",
+    "all"
+   ],
+   "offload_vs_local",
+   "unresolved",
+   "win",
+   1.605,
+   [
+    0.006,
+    2.905
+   ],
+   "-0.041"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N4",
+    "all"
+   ],
+   "B5b_vs_best_static",
+   "tie",
+   "unresolved",
+   0.027,
+   [
+    -0.94,
+    1.246
+   ],
+   "-0.965"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N4",
+    "150"
+   ],
+   "B6_vs_best_static",
+   "unresolved",
+   "tie",
+   -0.433,
+   [
+    -1.1,
+    0.295
+   ],
+   "-1.166"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N4",
+    "150"
+   ],
+   "B6_vs_best_offload",
+   "unresolved",
+   "tie",
+   -0.433,
+   [
+    -1.1,
+    0.295
+   ],
+   "-1.166"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N6",
+    "all"
+   ],
+   "B6_vs_best_static",
+   "unresolved",
+   "tie",
+   0.067,
+   [
+    -0.821,
+    1.229
+   ],
+   "-0.796"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N6",
+    "all"
+   ],
+   "B6_vs_best_offload",
+   "unresolved",
+   "tie",
+   0.067,
+   [
+    -0.821,
+    1.229
+   ],
+   "-0.796"
+  ],
+  [
+   [
+    "sensitivity",
+    0.13,
+    "N6",
+    "1000"
+   ],
+   "B6_vs_B5b_nofb",
+   "unresolved",
+   "tie",
+   -0.295,
+   [
+    -1.144,
+    0.498
+   ],
+   "-1.204"
+  ]
+ ]
+}

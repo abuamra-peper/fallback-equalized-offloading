@@ -1,0 +1,44 @@
+{"dataset": "speech", "condition": "N7", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N3", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N4", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N2", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N3", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N2", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N5", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N2", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N5", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N6", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N3", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B6", "params": {"tau": 3, "cost": 0.005}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N3", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N4", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N2", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N7", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N3", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N6", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "wisdm", "condition": "N8", "policy": "B6", "params": {"tau": 3, "cost": 0.005}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N4", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N2", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N7", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N7", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N5", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N4", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N6", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N7", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N6", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "wisdm", "condition": "N1", "policy": "B6", "params": {"tau": 3, "cost": 0.005}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N5", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N4", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 2, "model_seed": 2, "tag": ""}
+{"dataset": "speech", "condition": "N5", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B6", "params": {"tau": 3, "cost": 0.005}, "seed": 1, "model_seed": 1, "tag": ""}
+{"dataset": "speech", "condition": "N1", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 4, "model_seed": 4, "tag": ""}
+{"dataset": "speech", "condition": "N8", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 3, "model_seed": 3, "tag": ""}
+{"dataset": "speech", "condition": "N6", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 5, "model_seed": 5, "tag": ""}

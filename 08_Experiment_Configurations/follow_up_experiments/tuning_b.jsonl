@@ -1,0 +1,36 @@
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.25, "safety": 0.75}, "seed": 101, "model_seed": 1, "tag": ".w00"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.25, "safety": 0.9}, "seed": 101, "model_seed": 1, "tag": ".w01"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.25, "safety": 1}, "seed": 101, "model_seed": 1, "tag": ".w02"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.25, "safety": 1.1}, "seed": 101, "model_seed": 1, "tag": ".w03"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.5, "safety": 0.75}, "seed": 101, "model_seed": 1, "tag": ".w04"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.5, "safety": 0.9}, "seed": 101, "model_seed": 1, "tag": ".w05"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.5, "safety": 1}, "seed": 101, "model_seed": 1, "tag": ".w06"}
+{"dataset": "wisdm", "condition": "MIX", "policy": "B5a", "params": {"window": 0.5, "safety": 1.1}, "seed": 101, "model_seed": 1, "tag": ".w07"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 10, "safety": 1}, "seed": 101, "model_seed": 1, "tag": ".w00"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 10, "safety": 1.1}, "seed": 101, "model_seed": 1, "tag": ".w01"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 10, "safety": 1.25}, "seed": 101, "model_seed": 1, "tag": ".w02"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 10, "safety": 1.5}, "seed": 101, "model_seed": 1, "tag": ".w03"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 20, "safety": 1}, "seed": 101, "model_seed": 1, "tag": ".w04"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 20, "safety": 1.1}, "seed": 101, "model_seed": 1, "tag": ".w05"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 20, "safety": 1.25}, "seed": 101, "model_seed": 1, "tag": ".w06"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5a", "params": {"window": 20, "safety": 1.5}, "seed": 101, "model_seed": 1, "tag": ".w07"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.0625, "margin": 0}, "seed": 101, "model_seed": 1, "tag": ".w00"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.0625, "margin": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w01"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.0625, "margin": 0.05}, "seed": 101, "model_seed": 1, "tag": ".w02"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.0625, "margin": 0.1}, "seed": 101, "model_seed": 1, "tag": ".w03"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.125, "margin": 0}, "seed": 101, "model_seed": 1, "tag": ".w04"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.125, "margin": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w05"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.125, "margin": 0.05}, "seed": 101, "model_seed": 1, "tag": ".w06"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5b", "params": {"capacity": 0.125, "margin": 0.1}, "seed": 101, "model_seed": 1, "tag": ".w07"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.05, "w_time": 0, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w00"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.05, "w_time": 0, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w01"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.05, "w_time": 0.1, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w02"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.05, "w_time": 0.1, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w03"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w04"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w05"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w06"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.1, "w_time": 0.1, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w07"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.15, "w_time": 0, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w08"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.15, "w_time": 0, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w09"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.15, "w_time": 0.1, "w_bytes": 0}, "seed": 101, "model_seed": 1, "tag": ".w10"}
+{"dataset": "speech", "condition": "MIX", "policy": "B5d", "params": {"rho": 0.15, "w_time": 0.1, "w_bytes": 0.025}, "seed": 101, "model_seed": 1, "tag": ".w11"}

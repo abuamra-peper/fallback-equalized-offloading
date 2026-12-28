@@ -1,0 +1,58 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.04,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "speech",
+ "condition": "N1",
+ "policy": "CRA",
+ "params": {
+  "V": 3,
+  "eps": 0.2
+ },
+ "seed": 2,
+ "model_seed": 2,
+ "split": "test",
+ "out": "/root/w/cr/runs/test/speech_N1_CRA_s2",
+ "t0": 18486.539526929,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 18496.539526929,
+ "t_stop": 18616.539526929,
+ "t_end": 18622.539526929,
+ "workload": "/root/w/cr/runs/test/speech_N1_CRA_s2.workload.npz",
+ "data": "/root/w/tdata/speech_test_X.npy",
+ "models": [
+  "/root/w/final/speech/seed2/local.onnx",
+  "/root/w/final/speech/seed2/edge.onnx",
+  "/root/w/final/speech/seed2/cloud.onnx"
+ ],
+ "oof_local": null,
+ "calibration": "/root/w/tdata/speech_cal_seed2.json"
+}

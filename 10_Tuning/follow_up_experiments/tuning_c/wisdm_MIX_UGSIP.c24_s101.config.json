@@ -1,0 +1,59 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.05,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "wisdm",
+ "condition": "MIX",
+ "policy": "UGSIP",
+ "params": {
+  "tau0": 0.4,
+  "b_min": 0.25,
+  "tier": 1
+ },
+ "seed": 101,
+ "model_seed": 1,
+ "split": "dev",
+ "out": "/root/w/cr/runs2/tuning_c/wisdm_MIX_UGSIP.c24_s101",
+ "t0": 87108.179462787,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 87118.179462787,
+ "t_stop": 87238.179462787,
+ "t_end": 87244.179462787,
+ "workload": "/root/w/cr/runs2/tuning_c/wisdm_MIX_UGSIP.c24_s101.workload.npz",
+ "data": "/root/w/fdata/wisdm_dev_X.npy",
+ "models": [
+  "/root/w/final/wisdm/seed1/local.onnx",
+  "/root/w/final/wisdm/seed1/edge.onnx",
+  "/root/w/final/wisdm/seed1/cloud.onnx"
+ ],
+ "oof_local": "/root/w/fdata/wisdm_oof_local_seed1.npy",
+ "calibration": "/root/w/fdata/wisdm_cal_seed1.json"
+}

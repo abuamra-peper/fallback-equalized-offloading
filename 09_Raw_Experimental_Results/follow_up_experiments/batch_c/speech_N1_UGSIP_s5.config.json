@@ -1,0 +1,59 @@
+{
+ "rate_rps": 25,
+ "deadlines_s": [
+  0.15,
+  0.25,
+  1.0
+ ],
+ "devices": 25,
+ "warmup_s": 10,
+ "prime_s": 4,
+ "measure_s": 120,
+ "drain_s": 5,
+ "burst": {
+  "factor": 5,
+  "on_s": 1.0,
+  "off_s": 9.0
+ },
+ "device_time_s": 0.04,
+ "timeout_s": 5.0,
+ "drop_unsent_at": "timeout",
+ "heartbeat_s": 0.5,
+ "nominal_rate_bps": 20000000.0,
+ "nominal_rtt_s": {
+  "1": 0.0105,
+  "2": 0.0505
+ },
+ "nominal_service_s": 0.002,
+ "notsent_lowat": 16384,
+ "dataset": "speech",
+ "condition": "N1",
+ "policy": "UGSIP",
+ "params": {
+  "tau0": 0.2,
+  "b_min": 0.25,
+  "tier": 1
+ },
+ "seed": 5,
+ "model_seed": 5,
+ "split": "test",
+ "out": "/root/w/cr/runs2/test_c/speech_N1_UGSIP_s5",
+ "t0": 95948.664948159,
+ "addr": [
+  "10.9.0.1",
+  "10.9.0.2",
+  "10.9.0.3"
+ ],
+ "t_measure": 95958.664948159,
+ "t_stop": 96078.664948159,
+ "t_end": 96084.664948159,
+ "workload": "/root/w/cr/runs2/test_c/speech_N1_UGSIP_s5.workload.npz",
+ "data": "/root/w/tdata/speech_test_X.npy",
+ "models": [
+  "/root/w/final/speech/seed5/local.onnx",
+  "/root/w/final/speech/seed5/edge.onnx",
+  "/root/w/final/speech/seed5/cloud.onnx"
+ ],
+ "oof_local": null,
+ "calibration": "/root/w/tdata/speech_cal_seed5.json"
+}
