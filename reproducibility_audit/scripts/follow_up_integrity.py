@@ -6,7 +6,7 @@ import numpy as np
 CODE,PROJ,TD=sys.argv[1:4]; sys.path.insert(0,CODE)
 from run import validity
 P=pathlib.Path(PROJ); RAW=P/'09_Raw_Experimental_Results'; FR=RAW/'follow_up_experiments'; T=P/'10_Tuning/follow_up_experiments'; PL=P/'08_Experiment_Configurations/follow_up_experiments'
-B=[('confroute_test',FR/'confroute',T/'tuned_cra.json')]+[(f'test_{b}',FR/f'batch_{b}',T/f'tuned_{b}.json') for b in 'abcd']+[(f'confroute_tuning_{d}',T/f'confroute_{d}',None) for d in('wisdm','speech')]+[(f'tuning_{b}',T/f'tuning_{b}',None) for b in 'abcd']
+B=[('confroute_test',FR/'confroute',T/'tuned_cra.json')]+[(f'test_{b}',FR/f'batch_{b}',T/f'tuned_{b}.json') for b in 'abcdef']+[(f'confroute_tuning_{d}',T/f'confroute_{d}',None) for d in('wisdm','speech')]+[(f'tuning_{b}',T/f'tuning_{b}',None) for b in 'abcdef']
 Q=dict(np.load(RAW/'summaries/test_predictions.npz'))
 name=lambda x:f"{x['dataset']}_{x['condition']}_{x['policy']}{x.get('tag','')}_s{x['seed']}"
 dig=lambda z:hashlib.sha256(b''.join(k.encode()+z[k].tobytes() for k in sorted(z.files))).hexdigest()

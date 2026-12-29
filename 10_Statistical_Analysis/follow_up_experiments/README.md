@@ -6,11 +6,13 @@
 |---|---|---|
 | `confroute/` | CR-A, our adaptation of ConfRoute | final, December 27 |
 | `chen_ugsi/` | adapted Chen policy (CHEN), B6 limited to local and edge (B6E), corrected UGSI | final, December 28 |
+| `b6e_tuned/` | B6E tuned with the budget of CHEN, against CHEN, B6, UGSI and UGSIP | final, December 29 |
+| `b6c_tuned/` | B6 limited to local and cloud (B6C), tuned, against UGSI, UGSIP, B6 and B5b on WISDM | final, December 29 |
 | `wider_tuning/` | B5d on speech with its new setting | final for WISDM and speech, December 28 |
 | `wider_tuning_ucihar/` | B5b on UCI-HAR with its new setting | final, December 28 |
 | `ugsi_as_printed/` | UGSI with Eq. 14 as printed (UGSIP) | final, December 28 |
 
-Each folder has `tables.md` (read this first), `differences.csv`, `levels.csv` and `log.txt`. Policies ending in `/new` ran in the follow-up batch; the others are the runs of the frozen protocol. Fresh runs of the full B6 were made side by side with CR-A only; there, fresh and old B6 differ by at most 0.23 points in any cell. CHEN and UGSI ran beside B6E and four B6 control runs, and are compared with the full B6 through the B6 runs of the CR-A batch. B6E was not tuned again: it uses the parameters of the full B6.
+Each folder has `tables.md` (read this first), `differences.csv`, `levels.csv` and `log.txt`. Policies ending in `/new` ran in the follow-up batch; the others are the runs of the frozen protocol. Fresh runs of the full B6 were made side by side with CR-A only; there, fresh and old B6 differ by at most 0.23 points in any cell. CHEN and UGSI ran beside B6E and four B6 control runs, and are compared with the full B6 through the B6 runs of the CR-A batch. In `chen_ugsi/`, B6E uses the parameters of the full B6; `b6e_tuned/` has the version tuned on its own.
 
 Labels use the 1-point margin of the protocol. Intervals resample runs and real people together. They are not corrected for multiple comparisons.
 
@@ -38,6 +40,44 @@ Tuned on development data only: WISDM bins 5, window 100, n_max 10; speech bins 
 - **Without the fallback, CHEN beats B6E in 4 cells** (N4 on both datasets, N2 and N8 on speech), ties in 11, and 1 is unresolved.
 - Against the full B6, which may also use the cloud, CHEN with the fallback ties in 9 cells and 7 are unresolved, all 7 on WISDM. Without it, CHEN wins 8, ties 5, and 3 are unresolved.
 - B6E against the full B6, with the fallback: 10 ties and 6 unresolved. The unresolved ones are all on WISDM.
+
+## B6E tuned with the same budget as CHEN
+
+Requested by the lead author after the result above was known: CHEN had 30 configurations per dataset, while B6E used the setting of the full B6. B6E was tuned on development data with the 30 configurations of B6 and the selection rule of CHEN. **WISDM: tau 1, cost 0.01. Speech: tau 10, cost 0.01** (untuned: tau 3, cost 0.005 on both). Both tau values are at an edge of the range (1 is the lowest tried, 10 the highest); it was not extended.
+
+- **CHEN and the tuned B6E still tie in all 16 cells with the fallback.** The largest difference is 0.22 points.
+- **The traffic advantage of CHEN shrinks, and on WISDM it nearly disappears.** Against the tuned B6E, bytes differ by -3% to +1% in 7 of the 8 WISDM cells and by -23% in N4. On speech CHEN still sends 15 to 37% fewer bytes in every cell.
+- **Without the fallback,** CHEN wins 1 cell (speech N4), 13 are ties and 2 are unresolved. Against the untuned B6E it won 4.
+- **Tuned against untuned B6E:** 16 ties with the fallback, with 5 to 21% fewer bytes. Without it, 3 wins (N4 on both datasets, N8 on speech) and 13 ties.
+- **Tuned B6E against the full B6:** with the fallback 10 ties and 6 unresolved (all on WISDM), with 13 to 31% fewer bytes. Without it, 4 wins, 5 ties and 7 unresolved.
+
+So the unequal tuning explains most of the traffic gap on WISDM, but not the one on speech. It does not change the ties in accuracy.
+
+*Same tiers for UGSI, speech:* UGSI and the tuned B6E both use the edge there. With the fallback they tie in all 8 cells, for the corrected and for the printed form. Without it, the corrected form has 7 ties and 1 unresolved (N8), and the printed form loses 4 (N2, N4, N6 and N8) and ties 4. For WISDM see the next section.
+
+*Controls:* 16 CHEN runs were repeated among these runs. On-time accuracy differs by at most 0.20 points from the earlier runs, 0.00 on average (`controls.csv`).
+
+## B6 limited to local and cloud (B6C), against UGSI on WISDM
+
+Requested by the lead author: UGSI uses one remote tier, while B6 chooses between two, so their difference mixes the decision rule with the number of tiers. On WISDM, UGSI and UGSIP chose the cloud. B6C may use only the device and the cloud, and was tuned on development data with the 30 configurations of B6: **tau 1, cost 0.02.** tau 1 is at an edge of the range (lowest tried); it was not extended. It ran on N1 to N8 with seeds 1 to 5.
+
+| WISDM, 8 cells, first minus second | With fallback | Without fallback |
+|---|---|---|
+| UGSI - B6C | 1 tie, 4 losses, 3 unresolved | 6 losses, 2 unresolved |
+| UGSI - full B6 | 5 losses, 3 unresolved | 6 losses, 2 unresolved |
+| UGSIP - B6C | 5 ties, 1 loss, 2 unresolved | 2 ties, 5 losses, 1 unresolved |
+| UGSIP - full B6 | 3 ties, 2 losses, 3 unresolved | 2 ties, 4 losses, 2 unresolved |
+| B6C - full B6 | 7 ties, 1 loss | 2 wins, 4 ties, 1 loss, 1 unresolved |
+| B6C - B5b | 7 ties, 1 loss | 7 ties, 1 loss |
+
+- **On the same tiers, the corrected UGSI still loses to B6C in N2, N4, N6 and N8** with the fallback, by 1.3 to 1.6 points. So the number of tiers does not explain these four losses.
+- **In N3 the tiers do explain the loss.** UGSI is 2.5 points behind the full B6 there, but ties with B6C (+0.03). B6C itself loses 2.5 points to the full B6 in N3, because it cannot use the edge. For UGSIP it is the same: its N3 loss becomes a tie, and only its N4 loss stays (1.1 points).
+- **UGSI sends 44 to 364% more bytes than B6C.** UGSIP sends between 5% fewer and 120% more.
+- **B6C against the full B6:** 13 to 55% fewer bytes in every cell. Without the fallback it wins N2 and N4. Its setting also differs (tuned on its own), so this is not the effect of the tier alone.
+
+Limits: the 30 configurations of UGSI also covered the choice of tier, 15 for each, while B6C and B6E had 30 for one tier. This slightly favours B6C and B6E. Five runs per cell.
+
+*Controls:* 8 UGSI runs (seed 1) were repeated among these runs. On-time accuracy is within 0.07 points of the earlier runs in 7, and differs by 0.59 points in N4, where the share sent also differs by 11 points (`controls.csv`). A single UGSI run on N4 is therefore not very stable.
 
 ## Corrected UGSI (UGSI)
 

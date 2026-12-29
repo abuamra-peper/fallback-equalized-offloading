@@ -1,0 +1,302 @@
+[
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0
+  },
+  "ota": 0.7327618650586407,
+  "sent": 0.3930961606199366
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.0025
+  },
+  "ota": 0.7316856549458074,
+  "sent": 0.3663261711870377
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.005
+  },
+  "ota": 0.7352451318932234,
+  "sent": 0.3599859105318774
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.01
+  },
+  "ota": 0.7324843789455158,
+  "sent": 0.34765762592462135
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.02
+  },
+  "ota": 0.7356289486589863,
+  "sent": 0.3230010567101092
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.03
+  },
+  "ota": 0.7323984122251297,
+  "sent": 0.2986967241986615
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.05
+  },
+  "ota": 0.7315543038030476,
+  "sent": 0.24339556181754138
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.075
+  },
+  "ota": 0.7244226453189435,
+  "sent": 0.14688270517787955
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.1
+  },
+  "ota": 0.7169675362282824,
+  "sent": 0.1003874603733709
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 1,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0
+  },
+  "ota": 0.7345779563305154,
+  "sent": 0.4019020781965481
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.0025
+  },
+  "ota": 0.7342306283422657,
+  "sent": 0.3723141951391335
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.005
+  },
+  "ota": 0.7323596414021707,
+  "sent": 0.35892920042268406
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.01
+  },
+  "ota": 0.7323529009241374,
+  "sent": 0.34272631208171894
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.02
+  },
+  "ota": 0.7354152893044312,
+  "sent": 0.32159210989785136
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.03
+  },
+  "ota": 0.7349603799680224,
+  "sent": 0.30221909122930607
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.05
+  },
+  "ota": 0.7305317193097762,
+  "sent": 0.2416343783022191
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.075
+  },
+  "ota": 0.7234112599014694,
+  "sent": 0.14512152166255723
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.1
+  },
+  "ota": 0.7169747633328152,
+  "sent": 0.09475167312433956
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 3,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0
+  },
+  "ota": 0.7343610767531177,
+  "sent": 0.4188094399436421
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.0025
+  },
+  "ota": 0.7355617066152049,
+  "sent": 0.3691440648115534
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.005
+  },
+  "ota": 0.733589578670974,
+  "sent": 0.35787249031349067
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.01
+  },
+  "ota": 0.7322819713307336,
+  "sent": 0.3448397323001057
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.02
+  },
+  "ota": 0.7346126497926483,
+  "sent": 0.31630855935188446
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.03
+  },
+  "ota": 0.7339612898591832,
+  "sent": 0.3004579077139838
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.05
+  },
+  "ota": 0.7302403112461581,
+  "sent": 0.23599859105318774
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.075
+  },
+  "ota": 0.7234090870407994,
+  "sent": 0.14089468122578372
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.1
+  },
+  "ota": 0.7166540269103914,
+  "sent": 0.0926382529059528
+ },
+ {
+  "dataset": "wisdm",
+  "policy": "B6C",
+  "params": {
+   "tau": 10,
+   "cost": 0.15
+  },
+  "ota": 0.7064036994677142,
+  "sent": 0.0
+ }
+]

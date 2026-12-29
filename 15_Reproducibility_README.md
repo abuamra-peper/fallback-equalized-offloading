@@ -26,18 +26,18 @@
 | Emulated runs repeated | **23 of 955** | Close, see Section 2 |
 | Models trained again | **4 of 235** training runs (WISDM local and edge, UCI-HAR local and cloud; seed 1, fold 0) | Weights identical bit for bit |
 
-**Follow-up experiments, checked on December 28, 2026.** These runs are exploratory and were planned after the main results were known. No follow-up run was repeated.
+**Follow-up experiments, checked on December 28 and 29, 2026.** These runs are exploratory and were planned after the main results were known. No follow-up run was repeated.
 
 | Step | Scope | Outcome |
 |---|---|---|
 | Frozen code, run lists, parameters, checked again | 41 files | All hashes match |
 | Raw logs, tuning logs and models of the main experiments | All, against the copy uploaded on December 27 | No file changed |
-| Planned runs present and valid, checked from the logs | 837 runs (290 tuning, 547 test) | All present, all valid |
-| Same requests and same network as the original runs | 547 test runs | Identical |
-| Every logged answer against a direct model run | 505,182 server and 1,722,293 local answers | No difference |
-| Parameters chosen again from the tuning logs | All six batches | Identical scores and choices |
-| Follow-up analysis | 5 folders, `differences.csv` and `levels.csv` | Identical values |
-| Follow-up table in the paper | All 7 rows | Matches |
+| Planned runs present and valid, checked from the logs | 1,071 runs (380 tuning, 691 test) | All present, all valid |
+| Same requests and same network as the original runs | 691 test runs | Identical |
+| Every logged answer against a direct model run | 635,368 server and 2,174,306 local answers | No difference |
+| Parameters chosen again from the tuning logs | All eight batches | Identical scores and choices |
+| Follow-up analysis | 7 folders, `differences.csv` and `levels.csv` | Identical values |
+| Follow-up table in the paper | All 8 rows (version of December 29) | Matches |
 | Unit tests | 41 original, 15 new | All pass |
 | Bootstrap, correction and tie rule of the main analysis | 32 tests, 48 cells | No confirmatory verdict changes; one coding error found, see `reproducibility_audit/statistics_check/README.md` |
 
@@ -67,7 +67,7 @@ Plan, comparison and logs: `reproducibility_audit/`.
 - 932 of the 955 emulated runs, and all 540 tuning runs (their logs were re-analysed, not repeated).
 - 231 of the 235 training runs, including every Speech Commands model.
 - 1,134 of the 1,620 simulated map points: other local model sizes, except the one named above. The paper gives no number from them.
-- All 837 follow-up runs (their logs were re-analysed, not repeated) and the phone timing.
+- All 1,071 follow-up runs (their logs were re-analysed, not repeated) and the phone timing.
 - The emulator acceptance test and the dataset pilot. The paper's numbers were compared with the stored reports only.
 - The literature claims, and the PDF build from the LaTeX source.
 - **Another kind of machine.** The audit machine had the same kernel version, BBR and four cores, at a slightly lower clock speed. Results on other hardware, kernels or with CUBIC are unknown.

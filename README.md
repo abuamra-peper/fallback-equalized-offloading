@@ -17,7 +17,7 @@ Repository: https://github.com/abuamra-peper/fallback-equalized-offloading
 | Read the results | `10_Statistical_Analysis/README.md` |
 | Read the follow-up experiments: exploratory, planned after the main results were known | `10_Statistical_Analysis/follow_up_experiments/README.md` |
 
-Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs, and 547 follow-up test runs in `follow_up_experiments/`), `10_Tuning` (540 tuning runs, and 290 for the follow-up), `11_Figures`, `emulator_validation`, `models`, `phone_timing`, `reproducibility_audit`.
+Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs, and 691 follow-up test runs in `follow_up_experiments/`), `10_Tuning` (540 tuning runs, and 380 for the follow-up), `11_Figures`, `emulator_validation`, `models`, `phone_timing`, `reproducibility_audit`.
 
 Some documents mention files that are not included, such as the project charter, literature notes, the dataset pilot and `models/training_parts/`.
 

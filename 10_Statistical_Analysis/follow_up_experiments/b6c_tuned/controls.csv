@@ -1,0 +1,9 @@
+run,new_ota,old_ota,difference,sent_difference
+wisdm_N1_UGSI_s1,80.6344,80.6344,0.0,0.0
+wisdm_N2_UGSI_s1,76.5289,76.5289,0.0,0.0
+wisdm_N3_UGSI_s1,76.8955,76.8955,0.0,0.0
+wisdm_N4_UGSI_s1,76.1091,75.5176,0.5915,11.4032
+wisdm_N5_UGSI_s1,79.036,78.97,0.066,-0.099
+wisdm_N6_UGSI_s1,78.3092,78.2418,0.0674,-0.101
+wisdm_N7_UGSI_s1,79.7877,79.7877,0.0,0.0
+wisdm_N8_UGSI_s1,77.9548,77.9548,0.0,-0.2324

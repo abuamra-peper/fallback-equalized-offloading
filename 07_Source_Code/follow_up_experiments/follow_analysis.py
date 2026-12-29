@@ -10,7 +10,9 @@ from analysis import B, DL, FIELDS, boot, ci, cube, draws, label
 old, data, summ, out = sys.argv[1:5]; F = {f: i for i, f in enumerate(FIELDS)}; SEEDS = range(1, 6); DEADLINES = dict(all=slice(None), **{str(int(1e3 * v)): slice(i, i + 1) for i, v in enumerate(DL)})
 # first minus second. "/new" marks runs of the follow-up batches; retuned policies have the same name as the original
 PAIRS = [("CRA/new", p) for p in ("B6/new", "B1", "B2", "B3", "B5b")] + [("CHEN/new", p) for p in ("B6E/new", "B6/new", "B1", "B2", "B3", "B5b")] + [("B6E/new", "B6/new")] \
-    + [("UGSI/new", p) for p in ("B5c", "B6/new", "B1", "B2", "B3")] + [("UGSIP/new", p) for p in ("UGSI/new", "B5c", "B6/new")] + [(p + "/new", p) for p in ("B5a", "B5b", "B5d")] + [("B6/new", p + "/new") for p in ("B5a", "B5b", "B5d")] + [("B6/new", "B6"), ("B6/new", "B5b"), ("B6", "B5b/new")]
+    + [("UGSI/new", p) for p in ("B5c", "B6/new", "B1", "B2", "B3")] + [("UGSIP/new", p) for p in ("UGSI/new", "B5c", "B6/new")] + [(p + "/new", p) for p in ("B5a", "B5b", "B5d")] + [("B6/new", p + "/new") for p in ("B5a", "B5b", "B5d")] + [("B6/new", "B6"), ("B6/new", "B5b"), ("B6", "B5b/new")] \
+    + [("CHEN/new", "B6E.t/new"), ("B6E.t/new", "B6E/new"), ("B6E.t/new", "B6/new"), ("B6E.t/new", "B5b")] \
+    + [(u, p) for u in ("UGSI/new", "UGSIP/new") for p in ("B6E.t/new", "B6E/new", "B6C/new")] + [("B6C/new", "B6/new"), ("B6C/new", "B5b")]      # same tiers (batches e and f)
 
 
 def load(job):

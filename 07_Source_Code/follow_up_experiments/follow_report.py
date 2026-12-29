@@ -18,6 +18,6 @@ for p in sys.argv[2:]:
             out.append(f"| {ds} | {c} | {t(y)} | {y.label} | {t(n)} | {n.label} | {sgn(y.bytes_change_percent)} |")
         out.append("")
     out+=[f"### Levels","","| Dataset | Condition | Policy | With fallback | Without | Sent % | Late % of sent | Bytes per request |","|---|---|---|---|---|---|---|---|"]
-    for r in l[l.policy.isin([p,"B1","B5b","B5c","B5d","B6","B6/new","B6E/new"])].itertuples(): out.append(f"| {r.dataset} | {r.condition} | {r.policy} | {r.ota:.2f} | {r.ota_no_fallback:.2f} | {r.sent:.1f} | {'' if pd.isna(r.late_of_sent) else f'{r.late_of_sent:.1f}'} | {r.bytes_per_request:.0f} |")
+    for r in l[l.policy.isin([p,"B1","B5b","B5c","B5d","B6","B6/new","B6E/new","B6E.t/new","B6C/new"])].itertuples(): out.append(f"| {r.dataset} | {r.condition} | {r.policy} | {r.ota:.2f} | {r.ota_no_fallback:.2f} | {r.sent:.1f} | {'' if pd.isna(r.late_of_sent) else f'{r.late_of_sent:.1f}'} | {r.bytes_per_request:.0f} |")
     out.append("")
 open(F+"/tables.md","w").write("\n".join(out))
