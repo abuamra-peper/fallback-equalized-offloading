@@ -39,6 +39,8 @@
 | Follow-up analysis | 7 folders, `differences.csv` and `levels.csv` | Identical values |
 | Follow-up table in the paper | All 8 rows (version of December 29) | Matches |
 | Unit tests | 41 original, 15 new | All pass |
+| Wi-Fi test: results recomputed from the raw files, and compared with the paper | First run and repeat, 3,840 requests | Identical files; the numbers in the paper match |
+| Wi-Fi test: code and plan logged before the first run | 6 files | Hash matches the protocol entry; plan and input samples rebuilt identically |
 | Bootstrap, correction and tie rule of the main analysis | 32 tests, 48 cells | No confirmatory verdict changes; one coding error found, see `reproducibility_audit/statistics_check/README.md` |
 
 ## 2. Repeated emulated runs

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>تجربة الهاتف والحاسوب</title><meta name="viewport" content="width=device-width">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#dff1f7);--pink:#ff2e7e;--soft:light-dark(#bfe0eb,#0d3a4c)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Noto Sans Arabic",sans-serif}
+main{max-width:520px;margin:auto;padding:20px 20px 40px}h1{font-size:26px;line-height:1.3;margin:0 0 8px}p{margin:0 0 14px}ul{padding-inline-start:22px;margin:0 0 14px}
+video{display:block;width:100%;aspect-ratio:1;max-height:62vh;object-fit:contain;margin:0 auto 12px}
+button{width:100%;min-height:56px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);font:600 18px "Noto Sans Arabic",sans-serif;margin:0 0 12px}
+button:disabled{opacity:.4}button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}#state{text-align:center;font-weight:600;min-height:29px}[hidden]{display:none!important}
+</style></head><body><main><h1>تجربة الهاتف والحاسوب</h1>
+<div id="tips"><p>كل قياس يستغرق نحو 18 دقيقة.</p><ul><li>افصل الشاحن وأوقف وضع توفير الطاقة.</li><li>اجعل مهلة إطفاء الشاشة أطول ما يمكن.</li><li>لا تنتقل إلى تطبيق آخر، والمس الشاشة كل بضع دقائق.</li></ul></div>
+<p id="state" aria-live="polite">جارٍ التحميل…</p><video id="v" muted playsinline hidden></video>
+<button id="near" disabled>القياس الأول: قريب من الراوتر</button><button id="far" disabled>القياس الثاني: بعيد عن الراوتر</button></main>
+<script type="module" src="main.js"></script></body></html>

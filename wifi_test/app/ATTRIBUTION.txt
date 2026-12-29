@@ -1,0 +1,4 @@
+Inputs in app/web/*.bin: random samples of the test people of two public data sets, both CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- wisdm_*.bin: WISDM Smartphone and Smartwatch Activity and Biometrics Dataset, G. Weiss, UCI Machine Learning Repository, doi 10.24432/C5HK59. Changed: watch sensors resampled to 20 Hz and cut into 10 s windows.
+- speech_*.bin: Speech Commands v0.02, P. Warden, 2018, arXiv 1804.03209. Changed: clips padded to 1 s, file headers removed.
+Software: Python 3.13 (PSF licence), ONNX Runtime and ONNX Runtime Web 1.29.0 (MIT), NumPy (BSD), websockets (BSD), segno (BSD), Microsoft Visual C++ runtime. Licence texts are in app/python.

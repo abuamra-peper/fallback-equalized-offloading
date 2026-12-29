@@ -4,7 +4,7 @@ Code, configurations, models, logs and analysis for the manuscript of this title
 
 Repository: https://github.com/abuamra-peper/fallback-equalized-offloading
 
-**The network is emulated and the device speed is assigned. Results in `10_Statistical_Analysis/simulated_map/` are simulated.** Nothing here was measured on a deployed IoT system. The one measurement on a real device is the running time of the local models on a phone (`phone_timing/`).
+**The network is emulated and the device speed is assigned. Results in `10_Statistical_Analysis/simulated_map/` are simulated.** Nothing here was measured on a deployed IoT system. Two small tests used real hardware: the running time of the local models on a phone (`phone_timing/`), and a phone with a laptop as the edge over home Wi-Fi (`wifi_test/`).
 
 ## Where to start
 
@@ -17,9 +17,9 @@ Repository: https://github.com/abuamra-peper/fallback-equalized-offloading
 | Read the results | `10_Statistical_Analysis/README.md` |
 | Read the follow-up experiments: exploratory, planned after the main results were known | `10_Statistical_Analysis/follow_up_experiments/README.md` |
 
-Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs, and 691 follow-up test runs in `follow_up_experiments/`), `10_Tuning` (540 tuning runs, and 380 for the follow-up), `11_Figures`, `emulator_validation`, `models`, `phone_timing`, `reproducibility_audit`.
+Other folders: `08_Experiment_Configurations` (run lists), `09_Raw_Experimental_Results` (logs of the 955 emulated runs, and 691 follow-up test runs in `follow_up_experiments/`), `10_Tuning` (540 tuning runs, and 380 for the follow-up), `11_Figures`, `emulator_validation`, `models`, `phone_timing`, `reproducibility_audit`, `wifi_test`.
 
-Some documents mention files that are not included, such as the project charter, literature notes, the dataset pilot and `models/training_parts/`.
+Some documents mention files that are not included, such as the project charter, literature notes, the dataset pilot, `models/training_parts/`, and the ZIP files and input samples (`app/web/*.bin`) of `wifi_test/`. `wifi_test/make_plan.py` rebuilds those samples exactly from the prepared test inputs.
 
 ## Data
 
@@ -31,7 +31,7 @@ MIT, see `LICENSE`, with these limits:
 
 - **The licence does not cover the datasets.** Their own terms apply. WISDM and Speech Commands v2 are published under CC BY 4.0.
 - **The UCI-HAR models in `models/ucihar/` are for research use only,** see `models/NOTICE.md`. The copy of the UCI-HAR local model inside `phone_timing/page/data.json` falls under the same limit.
-- **ONNX Runtime Web** (`phone_timing/page/ort.mjs` and `ort.wasm`) is third-party software by Microsoft under its own MIT licence, copied unchanged.
+- **ONNX Runtime Web** (`ort.mjs` and `ort.wasm` in `phone_timing/page/` and `wifi_test/app/web/`) is third-party software by Microsoft under its own MIT licence, copied unchanged.
 
 ## AI assistance
 
