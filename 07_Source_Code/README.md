@@ -83,3 +83,5 @@ By default the runs use development people. The models have seen those people, s
 ## Follow-up Experiments (exploratory)
 
 `follow_up_experiments/`: policies adapted from ConfRoute, Chen and UGSI, and the wider tuning ranges, added on December 27, 2026, after the confirmatory results. They are not part of the frozen protocol, and the frozen files are unchanged. `make_source.sh` builds the source folder, `chain.sh` and `run_all_container.sh` run the batches (their paths are those of our container), `follow_analysis.py` computes the results and `follow_report.py` writes the tables. Results and limits: `10_Statistical_Analysis/follow_up_experiments/README.md`.
+
+Two batches were added on December 28, 2026, at the lead author's request: **e** tunes B6 limited to local and edge (B6E), and **f** tunes B6 limited to local and cloud (B6C) on WISDM. `b6e_plans.py` and `b6c_plans.py` make the run lists and choose the settings, `chain3.sh` and `chain4.sh` run the batches, and `policies_with_b6c.py` is the `policies.py` of the separate build folder used for batch f only (it adds the policy B6C). `control_check.py` compares repeated control runs with the earlier ones.

@@ -50,6 +50,7 @@ Requested by the lead author after the result above was known: CHEN had 30 confi
 - **Without the fallback,** CHEN wins 1 cell (speech N4), 13 are ties and 2 are unresolved. Against the untuned B6E it won 4.
 - **Tuned against untuned B6E:** 16 ties with the fallback, with 5 to 21% fewer bytes. Without it, 3 wins (N4 on both datasets, N8 on speech) and 13 ties.
 - **Tuned B6E against the full B6:** with the fallback 10 ties and 6 unresolved (all on WISDM), with 13 to 31% fewer bytes. Without it, 4 wins, 5 ties and 7 unresolved.
+- **Tuned B6E against B5b** (added later the same day; it was logged in the plan but first left out here): with the fallback 10 ties, **1 loss (WISDM N7, 1.03 points)** and 5 unresolved, all on WISDM. Without it, 1 win (WISDM N3), 4 losses (WISDM N7; speech N2, N4 and N8, by up to 1.8 points), 6 ties and 5 unresolved. Bytes: 11 to 20% fewer in 7 WISDM cells and 11% more in N4; on speech between 6% fewer and 8% more, but 60 to 223% more in N2, N4 and N8.
 
 So the unequal tuning explains most of the traffic gap on WISDM, but not the one on speech. It does not change the ties in accuracy.
 
